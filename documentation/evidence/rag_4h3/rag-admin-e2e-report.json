@@ -1,0 +1,318 @@
+{
+  "generatedAt": "2026-12-23T16:26:37.343Z",
+  "baseUrl": "http://127.0.0.1:5173",
+  "apiUrl": "http://127.0.0.1:8010",
+  "checks": [
+    {
+      "name": "unauthenticated admin route redirects to sign in",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid password shows a safe error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "admin login reaches the dashboard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JWT is in session storage only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "synthetic document uploads through the API",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "documents list renders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "document detail shows workflow panels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "document detail shows chunk and embedding management",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "viewing a document does not approve it",
+      "passed": true,
+      "detail": "pending_review"
+    },
+    {
+      "name": "question input is labelled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "evidence answer page reports a real result state",
+      "passed": true,
+      "detail": "Insufficient evidence"
+    },
+    {
+      "name": "evaluation runs from the dashboard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "evaluation shows real gates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "expired token redirects to sign in",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reviewer does not see the admin-only reviewers nav",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reviewer cannot run evaluations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "read_only does not see the admin-only reviewers nav",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "read_only cannot run evaluations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "evidence has no horizontal overflow at 1920x1080",
+      "passed": true,
+      "detail": "scrollWidth=1920 innerWidth=1920"
+    },
+    {
+      "name": "evaluation has no horizontal overflow at 1920x1080",
+      "passed": true,
+      "detail": "scrollWidth=1920 innerWidth=1920"
+    },
+    {
+      "name": "documents has no horizontal overflow at 1920x1080",
+      "passed": true,
+      "detail": "scrollWidth=1920 innerWidth=1920"
+    },
+    {
+      "name": "evidence has no horizontal overflow at 1366x768",
+      "passed": true,
+      "detail": "scrollWidth=1366 innerWidth=1366"
+    },
+    {
+      "name": "evaluation has no horizontal overflow at 1366x768",
+      "passed": true,
+      "detail": "scrollWidth=1366 innerWidth=1366"
+    },
+    {
+      "name": "documents has no horizontal overflow at 1366x768",
+      "passed": true,
+      "detail": "scrollWidth=1366 innerWidth=1366"
+    },
+    {
+      "name": "evidence has no horizontal overflow at 768x1024",
+      "passed": true,
+      "detail": "scrollWidth=768 innerWidth=768"
+    },
+    {
+      "name": "evaluation has no horizontal overflow at 768x1024",
+      "passed": true,
+      "detail": "scrollWidth=768 innerWidth=768"
+    },
+    {
+      "name": "documents has no horizontal overflow at 768x1024",
+      "passed": true,
+      "detail": "scrollWidth=768 innerWidth=768"
+    },
+    {
+      "name": "evidence has no horizontal overflow at 390x844",
+      "passed": true,
+      "detail": "scrollWidth=390 innerWidth=390"
+    },
+    {
+      "name": "evaluation has no horizontal overflow at 390x844",
+      "passed": true,
+      "detail": "scrollWidth=390 innerWidth=390"
+    },
+    {
+      "name": "documents has no horizontal overflow at 390x844",
+      "passed": true,
+      "detail": "scrollWidth=390 innerWidth=390"
+    },
+    {
+      "name": "evidence has no horizontal overflow at 360x800",
+      "passed": true,
+      "detail": "scrollWidth=360 innerWidth=360"
+    },
+    {
+      "name": "evaluation has no horizontal overflow at 360x800",
+      "passed": true,
+      "detail": "scrollWidth=360 innerWidth=360"
+    },
+    {
+      "name": "documents has no horizontal overflow at 360x800",
+      "passed": true,
+      "detail": "scrollWidth=360 innerWidth=360"
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "viewports": [
+    {
+      "route": "/admin/evidence",
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/rag-evaluation",
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/documents",
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/evidence",
+      "width": 1366,
+      "height": 768,
+      "scrollWidth": 1366,
+      "innerWidth": 1366,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/rag-evaluation",
+      "width": 1366,
+      "height": 768,
+      "scrollWidth": 1366,
+      "innerWidth": 1366,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/documents",
+      "width": 1366,
+      "height": 768,
+      "scrollWidth": 1366,
+      "innerWidth": 1366,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/evidence",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/rag-evaluation",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/documents",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/evidence",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/rag-evaluation",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/documents",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/evidence",
+      "width": 360,
+      "height": 800,
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/rag-evaluation",
+      "width": 360,
+      "height": 800,
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "noOverflow": true
+    },
+    {
+      "route": "/admin/documents",
+      "width": 360,
+      "height": 800,
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "noOverflow": true
+    }
+  ],
+  "screenshots": [
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\admin-dashboard.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\document-detail.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\evidence-answer.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\rag-evaluation.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\evidence-1920x1080.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\evidence-1366x768.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\evidence-768x1024.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\evidence-390x844.png",
+    "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\evidence-360x800.png"
+  ],
+  "summary": {
+    "checks": 33,
+    "passed": 33,
+    "failed": 0,
+    "consoleErrors": 1,
+    "pageErrors": 0,
+    "failedRequests": 0
+  }
+}

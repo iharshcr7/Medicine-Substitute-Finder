@@ -85,6 +85,12 @@
   gap: 18px;
 }
 
+/* Grid items must be allowed to shrink so wide tables scroll inside
+   .table-scroll instead of widening the whole page. */
+.admin-page > * {
+  min-width: 0;
+}
+
 .admin-page-heading {
   display: flex;
   align-items: flex-start;
