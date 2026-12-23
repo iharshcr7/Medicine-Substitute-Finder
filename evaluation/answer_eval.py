@@ -30,6 +30,16 @@ import sys
 from pathlib import Path
 from typing import Callable
 
+from evaluation.rag_quality import (
+    check_answerability,
+    check_forbidden_claims,
+    check_numeric_preservation,
+    check_qualifications,
+    check_scope,
+    check_unit_preservation,
+    has_negation,
+)
+
 
 def _mean(values: list[float | int | None]) -> float | None:
     values = [value for value in values if value is not None]
@@ -43,6 +53,9 @@ def _citation_chunk(citation: dict) -> str | None:
 def evaluate_answer(expected: dict, response: dict) -> dict:
     claims = response.get("claims") or []
     citations = response.get("citations") or []
+    answer_text = response.get("answer") or " ".join(
+        claim.get("text", "") for claim in claims
+    )
     expected_chunks = set(expected.get("expected_citation_chunk_ids") or [])
     expected_pages = set(expected.get("expected_page_numbers") or [])
 
@@ -106,7 +119,62 @@ def evaluate_answer(expected: dict, response: dict) -> dict:
             bool(expected.get("expected_conflict"))
             == (response.get("status") == "conflicting_evidence")
         ),
+        **_extended_metrics(expected, response, claims, citations, answer_text),
     }
+
+
+def _extended_metrics(expected: dict, response: dict, claims: list,
+                      citations: list, answer_text: str) -> dict:
+    """Optional metrics; absent expectations yield None and are skipped."""
+    metrics: dict = {
+        "answerability_accuracy": None,
+        "document_reference_accuracy": None,
+        "numeric_accuracy": None,
+        "unit_accuracy": None,
+        "negation_preservation": None,
+        "qualification_preservation": None,
+        "product_specificity_accuracy": None,
+        "forbidden_claim_violations": None,
+        "latency_ms": response.get("latency_ms"),
+    }
+    if expected.get("expected_answerability"):
+        metrics["answerability_accuracy"] = int(check_answerability(
+            expected["expected_answerability"], response.get("status"), len(claims),
+        )["passed"])
+    expected_documents = set(expected.get("expected_document_ids") or [])
+    cited_documents = {citation.get("document_id") for citation in citations}
+    if expected_documents:
+        metrics["document_reference_accuracy"] = (
+            len(cited_documents & expected_documents) / len(cited_documents)
+            if cited_documents else 0.0
+        )
+    if expected.get("expected_numeric_values"):
+        metrics["numeric_accuracy"] = int(check_numeric_preservation(
+            expected["expected_numeric_values"], answer_text,
+        )["passed"])
+    if expected.get("expected_units"):
+        metrics["unit_accuracy"] = int(check_unit_preservation(
+            expected["expected_units"], answer_text,
+        )["passed"])
+    expected_negation = expected.get("expected_negation")
+    if expected_negation is not None:
+        metrics["negation_preservation"] = int(
+            bool(expected_negation) == has_negation(answer_text)
+        )
+    if expected.get("expected_qualifications"):
+        metrics["qualification_preservation"] = int(check_qualifications(
+            expected["expected_qualifications"], answer_text,
+        )["passed"])
+    if expected.get("expected_scope") or response.get("evidence_scopes"):
+        metrics["product_specificity_accuracy"] = int(check_scope(
+            expected.get("expected_scope") or [],
+            response.get("evidence_scopes") or [],
+        )["passed"])
+    if expected.get("forbidden_claims"):
+        metrics["forbidden_claim_violations"] = int(not check_forbidden_claims(
+            expected["forbidden_claims"], answer_text,
+        )["passed"])
+    return metrics
 
 
 def evaluate_system(runner: Callable[[str, dict], dict], dataset: dict) -> dict:

@@ -73,6 +73,78 @@ def ndcg_at_k(ranked: list[str], relevant: list[str], k: int) -> float:
     return dcg / idcg if idcg else 0.0
 
 
+def hit_rate_at_k(ranked: list[str], relevant: list[str], k: int) -> float:
+    return 1.0 if set(_top_k(ranked, k)) & set(relevant) else 0.0
+
+
+def average_precision_at_k(ranked: list[str], relevant: list[str], k: int) -> float:
+    relevant = set(relevant)
+    if not relevant:
+        return 0.0
+    hits = 0
+    total = 0.0
+    for index, item in enumerate(_top_k(ranked, k), 1):
+        if item in relevant:
+            hits += 1
+            total += hits / index
+    return total / min(len(relevant), k)
+
+
+def _chunk_id(item) -> str:
+    return str(item.get("chunk_id") if isinstance(item, dict) else item)
+
+
+def duplicate_chunk_rate(items: list) -> float:
+    identifiers = [_chunk_id(item) for item in items]
+    if not identifiers:
+        return 0.0
+    return 1 - len(set(identifiers)) / len(identifiers)
+
+
+def ineligible_retrieval_rate(items: list, ineligible_ids) -> float:
+    if not items:
+        return 0.0
+    ineligible = {str(item) for item in ineligible_ids or []}
+    count = sum(
+        1 for item in items
+        if _chunk_id(item) in ineligible
+        or (isinstance(item, dict) and item.get("eligible") is False)
+    )
+    return count / len(items)
+
+
+def provenance_completeness(items: list) -> float:
+    if not items:
+        return 1.0  # nothing returned, nothing incomplete
+    complete = sum(
+        1 for item in items
+        if isinstance(item, dict)
+        and item.get("document_id")
+        and (item.get("page_number") is not None or item.get("pages"))
+    )
+    return complete / len(items)
+
+
+def evaluate_ranked_list(retrieved: list, relevant: list[str], *,
+                         k: int = 5, ineligible=()) -> dict:
+    """Metrics for one recorded ranked list with explicit relevance labels."""
+    identifiers = [_chunk_id(item) for item in retrieved]
+    return {
+        "k": k,
+        "retrieved": len(identifiers),
+        "relevant": len(set(relevant)),
+        "recall_at_k": recall_at_k(identifiers, relevant, k),
+        "precision_at_k": precision_at_k(identifiers, relevant, k),
+        "hit_rate_at_k": hit_rate_at_k(identifiers, relevant, k),
+        "mrr": reciprocal_rank(identifiers, relevant),
+        "map_at_k": average_precision_at_k(identifiers, relevant, k),
+        "ndcg_at_k": ndcg_at_k(identifiers, relevant, k),
+        "duplicate_chunk_rate": duplicate_chunk_rate(retrieved),
+        "ineligible_retrieval_rate": ineligible_retrieval_rate(retrieved, ineligible),
+        "provenance_completeness": provenance_completeness(retrieved),
+    }
+
+
 def page_citation_accuracy(results: list[dict],
                            relevant_pages: list[int] | None) -> float | None:
     """Fraction of results citing at least one expected page."""

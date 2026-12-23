@@ -280,6 +280,27 @@ LLM answer generation is not part of this step. Details:
 Passing tests do not establish clinical safety. Details:
 `step_4g_rag_answer_generation_and_evidence_grounding.md`.
 
+## RAG evaluation (Phase 4H)
+
+- **Framework:** `evaluation/rag_quality.py`, `retrieval_eval.py`,
+  `answer_eval.py` and `run_rag_evaluation.py` score retrieval, answers,
+  citations, numeric/unit preservation, negation, qualifications, conflicts,
+  product specificity and prompt-injection handling against a curated
+  synthetic dataset with explicit chunk-ID relevance.
+- **Quality gates:** hard zero-tolerance gates for ineligible retrieval,
+  invalid citations, wrong numbers/units, negation flips and injection policy
+  violations; soft targets for page accuracy and citation coverage. A hard
+  failure or integration failure makes the run `FAIL`.
+- **Integration:** `--suite security|eligibility|full` executes the existing
+  disposable-database test modules; live Gemini remains opt-in and is never
+  treated as proof of correctness.
+- **Reports and dashboard:** file-based JSON reports (no migration) exposed at
+  `/admin/rag-evaluation`; admins run evaluations, read roles can view them.
+- **Registry safety:** the development database's unknown Alembic revision is
+  untouched, and evaluation never changes document, licence or medicine state.
+
+Details: `step_4h_rag_evaluation_and_quality_assurance.md`.
+
 ## Privacy and security
 
 - No personal or patient data in the RAG store; questions are not logged with

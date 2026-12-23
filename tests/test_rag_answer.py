@@ -28,6 +28,9 @@ from app.services.rag_llm_provider import (  # noqa: E402
     UnavailableLlmProvider,
     llm_config,
 )
+from app.services.rag_citation_service import claim_support_reasons  # noqa: E402
+from app.services.rag_conflict_service import detect_evidence_conflicts  # noqa: E402
+from app.services.rag_context_service import ContextItem  # noqa: E402
 
 if BACKEND_AVAILABLE:
     from sqlalchemy import select
@@ -76,6 +79,74 @@ def generated(claims, *, answer=None, status="answered", confidence="high",
         "limitations": limitations or [],
         "insufficient_evidence": insufficient,
     })
+
+
+class ClaimSupportReviewTest(unittest.TestCase):
+    """Documents what the deterministic support filter can and cannot prove."""
+
+    EVIDENCE = "Store below 25 degrees in a dry place. Keep away from moisture."
+
+    def test_paraphrased_supported_statement_passes(self):
+        self.assertEqual(
+            claim_support_reasons("Keep it away from moisture.", [self.EVIDENCE]),
+            [],
+        )
+
+    def test_unsupported_statement_sharing_many_words_is_caught(self):
+        self.assertIn(
+            "unsupported_numeric_value",
+            claim_support_reasons(
+                "Store below 30 degrees in a dry place.", [self.EVIDENCE]
+            ),
+        )
+
+    def test_negation_flip_is_caught(self):
+        self.assertIn(
+            "negation_mismatch",
+            claim_support_reasons("Do not store below 25 degrees.", [self.EVIDENCE]),
+        )
+
+    def test_changed_unit_is_caught_without_conversion(self):
+        self.assertIn(
+            "unsupported_numeric_value",
+            claim_support_reasons("Take 500 mg.", ["Take 500 mcg."]),
+        )
+
+    def test_missing_qualification_is_a_documented_limitation(self):
+        # This is not detected: the claim is less specific but not contradicted.
+        self.assertEqual(
+            claim_support_reasons("Store below 25 degrees.", [self.EVIDENCE]), []
+        )
+
+    def test_claim_combining_two_cited_sources_passes(self):
+        self.assertEqual(
+            claim_support_reasons(
+                "Take 500 mg daily.", ["The dose is 500 mg.", "Take it daily."]
+            ),
+            [],
+        )
+
+    def test_conflicting_storage_temperatures_are_detected(self):
+        def item(label, document, value):
+            return ContextItem(
+                citation_id=label, chunk_id=f"chunk-{document}",
+                document_id=document, document_title="Synthetic",
+                source_name="Synthetic", jurisdiction="India",
+                page_references=[{"page_id": "p", "page_number": 1}],
+                page_numbers=[1], section="Storage", section_type="storage",
+                section_hierarchy=["Storage"], evidence_scopes=["general"],
+                medicine_associations=[],
+                text=f"Store between {value}\u00b0C and 25\u00b0C.",
+            )
+
+        conflicts = detect_evidence_conflicts([
+            item("S1", "doc-1", "20"), item("S2", "doc-2", "2"),
+        ])
+        self.assertTrue(conflicts)
+        self.assertEqual(
+            {value.document_id for value in conflicts[0].values},
+            {"doc-1", "doc-2"},
+        )
 
 
 class LlmProviderTest(unittest.TestCase):

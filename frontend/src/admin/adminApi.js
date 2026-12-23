@@ -244,6 +244,25 @@ export async function askRagQuestion(payload) {
   return (await apiClient.post('/api/v1/rag/answer', payload)).data
 }
 
+// RAG evaluation reports
+export async function runRagEvaluation(payload) {
+  return (await apiClient.post(
+    '/api/v1/rag/admin/evaluations/run', payload,
+  )).data
+}
+
+export async function getLatestRagEvaluation(signal) {
+  return (await apiClient.get(
+    '/api/v1/rag/admin/evaluations/latest', { signal },
+  )).data
+}
+
+export async function getRagEvaluationHistory(signal) {
+  return (await apiClient.get(
+    '/api/v1/rag/admin/evaluations/history', { signal },
+  )).data
+}
+
 export async function getEligibility(documentId, signal) {
   return (await apiClient.get(`/api/v1/rag/documents/${documentId}/eligibility`, { signal })).data
 }

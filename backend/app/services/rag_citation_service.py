@@ -154,9 +154,18 @@ def claim_support_reasons(
     claim_tokens = _tokens(claim)
     evidence_tokens: set[str] = set()
     evidence_numbers: set[tuple[str, str]] = set()
+    best_text = ""
+    best_overlap = -1.0
     for text in evidence_texts:
-        evidence_tokens |= _tokens(text)
+        tokens = _tokens(text)
+        evidence_tokens |= tokens
         evidence_numbers |= _number_pairs(text)
+        overlap = (
+            len(claim_tokens & tokens) / len(claim_tokens)
+            if claim_tokens else 1.0
+        )
+        if overlap > best_overlap:
+            best_overlap, best_text = overlap, text
 
     reasons: list[str] = []
     overlap = (
@@ -165,6 +174,9 @@ def claim_support_reasons(
     )
     if overlap < threshold:
         reasons.append("low_lexical_support")
+    # Negation flips meaning even when almost every word matches.
+    if bool(_NEGATION_RE.search(claim)) != bool(_NEGATION_RE.search(best_text)):
+        reasons.append("negation_mismatch")
     for value, unit in _number_pairs(claim):
         if unit:
             supported = (value, unit) in evidence_numbers

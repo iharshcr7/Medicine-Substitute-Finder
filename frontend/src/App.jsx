@@ -7,6 +7,7 @@ import AdminDocumentsPage from './admin/AdminDocumentsPage'
 import AdminEvidenceAnswerPage from './admin/AdminEvidenceAnswerPage'
 import AdminLayout from './admin/AdminLayout'
 import AdminLoginPage from './admin/AdminLoginPage'
+import AdminRagEvaluationPage from './admin/AdminRagEvaluationPage'
 import AdminReviewersPage from './admin/AdminReviewersPage'
 import { AuthProvider } from './admin/AuthContext'
 import ProtectedRoute from './admin/ProtectedRoute'
@@ -90,6 +91,7 @@ export default function App() {
           <Route path="documents" element={<AdminDocumentsPage />} />
           <Route path="documents/:documentId" element={<AdminDocumentPage />} />
           <Route path="evidence" element={<AdminEvidenceAnswerPage />} />
+          <Route path="rag-evaluation" element={<AdminRagEvaluationPage />} />
           <Route path="reviewers" element={
             <ProtectedRoute roles={['admin']}><AdminReviewersPage /></ProtectedRoute>
           } />

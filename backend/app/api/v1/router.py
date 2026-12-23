@@ -6,6 +6,7 @@ from app.api.v1.routes import (
     medicine_routes,
     rag_answer_routes,
     rag_document_routes,
+    rag_evaluation_routes,
     rag_licence_admin_routes,
     rag_ocr_routes,
     rag_retrieval_routes,
@@ -24,3 +25,4 @@ api_router.include_router(rag_licence_admin_routes.router)
 api_router.include_router(rag_ocr_routes.router)
 api_router.include_router(rag_retrieval_routes.router)
 api_router.include_router(rag_answer_routes.router)
+api_router.include_router(rag_evaluation_routes.router)

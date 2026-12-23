@@ -14,7 +14,8 @@ from dataclasses import dataclass, field
 from app.services.rag_context_service import ContextItem
 
 _STRENGTH_RE = re.compile(
-    r"(?<![\w.])(\d+(?:[.,]\d+)?)\s*(mg|mcg|\u00b5g|ug|g|ml|mL|%|IU)\b",
+    r"(?<![\w.])(\d+(?:[.,]\d+)?)\s*"
+    r"(mg|mcg|\u00b5g|ug|g|ml|mL|%|IU|\u00b0C|\u00b0F|days?|hours?|weeks?|months?)\b",
     re.IGNORECASE,
 )
 

@@ -1,4 +1,4 @@
-import { FileText, LayoutDashboard, LogOut, Search, Users } from 'lucide-react'
+import { Activity, FileText, LayoutDashboard, LogOut, Search, Users } from 'lucide-react'
 import { NavLink, Outlet, useNavigate } from 'react-router-dom'
 
 import { useAuth } from './AuthContext'
@@ -33,6 +33,9 @@ export default function AdminLayout() {
             </NavLink>
             <NavLink to="/admin/evidence">
               <Search size={15} aria-hidden="true" /> Evidence answers
+            </NavLink>
+            <NavLink to="/admin/rag-evaluation">
+              <Activity size={15} aria-hidden="true" /> RAG evaluation
             </NavLink>
             {hasRole('admin') && (
               <NavLink to="/admin/reviewers">
