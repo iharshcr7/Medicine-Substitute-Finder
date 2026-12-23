@@ -1,0 +1,2227 @@
+product_id,brand_name,price_raw,price_value,issue
+263,Alburel 20gm Solution for Infusion,7325.23,7325.23,extreme_outlier
+295,Axcer  90mg Tablet,3600.0,3600.0,extreme_outlier
+320,Arimidex 1mg Tablet,3435.0,3435.0,extreme_outlier
+384,Accentrix Solution for Injection,23960.0,23960.0,extreme_outlier
+393,Actilyse 50mg Injection,49899.0,49899.0,extreme_outlier
+504,Aplevant 1.5mg Pre-filled Pen (0.5ml Each),4998.0,4998.0,extreme_outlier
+598,Avastin 100mg Injection,32250.0,32250.0,extreme_outlier
+708,ACTEMRA 400 MG INJECTION,48267.9,48267.9,extreme_outlier
+745,Aggribloc 5mg Infusion,5748.1,5748.1,extreme_outlier
+821,Abirapro 250mg Tablet,28000.0,28000.0,extreme_outlier
+836,Augplat 250mcg Injection,3395.0,3395.0,extreme_outlier
+839,Adalipca 40mg Injection,15000.0,15000.0,extreme_outlier
+889,Alpostin 500mcg Injection,6372.0,6372.0,extreme_outlier
+895,Aggramed 5mg Infusion,7468.4,7468.4,extreme_outlier
+962,Adfrar Injection,25000.0,25000.0,extreme_outlier
+1029,Aplevant 0.75mg Pre-filled Pen,4998.0,4998.0,extreme_outlier
+1066,Ambisome Injection,7814.0,7814.0,extreme_outlier
+1093,Azadine Injection,4346.0,4346.0,extreme_outlier
+1137,Alburel-T Injection,6053.91,6053.91,extreme_outlier
+1276,Actilyse 20mg Injection,23899.0,23899.0,extreme_outlier
+1309,Arimidex 1mg Tablet,6870.0,6870.0,extreme_outlier
+1326,Actorise 60 Injection,4235.0,4235.0,extreme_outlier
+1542,Amphonex 50mg Injection,6890.0,6890.0,extreme_outlier
+1554,Azel 80 Capsule,8700.0,8700.0,extreme_outlier
+1573,Ambilon 50mg Injection,8704.5,8704.5,extreme_outlier
+1670,Akynzeo 300mg/0.5mg Capsule,6000.0,6000.0,extreme_outlier
+1719,Alburel-OS Solution For Infusion,6659.3,6659.3,extreme_outlier
+1752,Albumin Grifols 20% Infusion,7000.0,7000.0,extreme_outlier
+1805,Albudac 20% Injection,6500.0,6500.0,extreme_outlier
+1845,Adlumab 40mg Injection,25000.0,25000.0,extreme_outlier
+1932,Avastin 400mg Injection,117625.0,117625.0,extreme_outlier
+1934,ACTEMRA 200 MG INJECTION,20436.19,20436.19,extreme_outlier
+1970,Azel 40mg Capsule,8700.0,8700.0,extreme_outlier
+1987,Aclasta 5mg/100ml Infusion,20492.0,20492.0,extreme_outlier
+1990,Abiratas 500mg Tablet,30193.0,30193.0,extreme_outlier
+2125,Albumax 20% Infusion,5454.0,5454.0,extreme_outlier
+2210,ACTEMRA 80 MG INJECTION,8112.0,8112.0,extreme_outlier
+2232,Afzeta 30mg Tablet,4433.0,4433.0,extreme_outlier
+2374,Avigan 200mg Tablet,12078.0,12078.0,extreme_outlier
+2395,Adalirel 40mg Injection,22000.0,22000.0,extreme_outlier
+2411,Actorise 200 Injection,12402.5,12402.5,extreme_outlier
+2470,Andulfa 100mg Injection,9700.0,9700.0,extreme_outlier
+2482,Afinitor 5mg Tablet,60146.43,60146.43,extreme_outlier
+2591,Abhope 50mg Injection,4501.0,4501.0,extreme_outlier
+2675,Albutas 20% Injection,4650.0,4650.0,extreme_outlier
+2691,Afinitor 10mg Tablet,19882.43,19882.43,extreme_outlier
+2857,Actorise 100 Injection,6655.0,6655.0,extreme_outlier
+2882,Ahabir Tablet,30000.0,30000.0,extreme_outlier
+2926,Abura 500 Tablet,17000.0,17000.0,extreme_outlier
+3033,Azelac Lotion,7797.05,7797.05,extreme_outlier
+3047,AVONEX 30 MCG INJECTION,9557.0,9557.0,extreme_outlier
+3061,Arpimune ME Oral Solution,3550.75,3550.75,extreme_outlier
+3077,Anidulan Injection,9500.0,9500.0,extreme_outlier
+3155,Abirapro 500mg Tablet,28000.0,28000.0,extreme_outlier
+3418,Abcixirel 10mg Injection,8100.0,8100.0,extreme_outlier
+3459,Abiron 250mg Tablet,90000.0,90000.0,extreme_outlier
+3601,Alba 20% Infusion,3900.0,3900.0,extreme_outlier
+3675,Abraxane 100mg Injection,16640.0,16640.0,extreme_outlier
+3697,Abevmy 400mg Injection,35120.0,35120.0,extreme_outlier
+3811,Abura 250mg Tablet,15178.6,15178.6,extreme_outlier
+3986,Arbitus 500mg Tablet,35267.86,35267.86,extreme_outlier
+4013,Amphogard 50mg Injection,4572.05,4572.05,extreme_outlier
+4036,Advamab 100mg Injection,11802.0,11802.0,extreme_outlier
+4065,Abatitor 250mg Tablet,39990.0,39990.0,extreme_outlier
+4081,Azacytin Injection,5079.5,5079.5,extreme_outlier
+4113,AMPHOLIP 50 MG INJECTION,4744.0,4744.0,extreme_outlier
+4159,Alimta 500mg Injection,30000.0,30000.0,extreme_outlier
+4182,Adalimac 40mg Injection,22321.42,22321.42,extreme_outlier
+4403,Abione Tablet,99000.0,99000.0,extreme_outlier
+4523,Albiomin 20% Infusion,5980.0,5980.0,extreme_outlier
+4588,Alzumab 25mg Injection,8229.76,8229.76,extreme_outlier
+4785,Albuprime Injection,5526.0,5526.0,extreme_outlier
+4815,Aluvia 200mg/50mg Tablet,5634.98,5634.98,extreme_outlier
+4839,Alburen 20% Solution for Infusion,5500.0,5500.0,extreme_outlier
+4914,Adfil 6mg Injection,9800.0,9800.0,extreme_outlier
+5060,Alphalan 5mg Tablet,5357.14,5357.14,extreme_outlier
+5112,Axzyb Tablet,4200.0,4200.0,extreme_outlier
+5206,Altaxel 100mg Injection,3600.95,3600.95,extreme_outlier
+5381,Albuspey 20% Infusion,5999.0,5999.0,extreme_outlier
+5562,AB-Pacli 100mg Injection,6563.58,6563.58,extreme_outlier
+5610,Alkeprost 500mg Tablet,13000.0,13000.0,extreme_outlier
+5649,Asviia Injection,20383.71,20383.71,extreme_outlier
+5690,Afmed 40mg Tablet,6030.0,6030.0,extreme_outlier
+5836,Agrifib 5mg Infusion,3762.37,3762.37,extreme_outlier
+5935,Albubet Safe 20% Infusion,5750.0,5750.0,extreme_outlier
+5948,Admira 40mg/0.8ml Injection,26000.0,26000.0,extreme_outlier
+6028,Albutein Infusion,6015.0,6015.0,extreme_outlier
+6110,Alkeprost 250mg Tablet,49500.0,49500.0,extreme_outlier
+6118,Adsunib 50 Capsule,7400.0,7400.0,extreme_outlier
+6204,Abevmy 100mg Injection,13451.0,13451.0,extreme_outlier
+6346,Albiomin 5% Infusion,6668.0,6668.0,extreme_outlier
+6411,Axishil 5mg Tablet,3735.0,3735.0,extreme_outlier
+6530,ALKACEL 5 MG TABLET,3930.0,3930.0,extreme_outlier
+6651,Albumin Gcc 20% Infusion,5000.0,5000.0,extreme_outlier
+6688,Ampholip 100mg Injection,7276.0,7276.0,extreme_outlier
+6842,Adbiron 250mg Tablet,38500.0,38500.0,extreme_outlier
+6935,Azadual 100mg Injection,3900.0,3900.0,extreme_outlier
+6970,Adpaxil 260mg/43.4ml Injection,10100.0,10100.0,extreme_outlier
+7067,Abritiga 250mg Tablet,59990.0,59990.0,extreme_outlier
+7231,Amfiza 50mg Injection,7816.53,7816.53,extreme_outlier
+7332,Azadine 150 Injection,6495.0,6495.0,extreme_outlier
+7486,Ab-Taxomed Injection,6030.0,6030.0,extreme_outlier
+7860,Abirat Tablet,29000.0,29000.0,extreme_outlier
+7918,Axiotem 100 Capsule,9703.0,9703.0,extreme_outlier
+7984,Adplatin 100mg Injection,4400.0,4400.0,extreme_outlier
+8066,Adpaxil 100mg Injection,3630.0,3630.0,extreme_outlier
+8100,Altaxel Nova 100mg Injection,4999.51,4999.51,extreme_outlier
+8138,Arbitus Tablet,39500.0,39500.0,extreme_outlier
+8310,Alltera 50 mg/200 mg Tablet,4500.0,4500.0,extreme_outlier
+8338,Arzerra Injection,50556.0,50556.0,extreme_outlier
+8497,Amgicin 1000 Injection,5160.0,5160.0,extreme_outlier
+8568,Abtmed 250mg Tablet,6930.0,6930.0,extreme_outlier
+8570,Atranza Capsule,8900.0,8900.0,extreme_outlier
+8606,Albumaps 100mg Injection,6800.0,6800.0,extreme_outlier
+8691,Advamab 400 Injection,37998.0,37998.0,extreme_outlier
+8705,Amphomul 100mg Injection,8500.0,8500.0,extreme_outlier
+8916,Abura Tablet,17000.0,17000.0,extreme_outlier
+8950,Adalirel 20mg Injection,11000.0,11000.0,extreme_outlier
+9141,Abitate 250mg Tablet,15600.0,15600.0,extreme_outlier
+9274,Agraban 5mg Infusion,5972.0,5972.0,extreme_outlier
+9360,Altaxel 260mg Injection,11533.5,11533.5,extreme_outlier
+9443,Agopride 3.75mg Depot Injection,4410.0,4410.0,extreme_outlier
+9491,Avandia 4mg Tablet,11000.0,11000.0,extreme_outlier
+9546,Amphotin Lip 50mg Injection,3695.0,3695.0,extreme_outlier
+9554,Adoxi 120mg Injection Combipack,14570.0,14570.0,extreme_outlier
+9575,Asponet 50 Injection,12600.0,12600.0,extreme_outlier
+9576,Abiratas 250mg Tablet,24750.0,24750.0,extreme_outlier
+9586,AzatiRel Injection,4265.6,4265.6,extreme_outlier
+9730,Altaxel Nova 300mg Injection,10584.26,10584.26,extreme_outlier
+9739,Abiclor 20% Injection,4765.0,4765.0,extreme_outlier
+9819,Asmabron-N Tablet,4600.0,4600.0,extreme_outlier
+10267,Azzure 100mg Injection,7701.56,7701.56,extreme_outlier
+10288,Alsatinib 50mg Tablet,7800.0,7800.0,extreme_outlier
+10453,Abstet Tablet,40000.0,40000.0,extreme_outlier
+10487,Amab Injection,25000.0,25000.0,extreme_outlier
+10579,Abitate U Tablet,42655.5,42655.5,extreme_outlier
+10606,Alphosin-B Injection,7484.24,7484.24,extreme_outlier
+10714,Amphocil 50mg Injection,5500.0,5500.0,extreme_outlier
+10731,Axitaxel 100 Injection,4149.0,4149.0,extreme_outlier
+10748,Aggritor 5mg Infusion,4600.0,4600.0,extreme_outlier
+10845,Arzerra 1000mg Solution for Infusion,168520.0,168520.0,extreme_outlier
+10850,Auxicasp 50mg Injection,9428.57,9428.57,extreme_outlier
+10886,Afmed 30mg Tablet,4410.0,4410.0,extreme_outlier
+10929,Azafab 100mg Injection,4590.0,4590.0,extreme_outlier
+11130,Abtmed 250mg Tablet,27000.0,27000.0,extreme_outlier
+11213,Adben 100mg Injection,4001.0,4001.0,extreme_outlier
+11489,Amphocrit 50mg Injection,4687.36,4687.36,extreme_outlier
+11630,Alimta 100mg Injection,6000.0,6000.0,extreme_outlier
+11698,Altaxel Nova 260mg Injection,11434.62,11434.62,extreme_outlier
+11950,Adgef 250 Tablet,5500.0,5500.0,extreme_outlier
+12016,Abra Bound Suspension for Injection,4950.0,4950.0,extreme_outlier
+12034,Andulanaac 50 Injection,6300.0,6300.0,extreme_outlier
+12117,Aizen Life 20% Injection,5566.44,5566.44,extreme_outlier
+12154,Albu-H Infusion,5600.0,5600.0,extreme_outlier
+12183,Abione 500 Tablet,27700.0,27700.0,extreme_outlier
+12333,Abnib 250mg Tablet,8403.76,8403.76,extreme_outlier
+12409,Adrisome 20mg Injection,4780.0,4780.0,extreme_outlier
+12435,Asponet 70 Injection,14580.0,14580.0,extreme_outlier
+12461,Adaly Injection,24900.0,24900.0,extreme_outlier
+12476,Abirakast 250mg Tablet,19500.0,19500.0,extreme_outlier
+13138,Advagraf 5mg Capsule PR,5000.0,5000.0,extreme_outlier
+13216,Azaplast Injection,3373.0,3373.0,extreme_outlier
+13284,ATSA Injection,4514.0,4514.0,extreme_outlier
+13400,Avastimab 400mg Injection,52500.0,52500.0,extreme_outlier
+13987,Avastimab 100mg Injection,18200.0,18200.0,extreme_outlier
+14081,Abitra Tablet,21900.0,21900.0,extreme_outlier
+14271,Adsunib 25 Capsule,3700.0,3700.0,extreme_outlier
+15010,Avangio Injection,36900.0,36900.0,extreme_outlier
+15098,Axitaxel 260 Injection,10800.0,10800.0,extreme_outlier
+15129,Andulgin 100mg Injection,12700.0,12700.0,extreme_outlier
+15155,Altaxel 250mg Injection,8100.0,8100.0,extreme_outlier
+15553,Azishil 100mg Injection,5022.0,5022.0,extreme_outlier
+15672,Azafect 100mg Injection,7800.0,7800.0,extreme_outlier
+16075,Abingem 1000mg Injection,6200.0,6200.0,extreme_outlier
+16170,Abatitor 250mg Tablet,9975.0,9975.0,extreme_outlier
+16212,Atsure 1.4gm Injection,5625.0,5625.0,extreme_outlier
+16416,Abiracure Tablet,31175.0,31175.0,extreme_outlier
+16628,Aromasin 25mg Tablet,5340.0,5340.0,extreme_outlier
+16646,Aggrifib Injection,5442.0,5442.0,extreme_outlier
+16933,Altaxel 300mg Infusion,11639.8,11639.8,extreme_outlier
+17021,Arbaz 60mg Injection,48000.0,48000.0,extreme_outlier
+17268,Advadox 20mg Injection,8064.0,8064.0,extreme_outlier
+17488,Atsure 1gm Injection,6496.18,6496.18,extreme_outlier
+17518,Adoxi 80mg Injection Combipack,10900.0,10900.0,extreme_outlier
+17583,Andulanaac 100 Injection,12500.0,12500.0,extreme_outlier
+17717,Arlcyn 150 Tablet,3966.66,3966.66,extreme_outlier
+17735,Azalive 100mg Injection,5043.11,5043.11,extreme_outlier
+17792,Antifol 500mg Injection,3905.17,3905.17,extreme_outlier
+17878,Azakem 100mg Injection,4665.0,4665.0,extreme_outlier
+19012,Abivori 200 Tablet,3600.0,3600.0,extreme_outlier
+19139,Amphocil 100mg Injection,11000.0,11000.0,extreme_outlier
+19192,Acopacli 100 Injection,3920.0,3920.0,extreme_outlier
+19505,Acostin 4.5Million iu Injection,3897.5,3897.5,extreme_outlier
+19757,Acogenib 250mg Tablet,5900.0,5900.0,extreme_outlier
+20101,Azalpho Injection,5350.0,5350.0,extreme_outlier
+20108,Abiracine 250mg Tablet,19500.0,19500.0,extreme_outlier
+20160,Abstet Tablet,29400.0,29400.0,extreme_outlier
+20468,Acozacit Injection,6440.0,6440.0,extreme_outlier
+20571,Abingem 1.4gm Injection,7500.0,7500.0,extreme_outlier
+20670,Adpaxil 300mg Injection,14300.0,14300.0,extreme_outlier
+20736,Abitate 250mg Powder for Injection,95000.0,95000.0,extreme_outlier
+21035,Acopacli 260 Injection,10400.0,10400.0,extreme_outlier
+21070,Acodocet 120mg Injection,14450.0,14450.0,extreme_outlier
+21311,Abatitor 250mg Tablet,19995.0,19995.0,extreme_outlier
+21356,Apidry 80mg Injection,9922.0,9922.0,extreme_outlier
+21559,Avangio Injection,13500.0,13500.0,extreme_outlier
+22304,Actoforan 500mg Injection,26700.0,26700.0,extreme_outlier
+22817,Acozolo 100 Capsule,11300.0,11300.0,extreme_outlier
+22823,Axidoxel 120 Injection,15840.0,15840.0,extreme_outlier
+24127,Acozolo 250 Capsule,25520.0,25520.0,extreme_outlier
+25797,Bonista Cartridge,7117.5,7117.5,extreme_outlier
+25827,Bonmax PTH 750mcg Solution for Injection,9159.0,9159.0,extreme_outlier
+25932,Brilinta 90mg Tablet,4980.0,4980.0,extreme_outlier
+26063,Berirab P Injection,6081.0,6081.0,extreme_outlier
+26096,Bortenat 2mg Injection,11300.0,11300.0,extreme_outlier
+26198,Buvalor 20mg Transdermal Patch,5266.0,5266.0,extreme_outlier
+26361,Bolstran 150mg Injection,10500.0,10500.0,extreme_outlier
+26404,Borviz 2.5 Injection,4607.46,4607.46,extreme_outlier
+26412,Bevatas 400 Solution for Infusion,39600.0,39600.0,extreme_outlier
+26495,Borviz 2mg Injection,3471.91,3471.91,extreme_outlier
+26528,Bryxta 400 Injection,99360.0,99360.0,extreme_outlier
+26605,Bendit 100mg Injection,3643.35,3643.35,extreme_outlier
+26616,Bevatas 100 Injection,9500.0,9500.0,extreme_outlier
+26626,Bonrange-PTH Injection,9500.0,9500.0,extreme_outlier
+26654,Bevacirel 400mg Injection,38856.34,38856.34,extreme_outlier
+26759,Bdenza 40mg Capsule,17983.91,17983.91,extreme_outlier
+26760,Biceltis 440mg Injection,75000.0,75000.0,extreme_outlier
+26777,Bivastat 250mg Injection,6930.0,6930.0,extreme_outlier
+26808,Bupreplast 10mcg/hr Transdermal Patch,3580.0,3580.0,extreme_outlier
+26825,Biomab 50mg Injection,72000.0,72000.0,extreme_outlier
+26832,Bioglandin 500mcg Injection,5850.0,5850.0,extreme_outlier
+26908,Biomab Egfr Injection 10ml,54350.0,54350.0,extreme_outlier
+26943,Bevetex 100mg Injection,12500.0,12500.0,extreme_outlier
+26978,Berirab P 750IU Injection,5714.28,5714.28,extreme_outlier
+27019,Bdparib 300 Tablet,54000.0,54000.0,extreme_outlier
+27069,Bdron 500 Tablet,21600.0,21600.0,extreme_outlier
+27107,Bortecad 2mg Injection,15201.5,15201.5,extreme_outlier
+27136,Bevacirel 100mg Injection,12356.89,12356.89,extreme_outlier
+27176,Boto Genie 50IU Injection,10000.0,10000.0,extreme_outlier
+27371,BONDRONAT 50 MG TABLET,4030.0,4030.0,extreme_outlier
+27438,Bortrac 2 Injection,4315.0,4315.0,extreme_outlier
+27457,Bryxta 100 Injection,16059.0,16059.0,extreme_outlier
+27460,Buminate Infusion,3938.0,3938.0,extreme_outlier
+27484,Biotas One Injection,16900.0,16900.0,extreme_outlier
+27487,Bortero Injection,12000.0,12000.0,extreme_outlier
+27514,Bdron 250mg Tablet,28440.0,28440.0,extreme_outlier
+27520,Beedan 50mg Tablet,8350.0,8350.0,extreme_outlier
+27526,Bue Touch 20mg Patch,3992.0,3992.0,extreme_outlier
+27583,Bevazza Injection,38915.0,38915.0,extreme_outlier
+27610,Baztop 2mg Injection,8200.0,8200.0,extreme_outlier
+27730,Bortezom 2mg Injection,6500.0,6500.0,extreme_outlier
+27769,Boto Genie 100IU Injection,14000.0,14000.0,extreme_outlier
+27847,Bevetex 300mg Injection,37000.0,37000.0,extreme_outlier
+27864,Biocure 2mg Injection,15852.4,15852.4,extreme_outlier
+27875,Bufatas IV Injection,8900.0,8900.0,extreme_outlier
+27887,Bortiad 2mg Injection,12036.0,12036.0,extreme_outlier
+27890,Bdparib 200 Tablet,45000.0,45000.0,extreme_outlier
+27929,Bosutris 400 Tablet,8900.0,8900.0,extreme_outlier
+27954,Bevarest 100mg Injection,13223.0,13223.0,extreme_outlier
+27992,Bryxta 300 Injection,27990.0,27990.0,extreme_outlier
+28013,Benzz 100mg Injection,4007.36,4007.36,extreme_outlier
+28089,Bosutris 500 Tablet,11000.0,11000.0,extreme_outlier
+28216,Bomastren Solution for Injection,12857.1,12857.1,extreme_outlier
+28407,Bonotiode 250mcg/ml Solution for Injection,13600.0,13600.0,extreme_outlier
+28497,Bdbrut Capsule,7200.0,7200.0,extreme_outlier
+28502,Bortenat 3.5mg Injection,4140.68,4140.68,extreme_outlier
+28516,Bevarest 400 Injection,43949.0,43949.0,extreme_outlier
+28520,Bonspark Injection,7500.0,7500.0,extreme_outlier
+28565,Bdsure 22.5mg Injection,12698.43,12698.43,extreme_outlier
+28576,Bosuvi 100mg Tablet,5450.0,5450.0,extreme_outlier
+28582,Byetta 10mcg Pen,6957.0,6957.0,extreme_outlier
+28662,Brumica 50mg Injection,5950.0,5950.0,extreme_outlier
+28689,Bevicra Injection,53700.0,53700.0,extreme_outlier
+28712,Besponsa 1mg Injection,330000.0,330000.0,extreme_outlier
+28723,Betaferon 250mcg Injection,6957.5,6957.5,extreme_outlier
+28759,Benzz 180 Injection,4776.89,4776.89,extreme_outlier
+28766,Bdsure 11.25mg Injection,7661.99,7661.99,extreme_outlier
+28832,Beedan 70mg Tablet,13650.0,13650.0,extreme_outlier
+28901,Brufungin 70 Injection,16000.0,16000.0,extreme_outlier
+28983,Brumica 100mg Injection,12999.0,12999.0,extreme_outlier
+29030,Borviz 3.5 Injection,6245.39,6245.39,extreme_outlier
+29202,Bdnab 100mg Injection,9900.0,9900.0,extreme_outlier
+29210,Bryxta 400 Injection,43369.4,43369.4,extreme_outlier
+29218,Bosutris 100 Tablet,11000.0,11000.0,extreme_outlier
+29236,Bivasave 250mg Injection,9060.95,9060.95,extreme_outlier
+29267,Brufungin 50 Injection,15000.0,15000.0,extreme_outlier
+29349,Bortero 3.5mg Injection,17000.0,17000.0,extreme_outlier
+29353,Bevacizab Injection,17990.0,17990.0,extreme_outlier
+29379,Bondronat 6mg Injection,13950.0,13950.0,extreme_outlier
+29520,Biodronate 90mg Injection,4640.0,4640.0,extreme_outlier
+29568,Bortemap 2mg Injection,12500.0,12500.0,extreme_outlier
+29611,Bevicra Injection,19700.0,19700.0,extreme_outlier
+29715,Bdcaspo 70mg Injection,9000.0,9000.0,extreme_outlier
+29716,Bosuvi 500 Tablet,10629.25,10629.25,extreme_outlier
+29717,Bevacizab Injection,48990.0,48990.0,extreme_outlier
+29822,Bortetor 2 Injection,11982.0,11982.0,extreme_outlier
+29881,Borzomed 3.5mg Injection,6120.0,6120.0,extreme_outlier
+29890,Bortetrust 2 Injection,12499.25,12499.25,extreme_outlier
+30115,Bonapam 90mg Injection,5220.0,5220.0,extreme_outlier
+30210,Bortirel Injection,11982.16,11982.16,extreme_outlier
+30223,Biramet 500mg Tablet,38000.0,38000.0,extreme_outlier
+30281,Baximib 2mg Injection,15727.4,15727.4,extreme_outlier
+30348,BD-Taxel 100 Injection,3600.0,3600.0,extreme_outlier
+30431,Bendawel 100mg Injection,7500.0,7500.0,extreme_outlier
+30497,Bretolap Tablet,5990.0,5990.0,extreme_outlier
+30520,Busulmax 60 Injection,6500.0,6500.0,extreme_outlier
+30712,BD-Taxel 260 Injection,9000.0,9000.0,extreme_outlier
+30728,BLOZZOM 3.75 MG INJECTION,4000.0,4000.0,extreme_outlier
+30729,Broteoz 2mg Injection,10800.0,10800.0,extreme_outlier
+30762,Bdpoma Capsule,4500.0,4500.0,extreme_outlier
+30882,Borzomed 2mg Injection,13656.0,13656.0,extreme_outlier
+30901,Bdpoma Capsule,7272.0,7272.0,extreme_outlier
+30942,Bevaro 100mg Injection,18000.0,18000.0,extreme_outlier
+30959,Bivamax 250mg Injection,5428.9,5428.9,extreme_outlier
+31081,BortePlus 2mg Injection,12499.29,12499.29,extreme_outlier
+31407,Bevaxizab 400mg Injection,53888.0,53888.0,extreme_outlier
+31461,Bevnexxa 400mg Injection,39000.0,39000.0,extreme_outlier
+31648,Bonapam 60mg Injection,4200.0,4200.0,extreme_outlier
+31795,Bortiva 2mg Injection,12495.0,12495.0,extreme_outlier
+31866,Benzoxel 80 Injection,13200.0,13200.0,extreme_outlier
+31903,Boletraaz 5mg Tablet,19800.0,19800.0,extreme_outlier
+31941,Borzomed 2.5mg Injection,4500.0,4500.0,extreme_outlier
+31998,Baraclude Oral Solution,6210.0,6210.0,extreme_outlier
+32001,Bivaflo 250mg Injection,6290.0,6290.0,extreme_outlier
+32211,BD-Taxel 300 Injection,10800.0,10800.0,extreme_outlier
+32248,Biokinase 1500000IU Injection,3400.0,3400.0,extreme_outlier
+32251,Boletraaz 10mg Tablet,29700.0,29700.0,extreme_outlier
+32352,Bivacard 250mg Injection,8571.42,8571.42,extreme_outlier
+32355,Bortirel 3.5mg Injection,3678.93,3678.93,extreme_outlier
+32541,Biogem 1000mg Injection,6145.0,6145.0,extreme_outlier
+32646,Bivacs 250mg Injection,9198.23,9198.23,extreme_outlier
+32717,Benzoxel 20 Injection,4500.0,4500.0,extreme_outlier
+32899,Bedamax 100 Injection,7542.0,7542.0,extreme_outlier
+33308,Bingeff 250 Tablet,4170.0,4170.0,extreme_outlier
+34666,Concerta 18mg Tablet,4130.0,4130.0,extreme_outlier
+35091,Covishield Vaccine,0.0,0.0,zero
+35113,Cresemba 100mg Capsule,43139.0,43139.0,extreme_outlier
+35245,Cancidas 50mg Injection,14115.0,14115.0,extreme_outlier
+35252,CA Atra 10 Softgel Capsule,8700.0,8700.0,extreme_outlier
+35364,Colistin 4.5Million IU Injection,4157.0,4157.0,extreme_outlier
+35372,Crifos 4gm Injection,5270.76,5270.76,extreme_outlier
+35394,Cipremi Injection,4000.0,4000.0,extreme_outlier
+35518,Cabotres 40 Tablet,14000.0,14000.0,extreme_outlier
+35598,Cresp 100 Injection,5690.0,5690.0,extreme_outlier
+35654,Cipanec 50mg/300mg/300mg Tablet,3750.0,3750.0,extreme_outlier
+35714,Candipoz-GR Tablet,4687.0,4687.0,extreme_outlier
+35740,Caspogin 50mg Injection,12087.5,12087.5,extreme_outlier
+35755,Caspogin 70mg Injection,12087.5,12087.5,extreme_outlier
+35782,Cresp 60mcg Injection,4900.0,4900.0,extreme_outlier
+35856,Casfung 50mg Injection,3999.0,3999.0,extreme_outlier
+35920,Curosurf 80mg Injection,12280.0,12280.0,extreme_outlier
+35939,Cresp Onco 200mcg Injection,10570.0,10570.0,extreme_outlier
+35995,Cyramza 500mg Injection,257532.0,257532.0,extreme_outlier
+36088,Cabotres 20 Tablet,8500.0,8500.0,extreme_outlier
+36100,Canmab 440mg Injection,59981.6,59981.6,extreme_outlier
+36183,Carfilnat Injection,9990.0,9990.0,extreme_outlier
+36184,Cytoflu 500mg Tablet,13500.0,13500.0,extreme_outlier
+36193,Cresp 500 Injection,26425.0,26425.0,extreme_outlier
+36203,Cizumab 400 Solution for Infusion,43859.0,43859.0,extreme_outlier
+36204,Concerta 36mg Tablet,5150.0,5150.0,extreme_outlier
+36228,Comfora Capsule,6050.0,6050.0,extreme_outlier
+36242,Cabotib 40 Tablet,8600.0,8600.0,extreme_outlier
+36322,Cubicin 350mg Injection,5019.42,5019.42,extreme_outlier
+36414,Cipleumab 40mg Injection,18000.0,18000.0,extreme_outlier
+36416,Cabolong 40mg Tablet,7800.0,7800.0,extreme_outlier
+36617,Cymgal Tablet,5840.43,5840.43,extreme_outlier
+36752,Cancidas 70mg Injection,14685.0,14685.0,extreme_outlier
+36941,Casodex 50mg Tablet,5787.0,5787.0,extreme_outlier
+37005,Covaxin Vaccine,0.0,0.0,zero
+37145,Concerta 54mg Tablet,6180.0,6180.0,extreme_outlier
+37201,Cytax 100mg Injection,3787.75,3787.75,extreme_outlier
+37296,Casfung 70mg Injection,4379.0,4379.0,extreme_outlier
+37458,Coly Monas 4.5 Injection,5678.0,5678.0,extreme_outlier
+37513,Cellcept Oral Suspension,9725.0,9725.0,extreme_outlier
+37755,Coly Monas 3 Injection,4059.0,4059.0,extreme_outlier
+37767,Cladrim 10mg Injection,12182.0,12182.0,extreme_outlier
+37896,Cytax 260mg Injection,8722.0,8722.0,extreme_outlier
+38121,Cytogem 1000mg Injection,6836.0,6836.0,extreme_outlier
+38313,Cabolong Tablet,9500.0,9500.0,extreme_outlier
+38332,Celostatin Lar 20mg Injection,32000.0,32000.0,extreme_outlier
+38388,Cabdual 40mg Tablet,9990.0,9990.0,extreme_outlier
+38401,Citafine 1gm Injection,6132.0,6132.0,extreme_outlier
+38611,Cytax 300 Injection,10334.0,10334.0,extreme_outlier
+38691,Carzomib 60mg Injection,12100.0,12100.0,extreme_outlier
+39039,Cyclophil ME Oral Solution,4856.0,4856.0,extreme_outlier
+39061,Celvestrant PFS Injection,10889.46,10889.46,extreme_outlier
+39084,Canidula Injection,9799.0,9799.0,extreme_outlier
+39267,Curosurf 120mg Injection,9240.7,9240.7,extreme_outlier
+39275,Cyramza 100mg Injection,51546.0,51546.0,extreme_outlier
+39351,Cyendiv 150mg Soft Gelatin Capsule,25985.0,25985.0,extreme_outlier
+39563,Chemofit 250mg Tablet,3388.81,3388.81,extreme_outlier
+39687,Cizumab 100 Solution for Infusion,11838.0,11838.0,extreme_outlier
+39965,Cytomab 500mg Injection,38541.44,38541.44,extreme_outlier
+40479,Cmvigone 450 Tablet,3500.0,3500.0,extreme_outlier
+40487,Cabotib 60 Tablet,13000.0,13000.0,extreme_outlier
+40569,Celostatin 10mg Injection,21000.0,21000.0,extreme_outlier
+40777,Cresp Onco 100mcg Injection,5690.0,5690.0,extreme_outlier
+40816,Canmab 150mg Injection,21430.5,21430.5,extreme_outlier
+40957,Cytotect 10% Injection,6983.0,6983.0,extreme_outlier
+40974,Cytoflu 500mg Tablet,7000.0,7000.0,extreme_outlier
+40996,Cabotib 20 Tablet,4900.0,4900.0,extreme_outlier
+41026,Cyendiv 100mg Soft Gelatin Capsule,12992.5,12992.5,extreme_outlier
+41374,Caspogard 50mg Injection,5500.0,5500.0,extreme_outlier
+41531,Consium 100mg Injection,4712.0,4712.0,extreme_outlier
+41700,Casocan 70mg Injection,16000.0,16000.0,extreme_outlier
+41767,Candidal 50mg Injection,9850.0,9850.0,extreme_outlier
+41933,Cadinib 400mg Tablet,3675.15,3675.15,extreme_outlier
+42065,Casogyn 50mg Injection,9000.0,9000.0,extreme_outlier
+42283,Chemodoc 120mg Injection,15370.0,15370.0,extreme_outlier
+42410,Colistin 4.5Million IU Injection,4139.0,4139.0,extreme_outlier
+42653,CELLCEPT 250 MG / ML SUSPENSION,8000.0,8000.0,extreme_outlier
+42675,Celbira Tablet,36000.0,36000.0,extreme_outlier
+42699,Celdach 100mg Injection,3420.0,3420.0,extreme_outlier
+42803,Cabaxan Injection,11041.92,11041.92,extreme_outlier
+42881,Celtere 120mg Injection,13120.0,13120.0,extreme_outlier
+42977,Caspledge Injection,4999.0,4999.0,extreme_outlier
+43149,Celrixafor Injection,72000.0,72000.0,extreme_outlier
+43233,Citafine 1400mg Injection,7500.0,7500.0,extreme_outlier
+43308,Celstemx 24mg Injection,29000.0,29000.0,extreme_outlier
+43425,Celgem 1000mg Injection,6345.22,6345.22,extreme_outlier
+43765,Celtax 300mg Injection,9495.23,9495.23,extreme_outlier
+43914,Capsain 50mg Injection,7980.0,7980.0,extreme_outlier
+43978,Cfara Injection,14503.9,14503.9,extreme_outlier
+43993,Celzar 1000mg Injection,5168.5,5168.5,extreme_outlier
+44045,Cazat Injection,25000.0,25000.0,extreme_outlier
+44159,Casporan 50mg Injection,9568.0,9568.0,extreme_outlier
+44188,Cagin 50mg Injection,9300.0,9300.0,extreme_outlier
+44240,Cytax 200mg Injection,7463.0,7463.0,extreme_outlier
+44244,Chemodoc 80mg Injection,4597.16,4597.16,extreme_outlier
+44372,Coligyl 4.5MIU Injection,5850.0,5850.0,extreme_outlier
+44384,Celtax 260mg Injection,9000.0,9000.0,extreme_outlier
+44477,Carnumax 100 Injection,4800.0,4800.0,extreme_outlier
+44520,Candidal 70mg Injection,9850.0,9850.0,extreme_outlier
+44817,Casfungen 50mg Injection,10777.0,10777.0,extreme_outlier
+44827,Cricolist 3MIU Injection,3403.0,3403.0,extreme_outlier
+44876,Carustine 100mg Injection,4300.0,4300.0,extreme_outlier
+45016,C Bactum 500mg/500mg Injection,31069.0,31069.0,extreme_outlier
+45024,Caspogard 70mg Injection,10500.0,10500.0,extreme_outlier
+45080,Celtere 80mg Injection,9990.0,9990.0,extreme_outlier
+45127,Cilast 500mg/500mg Injection,3590.0,3590.0,extreme_outlier
+45216,Canducid 50 Injection,8125.6,8125.6,extreme_outlier
+45416,Carmuther 100 Injection,4255.0,4255.0,extreme_outlier
+45518,Cytomab 100mg Injection,7138.03,7138.03,extreme_outlier
+45540,Casfungen 70mg Injection,10777.0,10777.0,extreme_outlier
+45637,Caspledge 70mg Injection,4999.0,4999.0,extreme_outlier
+45673,Carbotin 450mg Injection,4450.0,4450.0,extreme_outlier
+45710,Candipoz Oral Suspension,14500.0,14500.0,extreme_outlier
+45731,Colinex 3MIU Powder for Injection,3549.0,3549.0,extreme_outlier
+45917,Cantret Capsule,5055.0,5055.0,extreme_outlier
+45947,Capsain 70mg Injection,7980.0,7980.0,extreme_outlier
+46126,Casponex 70mg Injection,10000.0,10000.0,extreme_outlier
+46268,Casponex 50mg Injection,10000.0,10000.0,extreme_outlier
+46322,Cimivir 400mg Tablet,19038.1,19038.1,extreme_outlier
+46400,Cantop 2.5mg Injection,4430.15,4430.15,extreme_outlier
+46557,Colisig 4.5 Injection,3878.3,3878.3,extreme_outlier
+46746,Colinex 4.5MIU Injection,4749.0,4749.0,extreme_outlier
+46925,Coligyl 3MIU Injection,3910.0,3910.0,extreme_outlier
+46926,Cadria L 2mg Injection,6766.0,6766.0,extreme_outlier
+46998,Caveolin Ptx 100mg Injection,6111.0,6111.0,extreme_outlier
+47159,Colina 4.5MIU Injection,4490.0,4490.0,extreme_outlier
+47191,Cancigin 50mg Injection,9990.0,9990.0,extreme_outlier
+47659,Caspercid 70mg Injection,13088.81,13088.81,extreme_outlier
+47817,Casjol 50 Injection,8900.0,8900.0,extreme_outlier
+47846,Cancigin 70mg Injection,9990.0,9990.0,extreme_outlier
+48048,Clixel 300mg Injection,11014.5,11014.5,extreme_outlier
+48383,Caelyx 2mg Infusion,48850.0,48850.0,extreme_outlier
+48541,Canducid 70mg Injection,8477.13,8477.13,extreme_outlier
+48666,Chemotax 100mg Injection,3630.0,3630.0,extreme_outlier
+48705,Cabazirix 60mg Injection,19272.29,19272.29,extreme_outlier
+48747,Carboteen 450mg Injection,4450.0,4450.0,extreme_outlier
+48869,Chemotax 260mg Injection,9430.0,9430.0,extreme_outlier
+48988,Crizalk 200mg Capsule,100177.5,100177.5,extreme_outlier
+48989,Crizalk 250mg Capsule,106270.25,106270.25,extreme_outlier
+49004,Chemobine 1gm Injection,5100.0,5100.0,extreme_outlier
+49008,Critposa 18mg Injection,7993.0,7993.0,extreme_outlier
+49068,Ciplastim 6mg Injection,5500.0,5500.0,extreme_outlier
+49114,Casponova 50mg Injection,9000.0,9000.0,extreme_outlier
+49133,Colbestin 4.5MIU Injection,3990.0,3990.0,extreme_outlier
+49170,Critizen 1000mg Injection,3450.0,3450.0,extreme_outlier
+49189,Carbokem Novo 600mg Injection,3601.19,3601.19,extreme_outlier
+49545,Casporan 70mg Injection,10480.0,10480.0,extreme_outlier
+49807,Cimivir-L Tablet,26000.0,26000.0,extreme_outlier
+49834,Capscare 500mg Tablet,3850.0,3850.0,extreme_outlier
+50387,Cbfos 4gm Injection,4699.0,4699.0,extreme_outlier
+50491,Capofin 70mg Injection,9850.0,9850.0,extreme_outlier
+50499,Celomide 25 Capsule,4000.0,4000.0,extreme_outlier
+50734,Country Life Glycine 500mg Tablet,8099.0,8099.0,extreme_outlier
+50765,Cabapan Injection,19947.5,19947.5,extreme_outlier
+50982,Camto 100mg Injection,15400.0,15400.0,extreme_outlier
+51045,Citabol 1400mg Injection,9100.0,9100.0,extreme_outlier
+51205,Capofin 50mg Injection,9850.0,9850.0,extreme_outlier
+51224,Chemotere 120mg Injection,14200.0,14200.0,extreme_outlier
+51361,Chemobort Injection,11950.0,11950.0,extreme_outlier
+51381,Celzar 1400mg Injection,7400.0,7400.0,extreme_outlier
+52227,Cytomustine 100mg Injection,6900.0,6900.0,extreme_outlier
+52231,Corlide Depot 3.75mg Injection,4400.0,4400.0,extreme_outlier
+52244,Caspercid 50mg Injection,14397.68,14397.68,extreme_outlier
+52639,Clotide 0.75mg/ml Infusion,8500.0,8500.0,extreme_outlier
+52769,Cedroin 90mg Injection,3490.0,3490.0,extreme_outlier
+52984,Cabocyta 60mg Injection,31500.0,31500.0,extreme_outlier
+53765,Clixel 100mg Injection,3720.0,3720.0,extreme_outlier
+53985,Casviogin 50mg Injection,9995.0,9995.0,extreme_outlier
+54434,Ctexil 100mg Injection,5000.0,5000.0,extreme_outlier
+54435,Cetexel 80mg Injection,10900.0,10900.0,extreme_outlier
+54700,Carbocare 450mg Injection,3450.0,3450.0,extreme_outlier
+55439,Chemotere 80mg Injection,10925.0,10925.0,extreme_outlier
+56579,Ctexil 260mg Injection,10100.0,10100.0,extreme_outlier
+56844,Coloplate 100mg Injection,4690.0,4690.0,extreme_outlier
+58223,Calquence 100mg Capsule,181765.0,181765.0,extreme_outlier
+58230,Campto 100mg Injection,19950.0,19950.0,extreme_outlier
+58562,Denu Injection,20000.0,20000.0,extreme_outlier
+58885,Durolane 20mg Injection,18847.5,18847.5,extreme_outlier
+58908,Dyfira 240 Capsule DR,4980.0,4980.0,extreme_outlier
+58964,Darbotin 40 Injection,3572.5,3572.5,extreme_outlier
+59143,Darzalex 400mg Injection,75500.0,75500.0,extreme_outlier
+59166,Denosurel 120mg Injection,28500.0,28500.0,extreme_outlier
+59572,Docetax 120mg Injection,7000.0,7000.0,extreme_outlier
+59611,Dasatrue 50mg Tablet,6500.0,6500.0,extreme_outlier
+59748,Doceaqualip 80mg Injection,20710.0,20710.0,extreme_outlier
+59858,Dasanat 50 Tablet,6500.0,6500.0,extreme_outlier
+59922,Darba 60mcg Injection,3848.25,3848.25,extreme_outlier
+59926,Darbotin 60 Injection,4455.36,4455.36,extreme_outlier
+59933,Daruvir 600mg Tablet,10975.47,10975.47,extreme_outlier
+59940,Decapeptyl Depot Injection,7259.85,7259.85,extreme_outlier
+59959,Dasatrue 70mg Tablet,8500.0,8500.0,extreme_outlier
+60006,Dysport 500IU Injection,28970.0,28970.0,extreme_outlier
+60011,Degapride 80mg Injection,13000.0,13000.0,extreme_outlier
+60071,Daslemia 100 Tablet,3745.0,3745.0,extreme_outlier
+60203,Denolite Injection,22000.0,22000.0,extreme_outlier
+60257,Deghor 80 Injection,13100.0,13100.0,extreme_outlier
+60273,Dapmicin 350mg Injection,5890.0,5890.0,extreme_outlier
+60302,Doriglen Injection,5321.0,5321.0,extreme_outlier
+60445,Dacotin 100 Infusion,6940.0,6940.0,extreme_outlier
+60448,Daxotel 120mg Injection,16117.93,16117.93,extreme_outlier
+60562,Deflux Injection,39500.0,39500.0,extreme_outlier
+60746,Desrem Injection,4800.0,4800.0,extreme_outlier
+60751,Denaxa Injection,17000.0,17000.0,extreme_outlier
+60767,Dacotin 50 Injection,3375.62,3375.62,extreme_outlier
+60796,Darzalex Injection,18900.0,18900.0,extreme_outlier
+60913,Darbitop Injection,4500.0,4500.0,extreme_outlier
+61181,Dyronib 50mg Tablet,13000.0,13000.0,extreme_outlier
+61245,Durart-R 450 Tablet,9000.0,9000.0,extreme_outlier
+61420,Dacihep 60mg Tablet,5000.0,5000.0,extreme_outlier
+61430,Daslemia 50mg Tablet,3745.0,3745.0,extreme_outlier
+61482,Deghor 120 Injection,17100.0,17100.0,extreme_outlier
+61501,Degapride 120mg Injection,17000.0,17000.0,extreme_outlier
+61547,Denorange Injection,21000.0,21000.0,extreme_outlier
+61740,Daslemia 70 Tablet,4995.0,4995.0,extreme_outlier
+61793,Dapute 350mg Injection,4949.0,4949.0,extreme_outlier
+61800,Dacogen Injection,61430.0,61430.0,extreme_outlier
+62170,Dalsiclear 60 Tablet,6000.0,6000.0,extreme_outlier
+62241,Dasania 50mg Tablet,7900.0,7900.0,extreme_outlier
+62283,Doceaqualip 20mg Injection,5178.0,5178.0,extreme_outlier
+62413,Daxotel 80mg Injection,11513.12,11513.12,extreme_outlier
+62425,Degalix 80 Injection,14400.0,14400.0,extreme_outlier
+62565,Dacotin RTU 100 Injection,4904.31,4904.31,extreme_outlier
+62641,DOCETERO 120 MG INJECTION,14000.0,14000.0,extreme_outlier
+62649,Decitax 30mg Injection,5980.0,5980.0,extreme_outlier
+62776,Dulaedge 100mg Injection,9257.13,9257.13,extreme_outlier
+62869,Dorilon 500mg Injection,4699.0,4699.0,extreme_outlier
+62905,Decitex 50mg Injection,6229.39,6229.39,extreme_outlier
+62910,Darbelife 200 Injection,10450.0,10450.0,extreme_outlier
+62963,Dulafix 100mg Injection,8666.66,8666.66,extreme_outlier
+63019,Dorvo 500mg Injection,3446.06,3446.06,extreme_outlier
+63034,Dpoetin 60mcg Injection,4995.0,4995.0,extreme_outlier
+63091,Dtaxane 120mg Injection,17245.2,17245.2,extreme_outlier
+63125,Daptobio 350mg Injection,4228.0,4228.0,extreme_outlier
+63166,Daruvir 600 R Tablet,9791.04,9791.04,extreme_outlier
+63380,Dasamyl 50mg Tablet,3450.0,3450.0,extreme_outlier
+63494,Docetere 80mg Injection,11760.8,11760.8,extreme_outlier
+63497,Doricrit 500mg Injection,3520.0,3520.0,extreme_outlier
+63578,Degrinta 120mg Injection,29375.0,29375.0,extreme_outlier
+63711,Docel 120mg Injection,14500.0,14500.0,extreme_outlier
+63729,Dasapan 50 Tablet,6500.0,6500.0,extreme_outlier
+63782,Danavir 600 Tablet,11000.0,11000.0,extreme_outlier
+63813,Daclahep 60mg Tablet,6000.0,6000.0,extreme_outlier
+63925,Derise 200 Injection,9600.0,9600.0,extreme_outlier
+64001,Daptojub 350mg Injection,4600.0,4600.0,extreme_outlier
+64101,Docetere 120mg Injection,15378.3,15378.3,extreme_outlier
+64107,DOCETERO 80 MG INJECTION,10000.0,10000.0,extreme_outlier
+64150,Docet 20mg Injection,4633.0,4633.0,extreme_outlier
+64196,Decitas 30 Injection,3562.52,3562.52,extreme_outlier
+64238,Degrinta 80mg Injection,14700.0,14700.0,extreme_outlier
+64296,Degarel 80mg Injection,13000.0,13000.0,extreme_outlier
+64420,Dasanat 20 Tablet,3893.75,3893.75,extreme_outlier
+64441,Dasashil 100mg Tablet,6750.0,6750.0,extreme_outlier
+64510,Daruvir  800 R Tablet,6398.78,6398.78,extreme_outlier
+64547,Daclacure 60mg Tablet,6300.0,6300.0,extreme_outlier
+64623,Dasashil 50mg Tablet,6440.0,6440.0,extreme_outlier
+64642,Daltehep 10000IU Injection,4400.0,4400.0,extreme_outlier
+64662,Darbelife 100mcg Injection,5750.0,5750.0,extreme_outlier
+64690,Degalix 120 Injection,17100.0,17100.0,extreme_outlier
+64722,Daxotel 20mg Injection,3819.61,3819.61,extreme_outlier
+64757,Dulazar 100mg Injection,9899.0,9899.0,extreme_outlier
+64774,Decita Injection,4500.0,4500.0,extreme_outlier
+64857,Daptovan 350mg Injection,5300.0,5300.0,extreme_outlier
+64895,Dasafav 50 Tablet,7200.0,7200.0,extreme_outlier
+64938,Dulavin Injection,9950.0,9950.0,extreme_outlier
+64981,Degalyn 120 Injection,37000.0,37000.0,extreme_outlier
+64994,Daptocure 350mg Injection,4577.13,4577.13,extreme_outlier
+65138,Dasamed 100mg Tablet,5310.0,5310.0,extreme_outlier
+65168,Decintas 50 Injection,4250.5,4250.5,extreme_outlier
+65227,Dasamyl 100mg Tablet,3450.0,3450.0,extreme_outlier
+65231,Docetere 20mg Injection,3840.8,3840.8,extreme_outlier
+65360,Dasania 20mg Tablet,4800.0,4800.0,extreme_outlier
+65614,Dori 500mg Injection,4750.0,4750.0,extreme_outlier
+65666,DU Knib 250mg Tablet,8100.0,8100.0,extreme_outlier
+65706,Dyronib 70mg Tablet,18999.0,18999.0,extreme_outlier
+65747,Docecad 120mg Injection,16354.2,16354.2,extreme_outlier
+65832,Doripik 500mg Injection,3999.0,3999.0,extreme_outlier
+65933,Darbatitor 60mcg Injection,4505.9,4505.9,extreme_outlier
+65968,Dasamed 50mg Tablet,5400.0,5400.0,extreme_outlier
+65972,Dasakast 70mg Tablet,8500.0,8500.0,extreme_outlier
+65986,Doxulip 20mg Injection,7890.0,7890.0,extreme_outlier
+65990,Dukinase 50000IU Injection,3600.0,3600.0,extreme_outlier
+66073,Deczuba 50mg Injection,3700.0,3700.0,extreme_outlier
+66151,Docshil 120mg Injection,15000.0,15000.0,extreme_outlier
+66154,Dyronib 20mg Tablet,7000.0,7000.0,extreme_outlier
+66184,Derise 100 Pre-filled Syringe,5200.0,5200.0,extreme_outlier
+66249,Docel 80mg Injection,12000.0,12000.0,extreme_outlier
+66283,Degalyn 80 Injection,14800.0,14800.0,extreme_outlier
+66363,Denem 500mg Injection,4499.0,4499.0,extreme_outlier
+66411,Decima 50mg Injection,5416.0,5416.0,extreme_outlier
+66547,Docemax 120mg Injection,14916.0,14916.0,extreme_outlier
+66599,Decitas Injection,4250.5,4250.5,extreme_outlier
+66865,Dtaxane 80mg Injection,10500.0,10500.0,extreme_outlier
+66935,Denrit 250mg Tablet,4175.64,4175.64,extreme_outlier
+66987,Daclitof 60mg Tablet,5759.21,5759.21,extreme_outlier
+67074,Dasacine 50mg Tablet,6455.0,6455.0,extreme_outlier
+67094,D-Tail 120 Injection,12100.0,12100.0,extreme_outlier
+67211,Doceright 120mg Injection,15500.0,15500.0,extreme_outlier
+67370,Doxulip 50mg Injection,18250.0,18250.0,extreme_outlier
+67435,Daclawin 60mg Tablet,6500.0,6500.0,extreme_outlier
+67502,Daclafab 60mg Tablet,5772.78,5772.78,extreme_outlier
+67681,Dactovin 60mg Tablet,6000.0,6000.0,extreme_outlier
+67803,D-Tail 80 Injection,10433.5,10433.5,extreme_outlier
+67855,Docetrust 120 Injection,13359.0,13359.0,extreme_outlier
+67957,Dacoplice 15mg Tablet,44500.0,44500.0,extreme_outlier
+67958,Dacoplice 45mg Tablet,65000.0,65000.0,extreme_outlier
+67959,Dacoplice 30mg Tablet,61000.0,61000.0,extreme_outlier
+68111,DEBRIT 250MG TABLET,4730.0,4730.0,extreme_outlier
+68120,Daclacure 30mg Tablet,4000.0,4000.0,extreme_outlier
+68153,Dori Nxt 500mg Injection,3999.0,3999.0,extreme_outlier
+68460,Dasamyl 70mg Tablet,4450.0,4450.0,extreme_outlier
+68529,Dasamed 70mg Tablet,7200.0,7200.0,extreme_outlier
+68544,DC Fill 120mg Injection,15000.0,15000.0,extreme_outlier
+68643,Doceon 120mg Injection,15300.0,15300.0,extreme_outlier
+68712,Docecad 80mg Injection,13541.7,13541.7,extreme_outlier
+68919,Docemaps 120mg Injection,15500.0,15500.0,extreme_outlier
+68949,Dukinase 100000IU Injection,6520.0,6520.0,extreme_outlier
+69048,Docefrez 80mg Injection,9500.0,9500.0,extreme_outlier
+69055,Docitin 80mg Injection,10000.0,10000.0,extreme_outlier
+69162,Docemax 80mg Injection,11560.0,11560.0,extreme_outlier
+69182,Docetrust 80 Injection,11900.0,11900.0,extreme_outlier
+69183,Docezap 120mg Injection,13761.9,13761.9,extreme_outlier
+69254,Doxel 80mg Injection,7500.0,7500.0,extreme_outlier
+69320,Decitafect 50mg Injection,7500.0,7500.0,extreme_outlier
+69322,Doceright 20mg Injection,4200.0,4200.0,extreme_outlier
+69369,Docenat 80mg Injection,11000.0,11000.0,extreme_outlier
+69371,Docitin 20mg Injection,3500.0,3500.0,extreme_outlier
+69372,Doxaz 80mg Injection,8571.42,8571.42,extreme_outlier
+69393,Docecare 120mg Injection,14570.0,14570.0,extreme_outlier
+69412,Doceon 80mg Injection,9800.0,9800.0,extreme_outlier
+69514,Doritag 500mg Injection,3950.0,3950.0,extreme_outlier
+69766,Docemaps 80mg Injection,12240.0,12240.0,extreme_outlier
+69918,Docetec 120mg Injection,15290.0,15290.0,extreme_outlier
+69923,Docitin 120mg Injection,14500.0,14500.0,extreme_outlier
+70072,Detaxl 80mg Injection,13300.0,13300.0,extreme_outlier
+70437,Docezap 80mg Injection,11817.1,11817.1,extreme_outlier
+70486,Dukinase 75000IU Injection,4800.0,4800.0,extreme_outlier
+70584,Docepar 120mg Injection,15000.0,15000.0,extreme_outlier
+70662,Denzogram Injection,3400.0,3400.0,extreme_outlier
+70870,Docepar 80mg Injection,10700.0,10700.0,extreme_outlier
+71104,Daclakem 60mg Tablet,6900.0,6900.0,extreme_outlier
+71679,Dorpivib 500 Injection,3600.0,3600.0,extreme_outlier
+71944,Docecare 20mg Injection,3690.0,3690.0,extreme_outlier
+72064,Docepar 20mg Injection,3500.0,3500.0,extreme_outlier
+72357,Encicarb Injection,3568.0,3568.0,extreme_outlier
+72464,Elaxim 40 Injection,43900.0,43900.0,extreme_outlier
+72488,Exemptia 40mg/0.8ml Injection,25000.0,25000.0,extreme_outlier
+72563,Evaparin Injection,3700.0,3700.0,extreme_outlier
+72698,Encicarb 1K Injection,5907.0,5907.0,extreme_outlier
+72705,Eleftha 440mg Injection,20481.11,20481.11,extreme_outlier
+72742,Etacept 25mg Injection,3500.0,3500.0,extreme_outlier
+72758,Emzumab 150mg Injection,11550.0,11550.0,extreme_outlier
+72793,Enbrel 50mg Injection,17170.0,17170.0,extreme_outlier
+72851,Erypeg 50mcg Injection,4447.0,4447.0,extreme_outlier
+72878,Etacept PFS Injection,7000.0,7000.0,extreme_outlier
+72884,Enzamide 40mg Tablet,11500.0,11500.0,extreme_outlier
+72886,Enzyl Capsule,6440.0,6440.0,extreme_outlier
+72893,Erlocip 150 Tablet,8638.24,8638.24,extreme_outlier
+72924,Eylea 40mg/ml Injection,56693.0,56693.0,extreme_outlier
+72925,Eraxis 100mg Injection,10518.2,10518.2,extreme_outlier
+73024,Espogen 20000IU Injection,5670.0,5670.0,extreme_outlier
+73057,Esentra 60mg Injection,20000.0,20000.0,extreme_outlier
+73075,Erlocip 100 Tablet,5417.22,5417.22,extreme_outlier
+73094,Elaxim 30 Injection,33000.0,33000.0,extreme_outlier
+73177,Enzyl 80 Capsule,6440.0,6440.0,extreme_outlier
+73192,Enfiera 500mg Injection,34123.3,34123.3,extreme_outlier
+73201,Erykine 10000IU Injection,3620.0,3620.0,extreme_outlier
+73205,Erypeg 75mcg Injection,6676.0,6676.0,extreme_outlier
+73230,Eporise 40000 Injection,10376.1,10376.1,extreme_outlier
+73372,Ednem Edta Injection,3840.0,3840.0,extreme_outlier
+73420,Erbitux 500mg Infusion,101110.0,101110.0,extreme_outlier
+73435,Erykine 40000IU Injection,13442.0,13442.0,extreme_outlier
+73528,Evermil 5 Tablet,5650.0,5650.0,extreme_outlier
+73539,Exelon Patch 10,5497.0,5497.0,extreme_outlier
+73579,Erypeg 100mcg Injection,8938.0,8938.0,extreme_outlier
+73611,Emgrast M 500mcg Injection,3582.0,3582.0,extreme_outlier
+73635,Eleftha 150mg Injection,6295.0,6295.0,extreme_outlier
+73653,Eczas 1gm Injection,3800.0,3800.0,extreme_outlier
+73753,Eligard Depot   22.5mg Injection,22650.0,22650.0,extreme_outlier
+73783,Erlonat 150 Tablet,9353.24,9353.24,extreme_outlier
+73829,Erbitux 100mg Infusion,94544.4,94544.4,extreme_outlier
+73870,ENBREL 25 MG INJECTION,8700.0,8700.0,extreme_outlier
+73916,Emtig 50mg Injection,5130.1,5130.1,extreme_outlier
+74053,Emglobulin 5% Solution,13190.0,13190.0,extreme_outlier
+74055,Eloira Hormonal Intrauterine system,3785.0,3785.0,extreme_outlier
+74060,Exemptia 20mg/0.4ml Injection,25000.0,25000.0,extreme_outlier
+74170,Enzamide 80 Capsule,11500.0,11500.0,extreme_outlier
+74199,Entehep 1 Tablet,3924.0,3924.0,extreme_outlier
+74207,Ematra Capsule,9000.0,9000.0,extreme_outlier
+74392,Evermil 10 Tablet,7450.0,7450.0,extreme_outlier
+74511,Erbitux 5mg/ml Solution for Infusion,18325.1,18325.1,extreme_outlier
+74617,Enzana Capsule,5700.0,5700.0,extreme_outlier
+74828,Erlonat 100mg Tablet,9990.0,9990.0,extreme_outlier
+74934,Emtreo Injection,15000.0,15000.0,extreme_outlier
+74961,Erlotero 150mg Tablet,9900.0,9900.0,extreme_outlier
+74986,Enfiera 100mg Injection,6613.5,6613.5,extreme_outlier
+75066,Exelon Transdermal Patch 5,5434.0,5434.0,extreme_outlier
+75085,Emucin 4gm Injection,4214.0,4214.0,extreme_outlier
+75256,Embremma Injection,19500.0,19500.0,extreme_outlier
+75267,Endfung 100mg Injection,10670.0,10670.0,extreme_outlier
+75269,Eribilin Injection,19500.0,19500.0,extreme_outlier
+75384,Exelon Patch 15,5544.0,5544.0,extreme_outlier
+75522,Everotas 5mg Tablet,14285.71,14285.71,extreme_outlier
+75559,Erypro Safe 40000IU Injection,10890.0,10890.0,extreme_outlier
+75607,Etibo 250mg Tablet,9900.0,9900.0,extreme_outlier
+75638,Eligard Depot   45mg Injection,36357.0,36357.0,extreme_outlier
+75758,Elaxim 50mg Injection,39500.0,39500.0,extreme_outlier
+75778,Erlotaz 150 Tablet,8870.4,8870.4,extreme_outlier
+75796,Enzuta 40mg Capsule,27500.0,27500.0,extreme_outlier
+75829,Ebunat 0.5mg Injection,19600.0,19600.0,extreme_outlier
+75985,Erleva 150mg Tablet,5750.0,5750.0,extreme_outlier
+75987,Evertor 5mg Tablet,9644.9,9644.9,extreme_outlier
+76261,EMARSA 350 MG INJECTION,3950.0,3950.0,extreme_outlier
+76360,Etbmed 150mg Tablet,6660.0,6660.0,extreme_outlier
+76391,Envira 40mg Injection,23437.5,23437.5,extreme_outlier
+76409,Eprex 10000IU Injection,4600.0,4600.0,extreme_outlier
+76474,Emval 450mg Tablet,5000.0,5000.0,extreme_outlier
+76486,Emtux 100mg Injection,7971.97,7971.97,extreme_outlier
+76492,Evertor 10mg Tablet,14690.87,14690.87,extreme_outlier
+76569,Eligard 7.5mg Injection,8650.0,8650.0,extreme_outlier
+76670,Epofer 40000IU Injection,9000.0,9000.0,extreme_outlier
+76774,Ertacos 1gm Injection,3600.0,3600.0,extreme_outlier
+76844,Encrpc 40mg Capsule,20298.72,20298.72,extreme_outlier
+76855,Eligard 45mg Injection,36357.0,36357.0,extreme_outlier
+77014,Enfeira 500mg Injection,40502.0,40502.0,extreme_outlier
+77081,Eptifab 0.75mg/ml Infusion,13550.0,13550.0,extreme_outlier
+77111,Eprex 40000IU/0.4ml Injection,13770.0,13770.0,extreme_outlier
+77240,Envocin 50mg Injection,7900.0,7900.0,extreme_outlier
+77448,Epotrust 10000IU Injection,3620.0,3620.0,extreme_outlier
+77452,Everbliss 5mg Tablet,5947.96,5947.96,extreme_outlier
+77600,Epbriv 0.44mg Injection,22000.0,22000.0,extreme_outlier
+77802,Entarica 1 Tablet,3550.0,3550.0,extreme_outlier
+77812,Erlot 150mg Tablet,13190.0,13190.0,extreme_outlier
+77828,Enfeira 100mg Injection,7375.39,7375.39,extreme_outlier
+77951,Erlot 100mg Tablet,7775.0,7775.0,extreme_outlier
+78040,Exelon Tts 13.3mg Transdermal Patch,4666.5,4666.5,extreme_outlier
+78060,Evelimus 5mg Tablet,19400.0,19400.0,extreme_outlier
+78131,Enbrol 25mg Injection,28740.0,28740.0,extreme_outlier
+78195,Elistin MX 4.5 MIU Injection,4450.0,4450.0,extreme_outlier
+78205,Everotas 10mg Tablet,30000.0,30000.0,extreme_outlier
+78235,Etbmed 100mg Tablet,3960.0,3960.0,extreme_outlier
+78246,Everbliss 10mg Tablet,10178.77,10178.77,extreme_outlier
+78356,Everomus 5 Tablet,19899.0,19899.0,extreme_outlier
+78369,Emtux Solution for Infusion,41565.77,41565.77,extreme_outlier
+78834,Evaira Injection,20995.0,20995.0,extreme_outlier
+78942,Erlib 100mg Tablet,3380.1,3380.1,extreme_outlier
+78986,Erlokem 100mg Tablet,8100.0,8100.0,extreme_outlier
+79066,Epotop 40000IU Injection,10265.0,10265.0,extreme_outlier
+79297,Erlokem 150mg Tablet,10908.46,10908.46,extreme_outlier
+79382,Eema R Fsh 300IU Injection,7500.0,7500.0,extreme_outlier
+79488,Etrasave 1000mg Injection,3550.0,3550.0,extreme_outlier
+79511,Emcitaben 1gm Injection,6000.0,6000.0,extreme_outlier
+79518,Emsulfan 60mg Injection,5500.0,5500.0,extreme_outlier
+79552,Evelimus 10mg Tablet,29400.0,29400.0,extreme_outlier
+79599,El-Hep 100IU Injection,5975.0,5975.0,extreme_outlier
+79778,ES Doce 80 Injection Combipack,10500.0,10500.0,extreme_outlier
+79782,Es Oxali 100 Injection,4000.0,4000.0,extreme_outlier
+79878,Erloday 150mg Tablet,3924.0,3924.0,extreme_outlier
+79911,Epotop 10000IU Injection,3664.5,3664.5,extreme_outlier
+79940,Evercan 10mg Tablet,18250.0,18250.0,extreme_outlier
+79961,Eptiflo 0.75mg/ml Infusion,8371.42,8371.42,extreme_outlier
+79976,Eskinase 1.5MIU Injection,3400.0,3400.0,extreme_outlier
+80029,Ethyol 500mg Injection,13088.0,13088.0,extreme_outlier
+80104,ES Gem 1000mg Injection,4922.0,4922.0,extreme_outlier
+80272,Es Pacli 260 Injection,12500.0,12500.0,extreme_outlier
+80386,Everomus 10mg Tablet,29899.0,29899.0,extreme_outlier
+80750,Episar 100mg Injection,4500.0,4500.0,extreme_outlier
+81354,Exxura 135mcg Solution for Injection,6890.0,6890.0,extreme_outlier
+81355,Epicin RD 100mg Injection,3700.0,3700.0,extreme_outlier
+81543,Erlotib 100mg Tablet,5920.0,5920.0,extreme_outlier
+81686,Erlons 150mg Tablet,25000.0,25000.0,extreme_outlier
+81688,Erlons 100mg Tablet,18500.0,18500.0,extreme_outlier
+81737,Eonem 1000mg Injection,4500.0,4500.0,extreme_outlier
+81746,Erlomy 150mg Tablet,6106.0,6106.0,extreme_outlier
+81937,Erucin 100mg Injection,4700.0,4700.0,extreme_outlier
+81946,Ethyfos 500mg Injection,3500.0,3500.0,extreme_outlier
+82147,Erlotirel 100mg Tablet,4679.11,4679.11,extreme_outlier
+82266,Eporec 10000IU Injection,3600.0,3600.0,extreme_outlier
+82419,Erlostar Tablet,25500.0,25500.0,extreme_outlier
+82574,Erlomaps 150mg Tablet,9500.0,9500.0,extreme_outlier
+82869,Endamust 100mg Injection,6900.0,6900.0,extreme_outlier
+82966,Erlotec 100mg Tablet,6500.0,6500.0,extreme_outlier
+83178,Emzolam 250mg Capsule,20391.0,20391.0,extreme_outlier
+83268,Eloximed 50mg Injection,4500.0,4500.0,extreme_outlier
+83270,Eptibind 0.75mg/ml Infusion,8500.0,8500.0,extreme_outlier
+83539,Eptiba Infusion,8500.0,8500.0,extreme_outlier
+83566,Eptide 0.75mg/ml Infusion,8148.42,8148.42,extreme_outlier
+83934,Eptigrilin 0.75mg/ml Infusion,8843.76,8843.76,extreme_outlier
+84168,Ferium Injection,3568.0,3568.0,extreme_outlier
+84292,Ferium 1K Injection,5907.0,5907.0,extreme_outlier
+84394,Fosfotas 4gm Injection,4378.0,4378.0,extreme_outlier
+84463,Ferinject 50mg/ml Solution for Injection,5700.0,5700.0,extreme_outlier
+84595,Forteo 600mcg Injection,23462.0,23462.0,extreme_outlier
+84630,Flexbumin 20% Infusion,6340.0,6340.0,extreme_outlier
+84632,Folisurge 150 Injection,3930.0,3930.0,extreme_outlier
+84652,Firmagon 80mg Injection,15000.0,15000.0,extreme_outlier
+84730,Ferisome-IV Injection,3500.0,3500.0,extreme_outlier
+84786,Foligraf 150IU Injection,4220.7,4220.7,extreme_outlier
+84979,Faslodex 500mg Injection,42200.0,42200.0,extreme_outlier
+85092,Folisurge 300IU Injection,8000.0,8000.0,extreme_outlier
+85105,Folisurge 1200 Injection,21904.8,21904.8,extreme_outlier
+85113,Firmagon 120mg Injection,36000.0,36000.0,extreme_outlier
+85170,Fulzos 250mg Injection,16000.0,16000.0,extreme_outlier
+85185,Folisurge 225IU Injection,6050.0,6050.0,extreme_outlier
+85193,Fonyl Injection,4270.0,4270.0,extreme_outlier
+85200,Faslodex 250mg Injection,25573.0,25573.0,extreme_outlier
+85262,Fulvenat 250mg Injection,18000.0,18000.0,extreme_outlier
+85379,Fosfocide 4gm Injection,7217.0,7217.0,extreme_outlier
+85431,Fovepta 200IU Solution for Injection,10442.0,10442.0,extreme_outlier
+85503,Fulviglen 250mg Injection,12400.0,12400.0,extreme_outlier
+85747,Fillif Peg 6mg Injection,7086.4,7086.4,extreme_outlier
+85756,Fosfona 4gm Injection,3990.0,3990.0,extreme_outlier
+86138,Foligraf 1200IU Injection,29016.0,29016.0,extreme_outlier
+86156,Fytopenem 1000mg Injection,3450.0,3450.0,extreme_outlier
+86213,Fludacel 50mg Injection,6500.0,6500.0,extreme_outlier
+86272,Fosvaith 4g Injection,3999.0,3999.0,extreme_outlier
+86414,Fludara 50mg Injection,11825.5,11825.5,extreme_outlier
+86433,Folisurge 900 Injection,20000.0,20000.0,extreme_outlier
+86436,Fulveser Injection,7920.99,7920.99,extreme_outlier
+86486,Fungisome 50mg Injection,7671.0,7671.0,extreme_outlier
+86709,Folisurge 900IU Pen,22500.0,22500.0,extreme_outlier
+86774,Fulvetraz 250mg Injection,15798.0,15798.0,extreme_outlier
+86872,Foiri 100 Injection,4240.0,4240.0,extreme_outlier
+86876,Fibroban 5mg Infusion,4949.47,4949.47,extreme_outlier
+86956,Fludocyte 50mg Injection,10277.13,10277.13,extreme_outlier
+86957,Fistent Injection,21000.0,21000.0,extreme_outlier
+86976,Fulvira 250mg Injection,12209.0,12209.0,extreme_outlier
+87242,Faximab 10mg Injection,9300.0,9300.0,extreme_outlier
+87354,Fuvestrol Injection,13511.0,13511.0,extreme_outlier
+87425,Filcad P Injection,6499.0,6499.0,extreme_outlier
+87595,Farabine 20mg Injection,10416.66,10416.66,extreme_outlier
+87695,FORSTAVIR 3 TABLET,3509.58,3509.58,extreme_outlier
+87731,Faslomax 250mg Injection,12521.0,12521.0,extreme_outlier
+87891,Fulvant Injection,13135.0,13135.0,extreme_outlier
+88331,Femidin 10mg Tablet,1.05,1.05,extreme_outlier
+88721,Folisurge 450 Injection,12430.0,12430.0,extreme_outlier
+88847,Fulvenat 120mg Injection,18000.0,18000.0,extreme_outlier
+89041,Fasnorm 250mg Injection,15054.45,15054.45,extreme_outlier
+89066,Farmorubicin RTU 50mg Injection,3589.82,3589.82,extreme_outlier
+89095,Fulvether 250 Injection,15232.3,15232.3,extreme_outlier
+89209,Fludara 10mg Tablet,35470.5,35470.5,extreme_outlier
+89357,Fungsome 50mg Injection,6300.0,6300.0,extreme_outlier
+89377,Fungior 200mg Tablet,4000.0,4000.0,extreme_outlier
+89533,Fulveryze 250mg Injection,14500.0,14500.0,extreme_outlier
+89745,Fosapine 150mg Injection,3500.0,3500.0,extreme_outlier
+89766,Fludabine 10mg Tablet,7636.58,7636.58,extreme_outlier
+89773,Fositiv 4G Injection,3999.0,3999.0,extreme_outlier
+89792,Fosfosharp 4gm Injection,3872.0,3872.0,extreme_outlier
+89910,Fasvivo Injection,14040.0,14040.0,extreme_outlier
+90058,Fungisome 50mg Injection,4560.0,4560.0,extreme_outlier
+90148,Fungofine 50mg Injection,5900.0,5900.0,extreme_outlier
+90222,Fosfovin Injection,3995.0,3995.0,extreme_outlier
+90298,Fludabine 50mg Injection,10500.0,10500.0,extreme_outlier
+90440,Fostirel 1200IU Injection,17000.0,17000.0,extreme_outlier
+90441,Fludaphos 50mg Injection,5557.68,5557.68,extreme_outlier
+90514,Fludarither 50 Injection,6400.0,6400.0,extreme_outlier
+91676,Fleta 0.75mg/ml Infusion,8500.0,8500.0,extreme_outlier
+92067,Fosfowok 4gm Injection,4498.0,4498.0,extreme_outlier
+92202,Fosmura 4gm Injection,3600.0,3600.0,extreme_outlier
+92282,Fungicaspin 50mg Injection,11900.0,11900.0,extreme_outlier
+92447,Fexoplat 100mg Injection,9200.0,9200.0,extreme_outlier
+93203,Fungicaspin 70mg Injection,11900.0,11900.0,extreme_outlier
+93737,Flopace 250mg Injection,7581.65,7581.65,extreme_outlier
+94218,Gardasil Vaccine,3927.0,3927.0,extreme_outlier
+94276,Gemtide Injection,5990.0,5990.0,extreme_outlier
+94402,Geftinat 250mg Tablet,5900.0,5900.0,extreme_outlier
+94415,Globucel Solution for Infusion,13998.0,13998.0,extreme_outlier
+94559,Gemfrac Injection,5500.0,5500.0,extreme_outlier
+94569,Gemtide Injection (2.4ml Each),17200.0,17200.0,extreme_outlier
+94609,Gardasil Vaccine,3927.0,3927.0,extreme_outlier
+94666,Genotropin 12mg Solution for Injection,15142.0,15142.0,extreme_outlier
+94713,Gefticip Tablet,4897.73,4897.73,extreme_outlier
+94727,Gerta Injection,3597.0,3597.0,extreme_outlier
+94804,Glenza Capsule,20100.0,20100.0,extreme_outlier
+94874,Geftib Tablet,4603.07,4603.07,extreme_outlier
+94875,Gemtide Cartridge,9999.0,9999.0,extreme_outlier
+94910,Globucel 1000mg Injection,3375.0,3375.0,extreme_outlier
+94924,Gefitero Tablet,3858.0,3858.0,extreme_outlier
+94930,Gonal-F 300IU Solution for Injection,8020.0,8020.0,extreme_outlier
+94997,Gemdronic 5mg/100ml Injection,3657.5,3657.5,extreme_outlier
+95068,Guficap 70mg Injection,4059.0,4059.0,extreme_outlier
+95083,Gemcite 1gm Injection,6200.0,6200.0,extreme_outlier
+95108,Grafalon Injection,33000.0,33000.0,extreme_outlier
+95128,Glenza 80mg Capsule,6500.0,6500.0,extreme_outlier
+95179,Gamma I.V. 5gm Infusion,17036.0,17036.0,extreme_outlier
+95183,Genexol PM 100mg Injection,18270.5,18270.5,extreme_outlier
+95295,Gonal-F 900IU Injection,23768.0,23768.0,extreme_outlier
+95297,Genotropin Injection,8184.0,8184.0,extreme_outlier
+95366,Glioz 100mg Capsule,10707.0,10707.0,extreme_outlier
+95429,Geffy 250mg Tablet,4270.0,4270.0,extreme_outlier
+95513,Gemtaz 1gm Injection,4722.13,4722.13,extreme_outlier
+95596,Gammaren Solution for Infusion,19404.8,19404.8,extreme_outlier
+95615,Gonal-F 450IU Injection,11957.0,11957.0,extreme_outlier
+95795,Glerelin 22.5mg Pre Filled Syringe,13300.0,13300.0,extreme_outlier
+95814,Gemchem 1000mg Injection,5422.5,5422.5,extreme_outlier
+95869,Genexglob Infusion,15202.0,15202.0,extreme_outlier
+95949,Gliogen 100mg Tablet,6250.0,6250.0,extreme_outlier
+96000,Gufisome 50mg Injection,6478.0,6478.0,extreme_outlier
+96008,GP2Ban 5mg Infusion,4470.0,4470.0,extreme_outlier
+96117,Gonal-F 1050IU Injection,27154.5,27154.5,extreme_outlier
+96121,Geftin Tablet,3949.0,3949.0,extreme_outlier
+96156,Guficol Plus 4.5MIU Injection,3999.0,3999.0,extreme_outlier
+96288,Goselin 3.6mg Injection,8571.42,8571.42,extreme_outlier
+96306,Gliotem 250mg Capsule,4709.85,4709.85,extreme_outlier
+96411,Gemitrate 1400mg Injection,5625.0,5625.0,extreme_outlier
+96485,Gemtero 1gm Injection,4834.0,4834.0,extreme_outlier
+96518,Gefitec 250mg Tablet,3400.0,3400.0,extreme_outlier
+96528,Gbmt 100 Capsule,9000.0,9000.0,extreme_outlier
+96530,Glenstim Peg 6mg Injection,4001.0,4001.0,extreme_outlier
+96572,Gefifect 250mg Tablet,10200.0,10200.0,extreme_outlier
+96760,Geffon Tablet,3598.28,3598.28,extreme_outlier
+96765,Gros 100mg Injection,3780.94,3780.94,extreme_outlier
+96852,Gonadoreg 3.75mg Injection,4250.0,4250.0,extreme_outlier
+96853,Gros 260mg Injection,9000.0,9000.0,extreme_outlier
+97160,Gammarp 2.5gm Injection,8000.0,8000.0,extreme_outlier
+97228,Globuprime Infusion,13998.0,13998.0,extreme_outlier
+97238,Gammaven 5gm Infusion,14900.0,14900.0,extreme_outlier
+97418,Gemibine 1000mg Injection,5720.0,5720.0,extreme_outlier
+97425,Geftilon 250mg Tablet,4500.0,4500.0,extreme_outlier
+97481,Gemtaz Infusmart 1.6g Injection,9395.0,9395.0,extreme_outlier
+97485,Glenvas 10mg Capsule,3900.0,3900.0,extreme_outlier
+97541,Gefshil 250mg Tablet,4250.0,4250.0,extreme_outlier
+97554,Gemita 1000mg/62.5mg Injection,6131.0,6131.0,extreme_outlier
+97555,Geftin 250mg Tablet,3900.0,3900.0,extreme_outlier
+97590,Gufivor-O Tablet,3499.0,3499.0,extreme_outlier
+97816,Gamunex 10% Infusion,32995.0,32995.0,extreme_outlier
+97862,Geftiget 250mg Tablet,4355.0,4355.0,extreme_outlier
+97953,Gemitrate 1000mg Injection,6100.0,6100.0,extreme_outlier
+98041,Glenstim Peg Injection,3600.0,3600.0,extreme_outlier
+98065,Granocyte 34 Powder for Injection,5720.0,5720.0,extreme_outlier
+98259,Gefnab 250mg Tablet,4770.0,4770.0,extreme_outlier
+98273,Gleevac 400mg Tablet,6719.58,6719.58,extreme_outlier
+98298,Gliogrey 100mg Capsule,8999.0,8999.0,extreme_outlier
+98332,Geftinix 250mg Tablet,11910.0,11910.0,extreme_outlier
+98354,Glistroma 100mg Capsule,18158.17,18158.17,extreme_outlier
+98472,Gempower 1000 Injection,5924.0,5924.0,extreme_outlier
+98788,Gemciglan 1gm Injection,5999.0,5999.0,extreme_outlier
+98819,Greenor Solution for Infusion,3650.0,3650.0,extreme_outlier
+98879,Gliotaz 100mg Capsule,7530.0,7530.0,extreme_outlier
+99019,Geftiglan 250mg Tablet,3499.0,3499.0,extreme_outlier
+99033,Gemibine 1400mg Injection,4400.0,4400.0,extreme_outlier
+99347,Greatmero 1000mg Injection,3834.0,3834.0,extreme_outlier
+99360,Gennomax 250mg Injection,5860.0,5860.0,extreme_outlier
+99403,Genexol PM 30mg Injection,5442.18,5442.18,extreme_outlier
+99607,Gliogen 250mg Tablet,6875.0,6875.0,extreme_outlier
+99608,Grexam 250mg Tablet,7672.76,7672.76,extreme_outlier
+99723,Geficad Tablet,4374.07,4374.07,extreme_outlier
+99991,Geftipar 250mg Tablet,3600.0,3600.0,extreme_outlier
+100072,Gemwel 1gm Injection,5160.0,5160.0,extreme_outlier
+100119,Geftiglob 250mg Tablet,10200.0,10200.0,extreme_outlier
+100121,Geftifos 250mg Tablet,3400.0,3400.0,extreme_outlier
+100225,Gemizan 1gm Injection,6587.62,6587.62,extreme_outlier
+100226,Gemtrust 1000mg Injection,5714.3,5714.3,extreme_outlier
+100228,Gemacta 1000mg Injection,3700.0,3700.0,extreme_outlier
+100230,Giolen 10mg Capsule,9000.0,9000.0,extreme_outlier
+100426,Gbmt 250mg Capsule,21000.0,21000.0,extreme_outlier
+100651,Glistroma 250mg Capsule,19715.69,19715.69,extreme_outlier
+100702,Gemita 1400mg/87.5mg Injection,10317.0,10317.0,extreme_outlier
+100720,Gemsar 1000mg Injection,5890.0,5890.0,extreme_outlier
+100766,Gemlife RD 1000mg Injection,9900.0,9900.0,extreme_outlier
+100868,Grafyrec 900IU Injection,11250.0,11250.0,extreme_outlier
+100962,Gleevac 100mg Tablet,5927.25,5927.25,extreme_outlier
+100989,Gemfect 1000mg Injection,4900.0,4900.0,extreme_outlier
+101049,Gamma I.V. 2500mg Infusion,9232.0,9232.0,extreme_outlier
+101075,Gemget 1000mg Injection,6265.0,6265.0,extreme_outlier
+101279,Glantax D 120mg Injection,14835.0,14835.0,extreme_outlier
+101320,Glantax P 260mg Injection,9955.57,9955.57,extreme_outlier
+101326,Gemcetabibe 200mg Injection,5000.0,5000.0,extreme_outlier
+101342,Gemset NV 1000 Injection,5292.0,5292.0,extreme_outlier
+101502,Geftisym Tablet,4500.0,4500.0,extreme_outlier
+101573,Grafyrec 1200IU Injection,24761.9,24761.9,extreme_outlier
+101645,Gemfect 1400mg Injection,6670.0,6670.0,extreme_outlier
+101660,Gliozolamide 250mg Tablet,17575.8,17575.8,extreme_outlier
+101906,Glanoxy 100mg Injection,4499.0,4499.0,extreme_outlier
+102220,Gemspera 1000mg Injection,5500.0,5500.0,extreme_outlier
+102426,Gemion 1000mg Injection,5900.0,5900.0,extreme_outlier
+102552,Gliozolamide 100mg Tablet,7323.07,7323.07,extreme_outlier
+102601,Gemcetacare 1000mg Injection,9800.0,9800.0,extreme_outlier
+102746,Gemres 1000mg Injection,5700.0,5700.0,extreme_outlier
+102794,Glotemoz 250mg Capsule,5390.0,5390.0,extreme_outlier
+102841,Gliotaz 250 Capsule,18645.0,18645.0,extreme_outlier
+103028,Gemcibin 1000mg Injection,5210.0,5210.0,extreme_outlier
+103333,Gemkerb 1000mg Injection,6200.0,6200.0,extreme_outlier
+103334,Gemcit 1gm Injection,6500.0,6500.0,extreme_outlier
+103407,Gemislan 1000mg Injection,5300.0,5300.0,extreme_outlier
+103686,HUMAN ALBUMIN 20% INFUSION,4332.0,4332.0,extreme_outlier
+103701,Human Albumin Infusion,5000.0,5000.0,extreme_outlier
+103729,Hexaxim Vaccine,4095.0,4095.0,extreme_outlier
+103794,Headon Injection,4375.0,4375.0,extreme_outlier
+103807,Hepcvel Tablet,17500.0,17500.0,extreme_outlier
+103852,Hepatitis B Injection,11000.0,11000.0,extreme_outlier
+103858,Hyalone Injection,16470.0,16470.0,extreme_outlier
+103932,Hepabsv 100IU Injection,5472.0,5472.0,extreme_outlier
+103937,Hyruan One Injection,15900.0,15900.0,extreme_outlier
+103957,Hytasone Injection,15000.0,15000.0,extreme_outlier
+103973,Human Albumin 5% Infusion,5490.0,5490.0,extreme_outlier
+103989,Hemalb Infusion,7299.0,7299.0,extreme_outlier
+104014,Hylasto One Injection,7142.4,7142.4,extreme_outlier
+104019,Humatrope 36IU Injection,15675.0,15675.0,extreme_outlier
+104040,HA Kem 8mg Injection,17300.0,17300.0,extreme_outlier
+104052,Hervycta 440 + Injection,63233.0,63233.0,extreme_outlier
+104088,Hepcvir 400mg Tablet,19900.0,19900.0,extreme_outlier
+104103,HEPABIG 100 IU INJECTION,6939.0,6939.0,extreme_outlier
+104108,Heparel 100IU Injection,6000.0,6000.0,extreme_outlier
+104157,Hamsyl Injection,49400.0,49400.0,extreme_outlier
+104176,Hepcvir L 90mg/400mg Tablet,25000.0,25000.0,extreme_outlier
+104179,HERCEPTIN INFUSION,110700.0,110700.0,extreme_outlier
+104185,Halaven 1mg Injection,31885.0,31885.0,extreme_outlier
+104210,Herclon Injection,66156.25,66156.25,extreme_outlier
+104213,Hepcdac 60mg Tablet,7000.0,7000.0,extreme_outlier
+104242,Hertraz 440mg Injection,58820.0,58820.0,extreme_outlier
+104256,Halonix One 1% Injection,7500.0,7500.0,extreme_outlier
+104281,Hepcinat Tablet,15000.0,15000.0,extreme_outlier
+104298,Halonix One Injection,13000.0,13000.0,extreme_outlier
+104351,Humatrope 18IU Injection,7838.0,7838.0,extreme_outlier
+104358,Herduo Tablet,6000.0,6000.0,extreme_outlier
+104368,Hepcinat Plus 60mg/400mg Tablet,17500.0,17500.0,extreme_outlier
+104373,Hepcinat-LP  Tablet,18500.0,18500.0,extreme_outlier
+104452,Hyorth XL 8mg Injection,14190.5,14190.5,extreme_outlier
+104453,Hersima 440mg Injection,59400.0,59400.0,extreme_outlier
+104664,Hermab 440mg Injection,57500.0,57500.0,extreme_outlier
+104695,Hycamtin 1mg Tablet,8250.0,8250.0,extreme_outlier
+104795,Hyruan Plus Solution for Injection,3500.0,3500.0,extreme_outlier
+104839,Hepabig 200IU Injection,9889.0,9889.0,extreme_outlier
+104851,Hertraz 150mg Injection,19500.0,19500.0,extreme_outlier
+104883,Hyalvisc Injection,18999.0,18999.0,extreme_outlier
+105006,Hepcfix 60mg Tablet,6600.0,6600.0,extreme_outlier
+105055,Hopstin Injection,4299.0,4299.0,extreme_outlier
+105081,Hynov 8mg Injection,12511.8,12511.8,extreme_outlier
+105237,H Bigg 100IU Injection,6999.0,6999.0,extreme_outlier
+105296,Herclon 150mg Injection,17390.0,17390.0,extreme_outlier
+105365,Herlapsa Tablet,8057.0,8057.0,extreme_outlier
+105369,Hepcitaj-SV 400mg/100mg Tablet,17211.0,17211.0,extreme_outlier
+105410,Hersima 150mg Injection,19132.65,19132.65,extreme_outlier
+105522,Hervycta 150 + Injection,20300.0,20300.0,extreme_outlier
+105578,Hepb 100mcg Injection,6875.0,6875.0,extreme_outlier
+105726,Heppacine B 20mcg Injection,11000.0,11000.0,extreme_outlier
+105735,Humin 20% Infusion,6500.0,6500.0,extreme_outlier
+105738,Herticad 440mg Injection,61132.0,61132.0,extreme_outlier
+105891,Hermab 150mg Injection,19500.0,19500.0,extreme_outlier
+105916,Hospicin B 50mg Injection,7900.0,7900.0,extreme_outlier
+106053,Hebexglob 100IU Injection,6969.0,6969.0,extreme_outlier
+106113,Hospicasp 70mg Injection,11529.0,11529.0,extreme_outlier
+106141,Hospicasp 50mg Injection,7999.0,7999.0,extreme_outlier
+106559,Hynees 10mg Injection,4650.0,4650.0,extreme_outlier
+107130,Hepcinix 50mcg Injection,9800.0,9800.0,extreme_outlier
+107766,Infanrix Hexa Vaccine,3399.0,3399.0,extreme_outlier
+107800,Immunorel 5gm Solution for Infusion,17985.9,17985.9,extreme_outlier
+107850,Intacept 50mg Injection,10390.0,10390.0,extreme_outlier
+107952,Infimab Injection,32000.0,32000.0,extreme_outlier
+107968,Inramed 5 Tablet,12000.0,12000.0,extreme_outlier
+107978,Instgra Tablet,3563.01,3563.01,extreme_outlier
+108031,Ikgdar 500mg Injection,39865.0,39865.0,extreme_outlier
+108119,Irohigh Injection,3400.0,3400.0,extreme_outlier
+108176,Intacept 25 Solution for Injection,5714.0,5714.0,extreme_outlier
+108184,Inramed 2.5 Tablet,9500.0,9500.0,extreme_outlier
+108233,Ivnex 5gm Infusion,15903.0,15903.0,extreme_outlier
+108249,Ikgdar 100mg Injection,7971.0,7971.0,extreme_outlier
+108263,Ibrunat Capsule,9500.0,9500.0,extreme_outlier
+108290,Isentress 400mg Tablet,8689.0,8689.0,extreme_outlier
+108293,Iviglob 5gm Infusion,18990.0,18990.0,extreme_outlier
+108303,Inbec Tablet,5832.85,5832.85,extreme_outlier
+108340,Iviglob EX 2.5gm Infusion,9990.0,9990.0,extreme_outlier
+108344,Invega Sustenna 150mg Injection,10300.0,10300.0,extreme_outlier
+108392,Imfinzi Injection,45500.0,45500.0,extreme_outlier
+108484,Iviglob EX 5gm Injection,18990.0,18990.0,extreme_outlier
+108485,Intiflo 0.75mg/ml Infusion,8744.0,8744.0,extreme_outlier
+108501,Invega Sustenna 75mg Injection,10300.0,10300.0,extreme_outlier
+108517,Iviglob 2.5gm Infusion,9990.0,9990.0,extreme_outlier
+108524,Imfinzi Injection,189585.0,189585.0,extreme_outlier
+108599,Invega Sustenna 100mg Injection,10300.0,10300.0,extreme_outlier
+108629,Intaxel 260mg Injection,13493.5,13493.5,extreme_outlier
+108827,Infusamin 20% Infusion,4134.9,4134.9,extreme_outlier
+108835,Iminoral Oral Solution,4136.49,4136.49,extreme_outlier
+108860,Indo 1mg Injection,3600.0,3600.0,extreme_outlier
+108963,Ibronza 140mg Capsule,8322.0,8322.0,extreme_outlier
+109077,Iressa 250mg Tablet,13208.1,13208.1,extreme_outlier
+109093,Igwok Solution for Infusion,13073.33,13073.33,extreme_outlier
+109172,Icupen 500mg Injection,4300.0,4300.0,extreme_outlier
+109351,Imupeg 6mg Injection,6984.45,6984.45,extreme_outlier
+109357,Intaxel 100mg Injection,4129.0,4129.0,extreme_outlier
+109429,IB-Tib Capsule,7899.0,7899.0,extreme_outlier
+109504,Ibitig 50mg Injection,3500.0,3500.0,extreme_outlier
+109523,Icufos 4gm Injection,4199.0,4199.0,extreme_outlier
+109606,Ibrushil 140mg Capsule,8991.0,8991.0,extreme_outlier
+109647,Intaxel 100mg Injection,4085.07,4085.07,extreme_outlier
+109678,Indoiv Injection,3600.0,3600.0,extreme_outlier
+109713,Ibrukem Capsule,9000.0,9000.0,extreme_outlier
+109788,Ivdapt 350mg Injection,4545.0,4545.0,extreme_outlier
+109874,Intron A 18MIU Multidose Pen,14718.0,14718.0,extreme_outlier
+109891,Integrilin Injection,10296.0,10296.0,extreme_outlier
+109907,Immuno Rho 300mcg Injection,3510.0,3510.0,extreme_outlier
+109985,Itolizac 100mg Injection,29812.5,29812.5,extreme_outlier
+110005,Intron A 30% Solution for Injection,24530.0,24530.0,extreme_outlier
+110184,Ibimica 50mg Injection,5446.42,5446.42,extreme_outlier
+110185,I-Dox 50mg Injection,19800.0,19800.0,extreme_outlier
+110221,Innotubilin 80mg Injection,5840.0,5840.0,extreme_outlier
+110301,Ivmmune Infusion,17000.0,17000.0,extreme_outlier
+110407,Innotubilin 120mg Injection,9500.0,9500.0,extreme_outlier
+110442,Ibipolid 2mg Capsule,8035.71,8035.71,extreme_outlier
+110652,Irinotraz 100mg Injection,4500.0,4500.0,extreme_outlier
+110852,Ivzumab 400 Solution for Injection,52500.0,52500.0,extreme_outlier
+111040,Imatinate 400 Capsule,8859.4,8859.4,extreme_outlier
+111111,Ibrushil 140mg Capsule,34920.0,34920.0,extreme_outlier
+111124,Ibifosp 4gm Injection,3526.78,3526.78,extreme_outlier
+111143,Ixempra 15mg Injection,26590.0,26590.0,extreme_outlier
+111319,Ibicolist 4.5MIU Injection,4400.0,4400.0,extreme_outlier
+111336,Ixempra 45mg Injection,71886.0,71886.0,extreme_outlier
+111417,Irnocel 100mg Injection,4095.0,4095.0,extreme_outlier
+111569,Imozide 100mg Capsule,6678.56,6678.56,extreme_outlier
+111586,Ivzumab 100 Solution for Injection,20011.0,20011.0,extreme_outlier
+111627,Iminaac 1gm Injection,3399.0,3399.0,extreme_outlier
+111745,Innotaxel 260mg Injection,9000.0,9000.0,extreme_outlier
+112003,Irinot 100mg Injection,4100.0,4100.0,extreme_outlier
+112013,Interiglin 0.75mg/ml Infusion,10861.31,10861.31,extreme_outlier
+112096,Imozide 250mg Capsule,23919.83,23919.83,extreme_outlier
+112265,Ibipolid 1mg Capsule,4017.86,4017.86,extreme_outlier
+112324,Innogem 1gm Injection,5168.0,5168.0,extreme_outlier
+112367,Ibidarb 200mcg Injection,9285.71,9285.71,extreme_outlier
+112506,Iretrol-Taj 100mg Injection,4200.0,4200.0,extreme_outlier
+112524,Ibidarb 100mcg Injection,5450.0,5450.0,extreme_outlier
+112621,Innotaxel 300mg Injection,10800.0,10800.0,extreme_outlier
+112800,Ivistin Forte Injection,3999.0,3999.0,extreme_outlier
+112805,Ibicasp 50mg Injection,10571.42,10571.42,extreme_outlier
+112985,Innotinib 150mg Tablet,9999.0,9999.0,extreme_outlier
+113471,Innotaxel 100mg Injection,4500.0,4500.0,extreme_outlier
+113502,Imibrex 500 Injection,3500.0,3500.0,extreme_outlier
+113551,Irnozen 20mg Injection,4279.0,4279.0,extreme_outlier
+113647,Irinores 100mg Injection,3500.0,3500.0,extreme_outlier
+113698,Intifyrex-Taj 0.75mg Injection,10540.0,10540.0,extreme_outlier
+113862,Imbruvica 140mg Capsule,328000.0,328000.0,extreme_outlier
+113863,Imbruvica 140mg Capsule,436000.0,436000.0,extreme_outlier
+113919,Jakavi 5mg Tablet,30084.0,30084.0,extreme_outlier
+113944,Jakavi 20mg Tablet,61367.0,61367.0,extreme_outlier
+114034,Jolltrin Capsule,19500.0,19500.0,extreme_outlier
+114043,Jakavi 15mg Tablet,56547.62,56547.62,extreme_outlier
+114073,Jakavi 20mg Tablet,43834.0,43834.0,extreme_outlier
+114237,Jevtana Injection,99999.0,99999.0,extreme_outlier
+114253,Jakavi 15mg Tablet,41654.0,41654.0,extreme_outlier
+114951,Jevatax 60mg Injection,36000.0,36000.0,extreme_outlier
+115490,Jubicas 50mg Injection,9999.0,9999.0,extreme_outlier
+115656,Ketosteril Tablet,3790.0,3790.0,extreme_outlier
+115727,Keytruda Injection,236500.0,236500.0,extreme_outlier
+115741,Kryxana 200mg Tablet,22500.0,22500.0,extreme_outlier
+116137,Kamrab Injection,6993.0,6993.0,extreme_outlier
+116250,Kyprolis 60mg Injection,47325.0,47325.0,extreme_outlier
+116328,Kadcyla 100mg Injection,155585.0,155585.0,extreme_outlier
+116436,Kadcyla 160mg Injection,248937.0,248937.0,extreme_outlier
+116518,Krabeva 400mg Injection,35777.44,35777.44,extreme_outlier
+116540,Krabeva 100mg Injection,12214.14,12214.14,extreme_outlier
+116548,Kabanat Injection,12020.7,12020.7,extreme_outlier
+116650,Kabikinase 1.5 MIU Injection,3600.0,3600.0,extreme_outlier
+116967,Kabifungin 50 Injection,12202.0,12202.0,extreme_outlier
+117131,Kabifungin 70 Injection,10581.9,10581.9,extreme_outlier
+117282,Kansure 260 Injection,12100.0,12100.0,extreme_outlier
+117296,Krypton Abiraterone Tablet,30000.0,30000.0,extreme_outlier
+117527,Kineflex-One Injection,12097.0,12097.0,extreme_outlier
+118127,Kabipem 500mg Injection,5054.46,5054.46,extreme_outlier
+118281,Krypton Erlotinib 150mg Tablet,12000.0,12000.0,extreme_outlier
+118364,Kabilen 10mg Capsule,4593.2,4593.2,extreme_outlier
+118474,Krypton Gefitinib 250mg Tablet,6500.0,6500.0,extreme_outlier
+118479,KD Unase 500000IU Injection,3400.0,3400.0,extreme_outlier
+118675,Kansure 100mg Injection,4308.7,4308.7,extreme_outlier
+118710,Kemodoxa 2mg Injection,7963.71,7963.71,extreme_outlier
+118943,Kabimethate 4.5Million IU Injection,3875.0,3875.0,extreme_outlier
+119121,Koolistin 4.5Million IU Injection,3928.57,3928.57,extreme_outlier
+119798,Kabilen 25mg Capsule,8666.67,8666.67,extreme_outlier
+119907,KD Unase 750000IU Injection,4666.66,4666.66,extreme_outlier
+120887,Lupride Depot 3.75mg Injection,4200.0,4200.0,extreme_outlier
+121158,Lonopin MD 300mg Injection,3781.0,3781.0,extreme_outlier
+121203,Lupride Depot 22.5mg Injection,17466.04,17466.04,extreme_outlier
+121221,Lupride Depot 11.25mg Injection,11100.0,11100.0,extreme_outlier
+121256,Lenvima 4mg Capsule,11770.0,11770.0,extreme_outlier
+121421,Lenalid 10 Capsule,4516.18,4516.18,extreme_outlier
+121540,Lynparza 150mg Tablet,43761.0,43761.0,extreme_outlier
+121668,Lucentis Injection,70160.0,70160.0,extreme_outlier
+121908,Lenvatol 10mg Capsule,3995.0,3995.0,extreme_outlier
+121941,Luprolide 3.75mg Injection,3944.5,3944.5,extreme_outlier
+121946,Lenalid 25 Capsule,9296.85,9296.85,extreme_outlier
+121999,Luprodex 22.5mg Injection,12552.85,12552.85,extreme_outlier
+122029,Luprodex 11.25mg Injection,11025.0,11025.0,extreme_outlier
+122073,Leuprolide 3.75mg Depot One Combipack,3944.5,3944.5,extreme_outlier
+122165,Lenvima 10mg Capsule,29426.0,29426.0,extreme_outlier
+122246,Leupo 22.5mg Injection,20300.0,20300.0,extreme_outlier
+122361,Lupiximab 500mg Injection,23125.0,23125.0,extreme_outlier
+122363,Lipodox 20mg Injection,8040.0,8040.0,extreme_outlier
+122387,Lugonist Depot 3.75mg Injection,5500.0,5500.0,extreme_outlier
+122502,Luprodex Depot 22.5mg Injection,15119.5,15119.5,extreme_outlier
+122592,Lipodox 50mg Injection,18400.0,18400.0,extreme_outlier
+122809,Ledifos 90mg/400mg Tablet,25000.0,25000.0,extreme_outlier
+122886,Libset Tablet,5995.0,5995.0,extreme_outlier
+122993,Lenalid 15 Capsule,6294.85,6294.85,extreme_outlier
+123071,Lucrin Depot 3.75mg Injection,9250.0,9250.0,extreme_outlier
+123181,LHRH 22.5 Combipack Injection,16850.0,16850.0,extreme_outlier
+123254,Lupifil P 6mg Injection,4172.0,4172.0,extreme_outlier
+123284,Luprodex 3M 11.25mg Injection,8841.0,8841.0,extreme_outlier
+123351,Lubrione 20mg Injection,16500.0,16500.0,extreme_outlier
+123374,Lenshil 10mg Capsule,5400.0,5400.0,extreme_outlier
+123418,Leuprodex Depot 3.75mg Injection,3900.0,3900.0,extreme_outlier
+123456,Luprova 11.25 Injection,10800.0,10800.0,extreme_outlier
+123582,Lynparza 100mg Tablet,43328.0,43328.0,extreme_outlier
+123696,Leucomax Injection,6500.0,6500.0,extreme_outlier
+123767,Lucrin Depot 11.25mg Injection,15625.0,15625.0,extreme_outlier
+123855,Leuprosta Depot 22.5mg Injection,16812.0,16812.0,extreme_outlier
+123881,Lambin Injection,4782.53,4782.53,extreme_outlier
+124164,Leaderbact 1000mg Injection,3999.0,3999.0,extreme_outlier
+124211,Luprodex Depot 11.25mg Injection,11025.0,11025.0,extreme_outlier
+124312,Lippod 50mg Injection,18200.0,18200.0,extreme_outlier
+124387,Lupifos Injection,3950.0,3950.0,extreme_outlier
+124422,Luprova 22.5mg Injection,19800.0,19800.0,extreme_outlier
+124425,Lapahope 250mg Tablet,5000.0,5000.0,extreme_outlier
+124496,Leuprosta Depot 11.25mg Injection,8877.0,8877.0,extreme_outlier
+124548,Lippod 20mg Injection,6547.62,6547.62,extreme_outlier
+124552,Luprova 3.75mg Injection,4200.0,4200.0,extreme_outlier
+124695,Levodiva Device,3509.0,3509.0,extreme_outlier
+125167,Lupi Rfsh 300IU Injection,5046.73,5046.73,extreme_outlier
+125177,Lupride Depot 45mg Injection,31800.0,31800.0,extreme_outlier
+125250,Luprotas 22.5mg Injection,16893.51,16893.51,extreme_outlier
+125364,Lentris 10mg Capsule,4000.0,4000.0,extreme_outlier
+125378,L-Aspara Injection,32500.0,32500.0,extreme_outlier
+125467,Lapahope 250mg Tablet,26000.0,26000.0,extreme_outlier
+125478,Leuprogon Injection,3820.3,3820.3,extreme_outlier
+125608,Leupo 11.25mg Injection,10167.27,10167.27,extreme_outlier
+125749,Lanib 250 Tablet,8100.0,8100.0,extreme_outlier
+125777,Leprol 22.5mg Injection,18700.0,18700.0,extreme_outlier
+125877,Luprotas 11.25mg Injection,11183.0,11183.0,extreme_outlier
+125977,Ledihep Tablet,25000.0,25000.0,extreme_outlier
+126035,Lipodox 10mg Injection,4425.0,4425.0,extreme_outlier
+126072,Lentykine 10 Capsule,3750.0,3750.0,extreme_outlier
+126288,Ledviclear 90mg/400mg Tablet,27500.0,27500.0,extreme_outlier
+126622,Lutrate Depot 22.5mg Injection,23250.0,23250.0,extreme_outlier
+126860,Lenzest 25mg Capsule,5868.05,5868.05,extreme_outlier
+127178,Leufol Depot 3.75mg Injection,3900.0,3900.0,extreme_outlier
+127312,Lutrate 3.75mg Injection,9850.0,9850.0,extreme_outlier
+127648,Lendomy 10 Capsule,3408.0,3408.0,extreme_outlier
+127791,Lupi Rfsh 900IU Injection,18540.0,18540.0,extreme_outlier
+127796,Lesovir 90mg/400mg Tablet,23696.68,23696.68,extreme_outlier
+127906,Lenomust 10 Capsule,8700.0,8700.0,extreme_outlier
+127978,Lyxumia  20 Solution for Injection,4114.0,4114.0,extreme_outlier
+128000,Lapatem 250mg Tablet,6745.0,6745.0,extreme_outlier
+128419,Lortinib 150mg Tablet,11159.8,11159.8,extreme_outlier
+128429,Lipisol 50mg Injection,8163.26,8163.26,extreme_outlier
+128498,LIVIG B 100 IU INJECTION,7380.0,7380.0,extreme_outlier
+128720,Lyxumia  10 Solution for Injection,4114.0,4114.0,extreme_outlier
+128903,Lenalid MF 25mg Capsule,18501.2,18501.2,extreme_outlier
+129126,Lipisol 20mg Injection,7600.0,7600.0,extreme_outlier
+129170,Lorbriqua 25mg Tablet,102000.0,102000.0,extreme_outlier
+129171,Lorbriqua 100mg Tablet,312000.0,312000.0,extreme_outlier
+129230,Lymphtor 100mg Injection,4051.8,4051.8,extreme_outlier
+129440,Lenvanib 10mg Tablet,3995.0,3995.0,extreme_outlier
+129675,Lymphoglobulin 100mg Injection,3960.0,3960.0,extreme_outlier
+129895,Lendomy 25 Capsule,7700.0,7700.0,extreme_outlier
+129958,Lupact Depot 3.75mg Injection,3710.0,3710.0,extreme_outlier
+130353,Leprol 11.25mg Injection,11500.0,11500.0,extreme_outlier
+130526,Lenomust 5mg Capsule,4800.0,4800.0,extreme_outlier
+130774,Lupidec Tablet,6000.0,6000.0,extreme_outlier
+130809,Lenated 25 Capsule,3862.45,3862.45,extreme_outlier
+131021,Lenomust 25mg Capsule,18000.0,18000.0,extreme_outlier
+131038,Lupact Depot 11.25mg Injection,9272.0,9272.0,extreme_outlier
+131299,Lenofect 25mg Capsule,3890.0,3890.0,extreme_outlier
+131381,Luprosar 3.75mg Injection,3990.0,3990.0,extreme_outlier
+131450,Lilrincan 100mg Injection,4097.0,4097.0,extreme_outlier
+131838,Lupi Rfsh 1200IU Injection,13571.4,13571.4,extreme_outlier
+131843,Lipopeg 20mg Injection,3395.0,3395.0,extreme_outlier
+131903,Leu Kinib 70mg Tablet,14150.0,14150.0,extreme_outlier
+132188,Leu Kinib 50mg Tablet,8910.0,8910.0,extreme_outlier
+132231,Lipeg 20mg Injection,6614.28,6614.28,extreme_outlier
+132235,Lymfuda 10mg Tablet,5775.0,5775.0,extreme_outlier
+132244,Lilxapla 100mg Injection,5579.0,5579.0,extreme_outlier
+132537,Lidmed 10mg Capsule,4450.0,4450.0,extreme_outlier
+133695,Menactra Vaccine,5440.0,5440.0,extreme_outlier
+134031,Menopur Injection,8079.85,8079.85,extreme_outlier
+134050,Mirena Intrauterine Delivery System,3874.5,3874.5,extreme_outlier
+134052,Myhep All Tablet,17500.0,17500.0,extreme_outlier
+134306,Menveo Vaccine,3950.0,3950.0,extreme_outlier
+134348,Mabtas RA 500mg Injection,37675.58,37675.58,extreme_outlier
+134542,Mabura 40mg Injection,25000.0,25000.0,extreme_outlier
+134749,Mirel 18mg Powder for Injection,21931.25,21931.25,extreme_outlier
+134752,Monovisc 88mg Injection,16400.0,16400.0,extreme_outlier
+134807,Mircera 100mcg Injection,10850.0,10850.0,extreme_outlier
+134885,Maball 500mg Injection,30285.6,30285.6,extreme_outlier
+134891,Meroza 1000mg Injection,4153.2,4153.2,extreme_outlier
+134905,Metalyse 40mg Injection,43889.0,43889.0,extreme_outlier
+134987,Mycamine 50mg Injection,5911.0,5911.0,extreme_outlier
+135018,Mycamine 100mg Injection,11640.0,11640.0,extreme_outlier
+135179,Mabtas N 500mg Injection,34412.0,34412.0,extreme_outlier
+135197,Mitotax 100mg Injection,3856.0,3856.0,extreme_outlier
+135282,Mircera 50mcg Injection,5400.0,5400.0,extreme_outlier
+135397,Materna Depot  3.75mg Injection,4395.0,4395.0,extreme_outlier
+135674,Mitobulin Solution for Injection,13500.0,13500.0,extreme_outlier
+135676,Merotaxil Injection,3969.0,3969.0,extreme_outlier
+135723,Myezom 2mg Injection,13125.0,13125.0,extreme_outlier
+136045,Mapsthione 250 Tablet,3895.0,3895.0,extreme_outlier
+136100,Mabvinra 40mg Injection,23999.0,23999.0,extreme_outlier
+136156,Myhep Dvir Tablet,17450.0,17450.0,extreme_outlier
+136288,Micedge 50mg Injection,8145.54,8145.54,extreme_outlier
+136528,Meqsel 0.5mg Tablet,48500.0,48500.0,extreme_outlier
+136531,Mabtas 500mg Infusion,37500.0,37500.0,extreme_outlier
+136554,Mycept Suspension,6050.0,6050.0,extreme_outlier
+136816,Micafung Plus Injection,5999.0,5999.0,extreme_outlier
+136823,Mytera 250 Tablet,17990.0,17990.0,extreme_outlier
+136892,Mabtas T 500mg Injection,44642.9,44642.9,extreme_outlier
+136922,MY Hep 400mg Tablet,12000.0,12000.0,extreme_outlier
+136994,Mozifor Injection,79200.0,79200.0,extreme_outlier
+137219,Mircera 75mcg Injection,7927.0,7927.0,extreme_outlier
+137334,Meroev-TZ 1.125gm Injection,3495.0,3495.0,extreme_outlier
+137420,Mydekla 60 Tablet,5000.0,5000.0,extreme_outlier
+137557,Maball 100mg Injection,6108.1,6108.1,extreme_outlier
+137582,Micafung Plus 100mg Injection,12999.0,12999.0,extreme_outlier
+137648,Myhb 4mg Tablet,20000.0,20000.0,extreme_outlier
+137789,Micona 50mg Infusion,7441.5,7441.5,extreme_outlier
+137814,MABTHERA 100 MG INJECTION,16000.0,16000.0,extreme_outlier
+137864,Myhep Lvir Tablet,16000.0,16000.0,extreme_outlier
+137943,Micanfa 50mg Injection,5899.0,5899.0,extreme_outlier
+137946,Mabtas T 100mg Injection,7500.0,7500.0,extreme_outlier
+137989,Murinact 4gm Injection,3561.61,3561.61,extreme_outlier
+138080,Meroverge S 1000mg/500mg Injection,4455.0,4455.0,extreme_outlier
+138095,MABTHERA 500 MG INFUSION,80000.0,80000.0,extreme_outlier
+138502,Mabtas 100 Solution for Infusion,7708.29,7708.29,extreme_outlier
+138535,Micalan Injection,5800.0,5800.0,extreme_outlier
+138606,Mycoflu-E Injection,4500.0,4500.0,extreme_outlier
+138636,Mytera 500 Tablet,17990.0,17990.0,extreme_outlier
+139468,Mutrans 20mcg/hr Transdermal Patch,3970.0,3970.0,extreme_outlier
+139905,MyZomib Injection,5161.0,5161.0,extreme_outlier
+140010,Materna R Fsh 300IU Injection,6000.0,6000.0,extreme_outlier
+140311,Micazar 50mg Injection,5939.0,5939.0,extreme_outlier
+140659,Materna R Fsh 150IU Injection,4038.0,4038.0,extreme_outlier
+140748,Merocrit 2000mg Injection,4200.0,4200.0,extreme_outlier
+140793,Myhb 2mg Tablet,10000.0,10000.0,extreme_outlier
+140805,Mesoestetic Mesopeel Azelan Gel,8096.7,8096.7,extreme_outlier
+141016,Meronova 1gm Injection,3500.0,3500.0,extreme_outlier
+141210,Mabtas N 100mg Injection,7389.38,7389.38,extreme_outlier
+141241,Maxtorin 100mg Injection,9503.18,9503.18,extreme_outlier
+141281,Melfalax 5mg Tablet,4005.0,4005.0,extreme_outlier
+141387,Meroart 1gm Injection,3400.0,3400.0,extreme_outlier
+141443,Merocon 1000mg Injection,3500.0,3500.0,extreme_outlier
+141724,Mycoflu-L Injection,7484.0,7484.0,extreme_outlier
+142000,Moderna Vaccine,0.0,0.0,zero
+142051,Megaplat 100mg Injection,4293.0,4293.0,extreme_outlier
+142143,Myelomide 10mg Capsule,8381.12,8381.12,extreme_outlier
+142266,Mervin Injection,3490.0,3490.0,extreme_outlier
+142488,Mycos-P Oral Suspension,20990.0,20990.0,extreme_outlier
+142523,Mylodec 50mg Injection,4200.0,4200.0,extreme_outlier
+142539,Mitinab 400mg Tablet,7560.0,7560.0,extreme_outlier
+142601,Materna R Fsh 1200IU Injection,23904.8,23904.8,extreme_outlier
+142604,Medigef Tablet,3420.0,3420.0,extreme_outlier
+142632,Macugen 0.3mg Infusion,44571.42,44571.42,extreme_outlier
+142724,Mostim Injection,29990.0,29990.0,extreme_outlier
+143018,Medivor Tablet,3990.0,3990.0,extreme_outlier
+143460,Met-MDS Injection,5200.0,5200.0,extreme_outlier
+143575,Micaggin 100mg Injection,10000.0,10000.0,extreme_outlier
+143602,Merobit 1000mg Injection,3899.0,3899.0,extreme_outlier
+143778,MyMust Injection,4950.0,4950.0,extreme_outlier
+143942,Mediotax 260mg Injection,10600.0,10600.0,extreme_outlier
+143973,Micagin 50mg Injection,7200.0,7200.0,extreme_outlier
+144438,M-Prib 2 Injection,13400.0,13400.0,extreme_outlier
+144593,Mylosome Injection,12982.0,12982.0,extreme_outlier
+145051,Myxitin 4.5Million IU Injection,3705.36,3705.36,extreme_outlier
+145305,MYDACLA 60MG TABLET,6000.0,6000.0,extreme_outlier
+145374,Mapsonib 200mg Tablet,11850.0,11850.0,extreme_outlier
+145403,Meglob 2.5gm Infusion,6345.0,6345.0,extreme_outlier
+145666,Minolin 100mg Injection,3600.0,3600.0,extreme_outlier
+145840,Mcpenem-C Injection,3400.0,3400.0,extreme_outlier
+145947,Melphater 50mg Injection,4200.0,4200.0,extreme_outlier
+145964,Maclitaxel 260mg Injection,3678.75,3678.75,extreme_outlier
+146061,Myzotem 100mg Capsule,8500.0,8500.0,extreme_outlier
+146432,Micafucel 50mg Injection,6750.0,6750.0,extreme_outlier
+146465,Meroful S 1000mg/500mg Injection,3499.0,3499.0,extreme_outlier
+146539,Meriwok 2000mg Injection,4350.0,4350.0,extreme_outlier
+146626,Meroslan SB 1000mg/500mg Injection,3383.0,3383.0,extreme_outlier
+146809,Mero-Aaa 1000mg Injection,3590.0,3590.0,extreme_outlier
+146885,Mydolen 15 Capsule,5000.0,5000.0,extreme_outlier
+147154,Merofav 1000mg Injection,3553.0,3553.0,extreme_outlier
+148321,Micaggin 50 Solution for Infusion,7425.0,7425.0,extreme_outlier
+148337,Merimix Injection,3718.0,3718.0,extreme_outlier
+148515,Metaplatin 100mg Injection,4800.0,4800.0,extreme_outlier
+148561,Mapsplatin 100mg Injection,4320.0,4320.0,extreme_outlier
+148603,Mytaxel 260mg Injection,7661.56,7661.56,extreme_outlier
+148645,Medistin 4.5MIU Injection,4100.0,4100.0,extreme_outlier
+148828,Myzotem 250mg Capsule,20000.0,20000.0,extreme_outlier
+148869,Melacyte 150mg Tablet,24549.0,24549.0,extreme_outlier
+149524,Meronova S 1000mg/500mg Injection,3550.0,3550.0,extreme_outlier
+149902,Meromb 1000mg Injection,3500.0,3500.0,extreme_outlier
+150759,Novomix 30 100IU/ml Penfill,4259.2,4259.2,extreme_outlier
+150864,Novorapid Penfill,4259.2,4259.2,extreme_outlier
+150960,Norditropin Nordilet Injection,7176.0,7176.0,extreme_outlier
+151107,Nuparp 300 Tablet,47301.0,47301.0,extreme_outlier
+151145,Nitib 140mg Capsule,9700.0,9700.0,extreme_outlier
+151477,Novoseven 2mg Injection,91500.0,91500.0,extreme_outlier
+151484,Nanoxel 300mg Injection,14836.5,14836.5,extreme_outlier
+151535,Noxafil Oral Suspension,20500.0,20500.0,extreme_outlier
+151629,Nanoxel 100mg Injection,7220.43,7220.43,extreme_outlier
+151780,Nenovit Oral Suspension,3800.0,3800.0,extreme_outlier
+151911,Neupeg 6mg Injection,7525.0,7525.0,extreme_outlier
+151938,Newmon R 225IU Injection,5542.87,5542.87,extreme_outlier
+152053,Nuparp 200 Tablet,39055.0,39055.0,extreme_outlier
+152102,Nanopacli Injection,7256.63,7256.63,extreme_outlier
+152105,Nexavar 200mg Tablet,146037.5,146037.5,extreme_outlier
+152267,Nucala 100mg Injection,79853.0,79853.0,extreme_outlier
+152304,Neuronox 100IU Injection,17000.0,17000.0,extreme_outlier
+152465,Neuzumab 440mg Injection,55350.0,55350.0,extreme_outlier
+152519,Nublexa Tablet,59294.0,59294.0,extreme_outlier
+152591,Nab Paclitero 100mg Injection,4622.0,4622.0,extreme_outlier
+152592,Novoseven 1mg Injection,45750.0,45750.0,extreme_outlier
+152662,Navelbine 50mg Injection,16895.0,16895.0,extreme_outlier
+152971,Nab Altaxel Injection,5392.25,5392.25,extreme_outlier
+152980,Natdac 60 Tablet,6000.0,6000.0,extreme_outlier
+153302,NEULASTIM 6MG INJECTION,33800.0,33800.0,extreme_outlier
+153697,Nabpac 100mg Injection,4628.0,4628.0,extreme_outlier
+153839,Nab Tortaxel 100mg Injection,7918.2,7918.2,extreme_outlier
+153889,Novotaxel 120 Solution for Infusion,18000.0,18000.0,extreme_outlier
+153980,Nublast 250mg Capsule,18000.0,18000.0,extreme_outlier
+154160,Norglobin 5gm Infusion,11825.0,11825.0,extreme_outlier
+154293,Nebzmart Inhaler,6000.0,6000.0,extreme_outlier
+154325,Natdecita Injection,5097.71,5097.71,extreme_outlier
+154350,Nabcure Suspension for Injection,8242.5,8242.5,extreme_outlier
+154381,NEO RECORMON 10000 IU INJECTION,3640.0,3640.0,extreme_outlier
+154403,Nabtoxol 100mg Injection,6418.0,6418.0,extreme_outlier
+154676,Nublast 100mg Capsule,8724.3,8724.3,extreme_outlier
+154736,Nexben 100mg Injection,9000.0,9000.0,extreme_outlier
+154840,Nab Mitotax Suspension for Injection,8248.75,8248.75,extreme_outlier
+154992,Nextki 70mg Tablet,5000.0,5000.0,extreme_outlier
+155091,Navelbine 10mg Injection,3450.0,3450.0,extreme_outlier
+155122,Nojetor 10mg Capsule,8700.0,8700.0,extreme_outlier
+155180,Nextki 100mg Tablet,3750.0,3750.0,extreme_outlier
+155265,Ngmine Injection,9350.6,9350.6,extreme_outlier
+155286,Neoben 50mg Injection,4352.5,4352.5,extreme_outlier
+155334,Nitsum 100mg Injection,3900.0,3900.0,extreme_outlier
+155369,Nab Celtax Suspension for Injection,4816.0,4816.0,extreme_outlier
+155447,Nanopac Suspension for Injection,10620.0,10620.0,extreme_outlier
+155505,Nudoxa 50mg Injection,12000.0,12000.0,extreme_outlier
+155552,Nadogon 3.75mg Injection,3480.0,3480.0,extreme_outlier
+155707,Newbona Infusion,3800.0,3800.0,extreme_outlier
+156083,Nudoxa 20mg Injection,4353.04,4353.04,extreme_outlier
+156473,Neoxal 100mg Injection,5000.0,5000.0,extreme_outlier
+156531,Neomustin Injection,7304.66,7304.66,extreme_outlier
+156556,Neomib Injection,9500.0,9500.0,extreme_outlier
+156601,Napro-Tax 100mg Injection,3800.0,3800.0,extreme_outlier
+156683,Nextki 50mg Tablet,3500.0,3500.0,extreme_outlier
+156709,Napro-Tax 260mg Injection,9900.0,9900.0,extreme_outlier
+156870,Neuzumab 150mg Injection,20608.0,20608.0,extreme_outlier
+156889,Nudoxa 2mg Injection,9650.0,9650.0,extreme_outlier
+157788,Nucala Injection,79852.0,79852.0,extreme_outlier
+158044,Nojetor 25mg Capsule,18300.0,18300.0,extreme_outlier
+158343,Nojetor 5mg Capsule,4500.0,4500.0,extreme_outlier
+158387,Novisof 400mg Tablet,19146.4,19146.4,extreme_outlier
+158531,Naprobin 50mg Injection,7500.0,7500.0,extreme_outlier
+158788,Nubimax 250mg Injection,9000.0,9000.0,extreme_outlier
+159714,Norvelzo 3.5mg Injection,15455.0,15455.0,extreme_outlier
+161643,Orofer FCM Injection,3568.0,3568.0,extreme_outlier
+161707,Orofer FCM 1K Injection,5907.0,5907.0,extreme_outlier
+161730,Olimab 60mg Injection,20000.0,20000.0,extreme_outlier
+161859,Osteri 750mcg Solution for Injection,11288.0,11288.0,extreme_outlier
+161915,Opdyta 100mg Injection,99500.0,99500.0,extreme_outlier
+161925,Olumiant 4mg Tablet,21144.0,21144.0,extreme_outlier
+162025,Ozurdex Injection,35000.0,35000.0,extreme_outlier
+162135,Octride Depot   30mg Injection,21800.0,21800.0,extreme_outlier
+162156,Opdyta 40mg Injection,39800.0,39800.0,extreme_outlier
+162222,Oxaliplatin 100mg Infusion,4670.33,4670.33,extreme_outlier
+162280,Osteofrac 750mcg Injection,8175.0,8175.0,extreme_outlier
+162483,Obnyx Capsule,5995.0,5995.0,extreme_outlier
+162533,Osteo One Injection,19500.0,19500.0,extreme_outlier
+162560,Osteotide 250mcg Injection,8950.0,8950.0,extreme_outlier
+162569,Octride Depot 20mg Injection,20228.0,20228.0,extreme_outlier
+162721,Omalirel Injection,13145.0,13145.0,extreme_outlier
+163017,Osteomet Injection,3625.0,3625.0,extreme_outlier
+163390,Oxitan 100mg Infusion,5072.98,5072.98,extreme_outlier
+163438,Olumiant 2mg Tablet,21144.0,21144.0,extreme_outlier
+163453,Oxiplat 100mg Injection,4808.0,4808.0,extreme_outlier
+163530,Oxitoz 100mg Injection,6322.0,6322.0,extreme_outlier
+163850,Oxa 100mg Infusion,10419.4,10419.4,extreme_outlier
+163875,Octride Depot   10mg Injection,9995.0,9995.0,extreme_outlier
+163966,Orencia Powder for infusion,30000.0,30000.0,extreme_outlier
+164000,Oxaltero 100mg Injection,3800.0,3800.0,extreme_outlier
+164218,Oncotaxel 100mg Injection,3360.99,3360.99,extreme_outlier
+164987,Ontramab 440mg Injection,30000.0,30000.0,extreme_outlier
+165391,Osteoclear Injection,9990.0,9990.0,extreme_outlier
+165571,Oncotaxel 260mg Injection,7408.25,7408.25,extreme_outlier
+165638,Oncyclo 100mg Oral Suspension,4961.9,4961.9,extreme_outlier
+165706,Onbort 2mg Injection,16500.0,16500.0,extreme_outlier
+166268,Oxarex 100 Injection,4275.0,4275.0,extreme_outlier
+166277,Oxoplan 100mg Injection,6726.72,6726.72,extreme_outlier
+166418,Oxifect 100mg Injection,5990.0,5990.0,extreme_outlier
+166541,Oxalimax 100mg Injection,4400.0,4400.0,extreme_outlier
+166569,Oxalitero 100mg Injection,3800.0,3800.0,extreme_outlier
+167477,Ovitrop R 300IU Injection,7000.0,7000.0,extreme_outlier
+167846,Oxpla 100mg Injection,3490.0,3490.0,extreme_outlier
+167981,Ontramab 150mg Injection,10800.0,10800.0,extreme_outlier
+168057,Oxalip 100mg Injection,5200.0,5200.0,extreme_outlier
+168141,Ortez 2mg Injection,12696.1,12696.1,extreme_outlier
+168270,Ovitrop R 900IU Injection,19047.62,19047.62,extreme_outlier
+168434,Oxitrust 100mg Injection,4683.11,4683.11,extreme_outlier
+168507,Oxashil 100mg Injection,4695.0,4695.0,extreme_outlier
+168557,Oncodox 20mg Injection,8500.0,8500.0,extreme_outlier
+168638,Oncogem 1.4gm Injection,10216.35,10216.35,extreme_outlier
+168809,Onbort 3.5mg Injection,17640.0,17640.0,extreme_outlier
+169107,Oxidach 100mg Injection,6300.0,6300.0,extreme_outlier
+169177,ONCOGEM 1000 MG INJECTION,5168.0,5168.0,extreme_outlier
+169685,Oxosar 100mg Injection,5400.0,5400.0,extreme_outlier
+169910,Oxaliptin 100mg Injection,4200.0,4200.0,extreme_outlier
+170601,Oxalispera 100mg Injection,4000.0,4000.0,extreme_outlier
+171201,O Gnat 250mg Tablet,10353.0,10353.0,extreme_outlier
+171621,OPLATIN 100MG INFUSION,4840.0,4840.0,extreme_outlier
+171785,Ovyezar Plast 50mg Injection,7900.0,7900.0,extreme_outlier
+172254,Oritez 50 Powder for Injection,4250.0,4250.0,extreme_outlier
+172919,Ovyezar Plast 10mg Injection,3900.0,3900.0,extreme_outlier
+173328,Oxalycare 100mg Injection,4400.0,4400.0,extreme_outlier
+173466,Oxidach 50 Injection,3369.0,3369.0,extreme_outlier
+173663,Prevenar 13 Vaccine,3991.05,3991.05,extreme_outlier
+173788,Prolia Solution for Injection,21000.0,21000.0,extreme_outlier
+173920,Pegasta Injection,10300.0,10300.0,extreme_outlier
+173956,Pegstim Injection,4768.0,4768.0,extreme_outlier
+174086,Picasa-GR Tablet,5000.0,5000.0,extreme_outlier
+174104,Plamumab 40mg Injection,21780.0,21780.0,extreme_outlier
+174298,Pentaglobin Injection,5290.0,5290.0,extreme_outlier
+174365,Pamorelin LA 11.25mg Powder for Injection,17876.5,17876.5,extreme_outlier
+174423,Pegex 6mg Injection,4173.0,4173.0,extreme_outlier
+174429,Phosome 50mg Injection,7858.44,7858.44,extreme_outlier
+174462,Paclitax Nab 100mg Injection,8232.68,8232.68,extreme_outlier
+174507,Paxzen Tablet,5000.0,5000.0,extreme_outlier
+174538,Paclitax 260mg Injection,11528.13,11528.13,extreme_outlier
+174737,Psorid 100mg Oral Solution,5509.5,5509.5,extreme_outlier
+174760,Pomalid 2mg Capsule,8190.21,8190.21,extreme_outlier
+174772,Posatral Tablet,5895.0,5895.0,extreme_outlier
+174968,Prevenar 7 Injection,3801.0,3801.0,extreme_outlier
+174988,Pazoci 400 Tablet,9995.0,9995.0,extreme_outlier
+175094,Pomalid 4mg Capsule,15946.24,15946.24,extreme_outlier
+175095,Paclitax 300mg Injection,11500.0,11500.0,extreme_outlier
+175170,Pamorelin LA 3.75mg Injection,7506.0,7506.0,extreme_outlier
+175277,Perjeta 420mg Injection,255150.0,255150.0,extreme_outlier
+175285,Picasa 40mg Oral Suspension,19890.0,19890.0,extreme_outlier
+175328,Pivikto 200mg Tablet,34000.0,34000.0,extreme_outlier
+175335,Plasmaglob 5gm Injection,14095.0,14095.0,extreme_outlier
+175429,Prostal Injection,5517.0,5517.0,extreme_outlier
+175459,Posaforce 100mg Tablet,6000.0,6000.0,extreme_outlier
+175479,Pamorelin LA 22.5mg Injection,36409.0,36409.0,extreme_outlier
+175671,Pacliall 100mg Injection,5242.9,5242.9,extreme_outlier
+175756,Prostin VR 500mcg Injection,9000.0,9000.0,extreme_outlier
+175799,Pazocam 400mg Tablet,4500.0,4500.0,extreme_outlier
+175843,PACLITAX 100 MG INJECTION,3622.25,3622.25,extreme_outlier
+176251,Prostatin 100000IU Injection,4338.0,4338.0,extreme_outlier
+176256,Pomcad 2mg Capsule,3995.0,3995.0,extreme_outlier
+176277,Picasa 300mg Injection,6199.0,6199.0,extreme_outlier
+176313,Posoxil GR 100mg Tablet,7000.0,7000.0,extreme_outlier
+176373,Pentossan 100 Capsule,6500.0,6500.0,extreme_outlier
+176382,Poscosafe Tablet,9200.0,9200.0,extreme_outlier
+176472,Panimun Bioral Oral Solution,6981.42,6981.42,extreme_outlier
+176503,Posahit 100mg Tablet,4185.27,4185.27,extreme_outlier
+176600,Peg Frastim 6mg Injection,4016.0,4016.0,extreme_outlier
+176618,Pacliaqualip 100mg Injection,9252.54,9252.54,extreme_outlier
+176865,Poshope Injection,6000.0,6000.0,extreme_outlier
+176971,Pemgem 500mg Injection,5123.5,5123.5,extreme_outlier
+177140,Poscosafe Oral Suspension,23500.0,23500.0,extreme_outlier
+177185,Petaxel 100mg Injection,4232.0,4232.0,extreme_outlier
+177295,Polymyx- B 750000IU Injection,3989.0,3989.0,extreme_outlier
+177322,Plasmahep 100IU Injection,6950.0,6950.0,extreme_outlier
+177512,Posatral 300mg Injection,5581.0,5581.0,extreme_outlier
+177564,Pomalid 1mg Capsule,4219.68,4219.68,extreme_outlier
+177568,Petaxel 260mg Injection,9271.89,9271.89,extreme_outlier
+177592,Pegasys 180mcg Injection,18200.0,18200.0,extreme_outlier
+177730,Proteoz 2.5 Injection,18133.5,18133.5,extreme_outlier
+177840,PACLITERO 100 MG INJECTION,3600.0,3600.0,extreme_outlier
+177899,Pazoci 200 Tablet,5995.0,5995.0,extreme_outlier
+177939,Poshope Oral Suspension,20988.0,20988.0,extreme_outlier
+178035,Pegheal 6mg Injection,3420.34,3420.34,extreme_outlier
+178205,Pomavia 2mg Capsule,6825.4,6825.4,extreme_outlier
+178247,Pegadria 50mg Injection,7827.52,7827.52,extreme_outlier
+178266,Pazliz 400 Tablet,10100.0,10100.0,extreme_outlier
+178324,Pacemero 1G Injection,4820.0,4820.0,extreme_outlier
+178366,Polinack-B Injection,3900.0,3900.0,extreme_outlier
+178417,Peg Xphil 6mg Injection,6334.13,6334.13,extreme_outlier
+178514,Prostaver 500mcg Injection,5650.0,5650.0,extreme_outlier
+178598,Posanat 300mg Injection,7600.0,7600.0,extreme_outlier
+178599,Primcyv 125mg Capsule,95000.0,95000.0,extreme_outlier
+178719,Proteoz 2mg Injection,3415.14,3415.14,extreme_outlier
+178829,Pemmet 500 Injection,5467.6,5467.6,extreme_outlier
+178882,Pac-Nab Suspension for Injection,9000.0,9000.0,extreme_outlier
+178968,Pegliton 50mcg Injection,7114.0,7114.0,extreme_outlier
+179246,PACLITERO 260 MG INJECTION,10850.0,10850.0,extreme_outlier
+179252,Promistin Forte Injection,4189.0,4189.0,extreme_outlier
+179418,Paclicad N 100mg Injection,6875.0,6875.0,extreme_outlier
+179464,Pacemero-XP Injection,4900.0,4900.0,extreme_outlier
+179505,Pemotide 500mg Injection,5346.8,5346.8,extreme_outlier
+179536,Prohbig 100IU Injection,6388.0,6388.0,extreme_outlier
+179619,Pegihep 80mcg Injection,12952.4,12952.4,extreme_outlier
+179838,Pomyelo 2mg Capsule,9047.77,9047.77,extreme_outlier
+179879,Purplz 100mg Injection,3981.0,3981.0,extreme_outlier
+179961,Pexitaz 500mg Injection,7115.23,7115.23,extreme_outlier
+180092,Posahit 300mg Injection,6690.57,6690.57,extreme_outlier
+180145,Pamimed 90mg Injection,3400.0,3400.0,extreme_outlier
+180306,Pegasys 135mcg Injection,13884.0,13884.0,extreme_outlier
+180363,Peg-Adrim 50mg Injection,8255.93,8255.93,extreme_outlier
+180606,Pamiglan 500mg Injection,156451.3,156451.3,extreme_outlier
+180704,Peglast 6mg Injection,6400.0,6400.0,extreme_outlier
+180786,Peristil 1mg Suspension,9000.0,9000.0,extreme_outlier
+180824,Primcyv 100mg Capsule,95000.0,95000.0,extreme_outlier
+180867,Polyzan Injection,3649.0,3649.0,extreme_outlier
+180874,Paxuba 100mg Injection,4250.0,4250.0,extreme_outlier
+180949,Paclimin Injection,6410.0,6410.0,extreme_outlier
+180989,Posalup Injection,8820.0,8820.0,extreme_outlier
+180991,Pomavia 4mg Capsule,16432.0,16432.0,extreme_outlier
+181013,Primcyv 75mg Capsule,95000.0,95000.0,extreme_outlier
+181139,Paclitec 100 Injection,3825.0,3825.0,extreme_outlier
+181162,Pemzonex 500mg Injection,4062.0,4062.0,extreme_outlier
+181245,Pemex 500mg Injection,25400.0,25400.0,extreme_outlier
+181297,Procabazi 60mg/ml Injection,12100.0,12100.0,extreme_outlier
+181301,Pomahope 2mg Capsule,7916.21,7916.21,extreme_outlier
+181527,Pataxel Injection,3996.0,3996.0,extreme_outlier
+181599,Pomired 2mg Capsule,10371.5,10371.5,extreme_outlier
+181600,Pomyelo 4mg Tablet,15805.22,15805.22,extreme_outlier
+181747,Pac-Delta 260mg Injection,11200.0,11200.0,extreme_outlier
+181890,Pegihep 100mcg Injection,16470.0,16470.0,extreme_outlier
+182040,Pomalong 4mg Capsule,12000.0,12000.0,extreme_outlier
+182051,Pexate 100mg Injection,5000.0,5000.0,extreme_outlier
+182145,Prolide 11.25mg Injection,9272.0,9272.0,extreme_outlier
+182201,Pacliwel 100mg Injection,3630.0,3630.0,extreme_outlier
+182267,Pomahope 4mg Capsule,17955.74,17955.74,extreme_outlier
+182327,Pegg Trust 6mg Injection,4992.1,4992.1,extreme_outlier
+182465,Pomired 4mg Capsule,16021.0,16021.0,extreme_outlier
+182479,Paraplatin 450mg Injection,4725.0,4725.0,extreme_outlier
+182516,Prebumin 20% Injection,5225.0,5225.0,extreme_outlier
+182703,Paclitax Injection,3747.0,3747.0,extreme_outlier
+184195,Revolade 50mg Tablet,15194.0,15194.0,extreme_outlier
+184198,Rybelsus 7mg Tablet,3520.0,3520.0,extreme_outlier
+184267,Rybelsus 14mg Tablet,3870.0,3870.0,extreme_outlier
+184283,Revolade 25mg Tablet,7597.0,7597.0,extreme_outlier
+184362,Razumab 2.3mg Injection,17000.0,17000.0,extreme_outlier
+184520,Remicade Injection,20519.0,20519.0,extreme_outlier
+184531,Rituxirel 500mg Injection,43728.72,43728.72,extreme_outlier
+184573,Rozel Injection,20000.0,20000.0,extreme_outlier
+184720,Rokfos Solution for Infusion,3926.45,3926.45,extreme_outlier
+184736,Retelex 18mg Injection,32700.0,32700.0,extreme_outlier
+184750,Resof Total 400mg/100mg Tablet,17500.0,17500.0,extreme_outlier
+184768,Retefuse 18mg Injection,32650.0,32650.0,extreme_outlier
+184787,Ristova 500mg Injection,39865.0,39865.0,extreme_outlier
+184828,Rockbon PTH Solution for Injection,7852.0,7852.0,extreme_outlier
+184868,Ramiven 150mg Tablet,11938.0,11938.0,extreme_outlier
+185007,Regonat Tablet,9900.0,9900.0,extreme_outlier
+185014,Ristova 100mg Injection,7971.0,7971.0,extreme_outlier
+185023,Ribasure Capsule,3600.0,3600.0,extreme_outlier
+185024,Retefast 18mg Injection,33000.0,33000.0,extreme_outlier
+185051,Romiset 500mcg Injection,6580.0,6580.0,extreme_outlier
+185092,Reditux RA Injection,77082.88,77082.88,extreme_outlier
+185223,Rolimus 5 Tablet,6670.12,6670.12,extreme_outlier
+185224,Rolimus 10 Tablet,9900.0,9900.0,extreme_outlier
+185233,Ronapreve 120mg Injection Combi Pack,119500.0,119500.0,extreme_outlier
+185399,Radiasoft Cream,3420.0,3420.0,extreme_outlier
+185515,Risperdal Consta 25mg Injection,5100.0,5100.0,extreme_outlier
+185586,Reditux 600mg Injection,42657.3,42657.3,extreme_outlier
+185625,Recagon 300IU Injection,9039.37,9039.37,extreme_outlier
+185663,Resof 400mg Tablet,20484.13,20484.13,extreme_outlier
+185816,Reliseal Kit,4235.0,4235.0,extreme_outlier
+185868,Rapamune 1mg Tablet,3709.67,3709.67,extreme_outlier
+186122,Retefast Kit,23000.0,23000.0,extreme_outlier
+186229,Rasburnat Injection,8800.0,8800.0,extreme_outlier
+186363,Recagon 600IU Injection,17744.7,17744.7,extreme_outlier
+186367,Reclaim-L Tablet,25000.0,25000.0,extreme_outlier
+186762,Rituxem 500mg Injection,39865.0,39865.0,extreme_outlier
+186787,Rituxirel 100mg Injection,7708.29,7708.29,extreme_outlier
+186904,Rascas 1.5mg Injection,10560.0,10560.0,extreme_outlier
+187031,Ramiven 100mg Tablet,11938.0,11938.0,extreme_outlier
+187040,Ramiven 200mg Tablet,23876.0,23876.0,extreme_outlier
+187418,Rasby Injection,8800.0,8800.0,extreme_outlier
+187438,Risperdal Consta 50mg Injection,9000.0,9000.0,extreme_outlier
+187471,Relibeta Injection,6785.0,6785.0,extreme_outlier
+187590,Rheovisc Plus Injection,23000.0,23000.0,extreme_outlier
+187643,Reopro 10mg Injection,22629.0,22629.0,extreme_outlier
+187761,Radiagard Lotion,3900.0,3900.0,extreme_outlier
+188140,Resof-L Tablet,27500.0,27500.0,extreme_outlier
+188174,Rebif 44mcg Injection,6030.0,6030.0,extreme_outlier
+188807,Rasbelon Injection,8100.0,8100.0,extreme_outlier
+188874,Relidomide 10 Capsule,7500.0,7500.0,extreme_outlier
+189290,Ritucad 500 Injection,41567.12,41567.12,extreme_outlier
+189498,Rasuric 1.5mg Injection,7125.0,7125.0,extreme_outlier
+189883,Remdiz 100mg Injection,4500.0,4500.0,extreme_outlier
+190255,Rinotec 100mg Injection,3995.0,3995.0,extreme_outlier
+190293,Rapact 10mg Tablet,25000.0,25000.0,extreme_outlier
+190355,Ribnoid 200 Capsule,6694.0,6694.0,extreme_outlier
+190477,Rivaspar 18mg Patch,4500.0,4500.0,extreme_outlier
+190756,Risperdal Consta 37.5mg Injection,7000.0,7000.0,extreme_outlier
+190816,Ramiven 200mg Tablet,11938.0,11938.0,extreme_outlier
+191157,Rivaspar 9mg Patch,3750.0,3750.0,extreme_outlier
+191262,Rituxem 100mg Injection,7971.97,7971.97,extreme_outlier
+191591,Relidomide 25 Capsule,6400.0,6400.0,extreme_outlier
+191771,Relitrexed 500mg Injection,5461.33,5461.33,extreme_outlier
+192640,Rapact 5mg Tablet,15000.0,15000.0,extreme_outlier
+192844,REPOMAX 10000 IU INJECTION,3620.0,3620.0,extreme_outlier
+193644,Ribomustin Injection,5500.0,5500.0,extreme_outlier
+194210,Relidomide 5 Capsule,4000.0,4000.0,extreme_outlier
+194415,Rextro 200mg Tablet,4107.68,4107.68,extreme_outlier
+194624,ReliTecan 100 Injection,3600.0,3600.0,extreme_outlier
+194708,Relitaxel 6mg Injection,10710.0,10710.0,extreme_outlier
+194907,Relipac 260mg Injection,10000.0,10000.0,extreme_outlier
+195375,Religem 1000mg Injection,6200.0,6200.0,extreme_outlier
+195454,Relimide 100mg Capsule,9190.0,9190.0,extreme_outlier
+195667,Rubilong 2mg Injection,3918.0,3918.0,extreme_outlier
+195789,Ruaj 2000mg Injection,3761.87,3761.87,extreme_outlier
+196041,Roza-Penem 1000mg Injection,4949.0,4949.0,extreme_outlier
+196055,Relbiplat 100mg Injection,4750.0,4750.0,extreme_outlier
+196263,Rmeth 4.5M Injection,4175.0,4175.0,extreme_outlier
+196316,Ritomax L 33.3 mg/133.3 mg Capsule,4590.0,4590.0,extreme_outlier
+196755,Resox 100mg Injection,3440.0,3440.0,extreme_outlier
+197197,Ropwel-S 1.5 Powder for Injection,3400.0,3400.0,extreme_outlier
+197727,Resoxel 260mg Injection,9990.0,9990.0,extreme_outlier
+197872,Resumer Pro Softgel Capsule,4500.0,4500.0,extreme_outlier
+199516,Rahika 150mg Tablet,14500.0,14500.0,extreme_outlier
+199517,Rahika 200mg Tablet,15000.0,15000.0,extreme_outlier
+199965,Synvisc Hylan GF 20mg Injection,17991.0,17991.0,extreme_outlier
+199998,Spegra Tablet,4388.5,4388.5,extreme_outlier
+200016,Sovihep V Tablet,17500.0,17500.0,extreme_outlier
+200391,Sandostatin LAR 30mg Injection,75447.5,75447.5,extreme_outlier
+200395,Sandimmun Neoral 100mg Soft Gelatin Capsule,5383.4,5383.4,extreme_outlier
+200644,Sprycel 50mg Tablet,197238.1,197238.1,extreme_outlier
+200719,Spexib Capsule,8698.0,8698.0,extreme_outlier
+200813,Sovihep 400mg Tablet,20484.57,20484.57,extreme_outlier
+200847,Sandimmun Neoral 100mg/ml Syrup,6877.5,6877.5,extreme_outlier
+200850,Sofovir 400mg Tablet,4865.0,4865.0,extreme_outlier
+200900,Sorafenat 200mg Tablet,8880.0,8880.0,extreme_outlier
+200940,Saizen 5mg Injection,3440.0,3440.0,extreme_outlier
+200970,Sovaldi 400mg Tablet,23571.42,23571.42,extreme_outlier
+201010,Surfact 108mg Injection,5790.0,5790.0,extreme_outlier
+201030,Simulect Injection,76300.0,76300.0,extreme_outlier
+201130,Sofocure- v Tablet,19232.0,19232.0,extreme_outlier
+201323,Samtica 250mg Tablet,29700.0,29700.0,extreme_outlier
+201374,Syndyma 100mg Injection,32250.0,32250.0,extreme_outlier
+201391,Syndyma 400mg/16ml Injection,117625.0,117625.0,extreme_outlier
+201402,Sandostatin LAR 20mg Injection,35900.0,35900.0,extreme_outlier
+201452,Scapho 150mg Injection,20000.0,20000.0,extreme_outlier
+201485,Sevorane Inhaler,7419.7,7419.7,extreme_outlier
+201584,Sofcivir Tablet,20870.0,20870.0,extreme_outlier
+201952,Sprycel 70mg Tablet,211538.51,211538.51,extreme_outlier
+202464,Sofocure Tablet,18207.0,18207.0,extreme_outlier
+202587,Samluta 40mg Capsule,27500.0,27500.0,extreme_outlier
+202657,Silverstream Liquid,4200.0,4200.0,extreme_outlier
+202669,Sutinat 50 Capsule,10000.0,10000.0,extreme_outlier
+202762,Sevura Inhaler For Inhalation,8035.0,8035.0,extreme_outlier
+202871,STREPTONASE 1500000 IU INJECTION,3450.0,3450.0,extreme_outlier
+203215,Stemfor Injection,33222.97,33222.97,extreme_outlier
+203612,Seroalbumin 20% Infusion,4709.0,4709.0,extreme_outlier
+203748,Sugmadex 500mg Injection,5382.0,5382.0,extreme_outlier
+203853,Sutinat 25 Capsule,6000.0,6000.0,extreme_outlier
+203927,Strantas  250mg Injection,13300.08,13300.08,extreme_outlier
+204461,Sputnik V Vaccine,0.0,0.0,zero
+204499,Sporotar 50mg Injection,4336.3,4336.3,extreme_outlier
+204647,Sofab LP Tablet,25000.0,25000.0,extreme_outlier
+204856,Sandostatin LAR 10mg Injection,51113.75,51113.75,extreme_outlier
+205373,Sofocure L 90mg/400mg Tablet,24053.27,24053.27,extreme_outlier
+205671,Sprycel 20mg Tablet,82820.0,82820.0,extreme_outlier
+205749,Sunimaps 50mg Tablet,3565.0,3565.0,extreme_outlier
+205911,Suya 5% Infusion,5700.0,5700.0,extreme_outlier
+205928,Samhep 100IU Injection,6900.0,6900.0,extreme_outlier
+206202,Solfredoc 20 Solution for Infusion,4598.0,4598.0,extreme_outlier
+206423,Shilfenib 200mg Tablet,7560.0,7560.0,extreme_outlier
+206425,Sunicine 50mg Capsule,7150.0,7150.0,extreme_outlier
+206600,Solfredoc 80 Solution for Infusion,12870.0,12870.0,extreme_outlier
+206706,Sfil Peg 6mg Injection,13990.0,13990.0,extreme_outlier
+208079,Sofab 400mg Tablet,18952.8,18952.8,extreme_outlier
+208408,Sofokem 400mg Tablet,18207.71,18207.71,extreme_outlier
+208872,Shilrazone 250mg Tablet,39998.0,39998.0,extreme_outlier
+208964,Sutent 25mg Capsule,29204.51,29204.51,extreme_outlier
+208965,Sutent 50mg Capsule,61003.44,61003.44,extreme_outlier
+208966,Sutent 12.5mg Capsule,14786.42,14786.42,extreme_outlier
+209101,Sunicine 25mg Capsule,3990.0,3990.0,extreme_outlier
+209193,Sofokem L  90mg/400mg Tablet,23940.43,23940.43,extreme_outlier
+209429,Sofocruz 400mg Tablet,19900.0,19900.0,extreme_outlier
+210129,Sirotem Injection,48000.0,48000.0,extreme_outlier
+210857,Sibagef Tablet,3600.0,3600.0,extreme_outlier
+210858,Sibanib Tablet,3650.0,3650.0,extreme_outlier
+210869,Shilgem 1000mg Injection,5150.0,5150.0,extreme_outlier
+211150,Spring Valley Folate 666mcg DFE (400mcg Folic Acid) Tablet,3599.0,3599.0,extreme_outlier
+211890,Sibatax 260mg Injection,10790.0,10790.0,extreme_outlier
+212082,Shancyte 1gm Injection,6100.0,6100.0,extreme_outlier
+212146,Sibatere 120 Injection Combipack,16500.0,16500.0,extreme_outlier
+212257,Somester 1000mg Injection,3799.0,3799.0,extreme_outlier
+212760,Sibatere 20 Injection Combipack,4500.0,4500.0,extreme_outlier
+212920,Sanoxal 100mg Injection,4898.0,4898.0,extreme_outlier
+212994,Stricyte 1.4gm Injection,6100.0,6100.0,extreme_outlier
+213069,Sibatax 100mg Injection,4600.0,4600.0,extreme_outlier
+213136,Stricyte 1000mg Injection,5795.0,5795.0,extreme_outlier
+213306,Stapo 15 MIU Injection,3679.0,3679.0,extreme_outlier
+213700,Symyx 500mg Injection,21374.0,21374.0,extreme_outlier
+213797,Sofocruz LP  Tablet,26499.0,26499.0,extreme_outlier
+214212,Sibagem 1gm Injection,6200.0,6200.0,extreme_outlier
+214765,Simponi 50mg Injection,56700.0,56700.0,extreme_outlier
+214766,Suviray Injection,24899.0,24899.0,extreme_outlier
+214816,Terifrac Injection,5500.0,5500.0,extreme_outlier
+214942,Toujeo 300U/ml Cartridge (1.5ml Each),4200.0,4200.0,extreme_outlier
+214948,Tofajak 5mg Tablet,3999.0,3999.0,extreme_outlier
+214967,Trombopag 50mg Tablet,3500.0,3500.0,extreme_outlier
+214988,Trulicity 1.5mg Pre-Filled Pen,4998.0,4998.0,extreme_outlier
+215049,Tricium PTH Injection,5445.0,5445.0,extreme_outlier
+215167,Terifrac Injection (3ml Each),13000.0,13000.0,extreme_outlier
+215284,Tagrisso 80mg Tablet,204435.84,204435.84,extreme_outlier
+215366,Tenectase 20mg Injection,34905.0,34905.0,extreme_outlier
+215525,Trulicity 0.75mg Pre-Filled Pen,4998.0,4998.0,extreme_outlier
+215585,Taxol 100mg Injection,8076.0,8076.0,extreme_outlier
+215590,Terifort 750mcg Solution for Injection,7500.0,7500.0,extreme_outlier
+215629,Tiganex 50mg Injection,4328.17,4328.17,extreme_outlier
+215695,Temodal 100mg Capsule,10149.72,10149.72,extreme_outlier
+215711,Tenecterel 40mg Injection Kit,44600.0,44600.0,extreme_outlier
+215771,Tirofuse Injection,3842.75,3842.75,extreme_outlier
+215851,Tasigna 200mg Capsule,8507.57,8507.57,extreme_outlier
+215882,Tigebax Injection,5146.5,5146.5,extreme_outlier
+215917,Trustiva Tablet,3800.0,3800.0,extreme_outlier
+215963,Temoside 250 Capsule,5762.03,5762.03,extreme_outlier
+216016,Thymogam 250mg Injection,12625.0,12625.0,extreme_outlier
+216021,Tosiban 37.5mg Injection,5352.0,5352.0,extreme_outlier
+216089,Tykerb 250mg Tablet,13350.0,13350.0,extreme_outlier
+216224,Tigefic Plus Injection,3619.0,3619.0,extreme_outlier
+216255,Telyse 40mg Injection,44900.0,44900.0,extreme_outlier
+216278,THYMOGLOBULIN 25 MG INJECTION,13800.0,13800.0,extreme_outlier
+216371,Temodal 250mg Capsule,22828.47,22828.47,extreme_outlier
+216414,Taxonab 100mg Injection,6739.83,6739.83,extreme_outlier
+216421,Tecfidera 120mg Capsule,22500.0,22500.0,extreme_outlier
+216456,Tasigna 150mg Capsule,8000.0,8000.0,extreme_outlier
+216596,Taxotere 80mg Injection,21111.0,21111.0,extreme_outlier
+216629,Tricium PTH TP3 250mcg Injection,13500.0,13500.0,extreme_outlier
+216654,Trasturel 440mg Injection,61132.12,61132.12,extreme_outlier
+216673,Tirocip 50mcg Infusion,5203.0,5203.0,extreme_outlier
+216714,Tecfidera 240mg Capsule DR,22500.0,22500.0,extreme_outlier
+216767,Temcad 100mg Capsule,4375.0,4375.0,extreme_outlier
+216860,Toritz RA Injection,36947.0,36947.0,extreme_outlier
+216966,Tenectelex 40mg Injection,52799.52,52799.52,extreme_outlier
+217022,Tecentriq 1200mg Injection,396725.0,396725.0,extreme_outlier
+217035,Temotero 100 Capsule,9009.5,9009.5,extreme_outlier
+217049,Tarceva 150mg Tablet,40300.0,40300.0,extreme_outlier
+217214,Tigimax 50mg Injection,3773.97,3773.97,extreme_outlier
+217215,Trumab Injection,63233.91,63233.91,extreme_outlier
+217323,Testo Depot Injection,5500.0,5500.0,extreme_outlier
+217331,Tysabri 300mg Injection,94286.0,94286.0,extreme_outlier
+217344,Temoside 250 Capsule,5762.03,5762.03,extreme_outlier
+217387,Temotero 250 Capsule,20247.95,20247.95,extreme_outlier
+217571,Tenecterel 30mg Injection Kit,29900.0,29900.0,extreme_outlier
+217837,Thioplan Injection,17452.82,17452.82,extreme_outlier
+217905,Trabec 1mg Solution for Infusion,28600.0,28600.0,extreme_outlier
+217920,Topotec 2.5mg Injection,5125.0,5125.0,extreme_outlier
+217985,Tigerad 50mg Injection,3571.5,3571.5,extreme_outlier
+218004,Toritz T 500mg Injection,36946.87,36946.87,extreme_outlier
+218142,Tricium PTH RU 250mcg/ml Solution for Injection,6500.0,6500.0,extreme_outlier
+218251,Taxocare 120mg Injection,10000.0,10000.0,extreme_outlier
+218494,Tretinoid Soft Gelatin Capsule,8700.0,8700.0,extreme_outlier
+218634,Tiroban 5mg Infusion,3950.0,3950.0,extreme_outlier
+218638,Tarceva 100mg TABLET,35450.0,35450.0,extreme_outlier
+218665,Temorel 100 Capsule,8183.89,8183.89,extreme_outlier
+218768,Tigetop 50mg Injection,4396.0,4396.0,extreme_outlier
+218859,Temozol 100 Capsule,7260.0,7260.0,extreme_outlier
+218932,Trazumab 440mg Solution for Infusion,52584.48,52584.48,extreme_outlier
+219062,Tagrisso 40mg Tablet,202391.48,202391.48,extreme_outlier
+219215,Temcad 250mg Capsule,10000.0,10000.0,extreme_outlier
+219393,Terofib 5mg Infusion,3838.79,3838.79,extreme_outlier
+219417,Trumab 150mg Injection,20609.0,20609.0,extreme_outlier
+219483,Tecentriq Injection,277708.0,277708.0,extreme_outlier
+219494,Tigeplug 50mg Injection,3623.4,3623.4,extreme_outlier
+219498,Taxotere 20mg Injection,5529.0,5529.0,extreme_outlier
+219657,Tigebest 50mg Injection,3420.0,3420.0,extreme_outlier
+219704,Tgkem 50mg Kit,3737.0,3737.0,extreme_outlier
+219838,Trasmab Solution for Infusion,65900.0,65900.0,extreme_outlier
+220010,Temonat 20mg Capsule,6300.0,6300.0,extreme_outlier
+220046,Teceris Injection,31879.0,31879.0,extreme_outlier
+220110,Tereos 750mcg Solution for Injection,12640.0,12640.0,extreme_outlier
+220213,TEMOZAM 100 MG CAPSULE,8901.0,8901.0,extreme_outlier
+220511,Toritz 100mg Injection,9466.25,9466.25,extreme_outlier
+220791,Tortaxel 100mg Injection,4295.33,4295.33,extreme_outlier
+220862,Tretiome 20mg Tablet,5501.0,5501.0,extreme_outlier
+220876,Temorel 250 Capsule,20459.73,20459.73,extreme_outlier
+220906,Trasturel 150mg Injection,24200.0,24200.0,extreme_outlier
+221124,Taxocare 80mg Injection,11566.17,11566.17,extreme_outlier
+221208,Tunib 50 Capsule,11652.39,11652.39,extreme_outlier
+221230,Tepapro Injection,10600.0,10600.0,extreme_outlier
+221245,TG-Bact Injection,3500.0,3500.0,extreme_outlier
+221289,Tigevar Injection,3510.0,3510.0,extreme_outlier
+221378,Tecline 50mg Injection,3404.46,3404.46,extreme_outlier
+221504,Temonat 100mg Capsule,9735.0,9735.0,extreme_outlier
+221624,Temoget 250 Capsule,4500.0,4500.0,extreme_outlier
+221626,Temozad 100 Capsule,8910.0,8910.0,extreme_outlier
+221769,Tabgef 250mg Tablet,4500.0,4500.0,extreme_outlier
+221778,Timinib 400mg Capsule,3500.0,3500.0,extreme_outlier
+222002,Tortaxel 260mg Injection,9985.79,9985.79,extreme_outlier
+222031,Torisel Kit,74300.0,74300.0,extreme_outlier
+222054,Temo GBM 100mg Capsule,8550.0,8550.0,extreme_outlier
+222228,Tigecross 50mg Injection,4850.0,4850.0,extreme_outlier
+222257,Temolon 100mg Capsule,8761.9,8761.9,extreme_outlier
+222345,Tevran 50mg Injection,3559.5,3559.5,extreme_outlier
+222353,Taspiance 180mcg Injection,9175.0,9175.0,extreme_outlier
+222597,Thiopta Injection,18000.0,18000.0,extreme_outlier
+222599,Tigibru 50 Injection,5000.0,5000.0,extreme_outlier
+222787,Tiloshil 100mg Capsule,8500.0,8500.0,extreme_outlier
+222928,Tachosil Mini 3.0cm X 2.5cm Patch,5000.0,5000.0,extreme_outlier
+223044,Temotide 250mg Tablet,6000.0,6000.0,extreme_outlier
+223053,Tigifect 50mg Injection,3450.9,3450.9,extreme_outlier
+223364,Temotor 250mg Tablet,7215.97,7215.97,extreme_outlier
+223390,Temzol 100 Capsule,4970.0,4970.0,extreme_outlier
+223449,Topotel 2.5mg Injection,4498.0,4498.0,extreme_outlier
+223466,Taxewell 80mg Injection,8950.0,8950.0,extreme_outlier
+223535,Tunib 25 Capsule,5901.21,5901.21,extreme_outlier
+223541,Taxol 300mg Infusion,21190.0,21190.0,extreme_outlier
+223639,TG-Zane Injection,4949.0,4949.0,extreme_outlier
+223644,Tofoday 200 mg/300 mg/600 mg Tablet,4330.67,4330.67,extreme_outlier
+223741,Tachosil Large 9.5cm X 4.8cm Patch,26000.0,26000.0,extreme_outlier
+223856,Temopro 100mg Capsule,9554.39,9554.39,extreme_outlier
+223878,Tirozest 5mg Infusion,4200.0,4200.0,extreme_outlier
+223951,Temo GBM 250mg Capsule,19080.0,19080.0,extreme_outlier
+223983,Taxogem 120mg Injection,15000.0,15000.0,extreme_outlier
+223992,Tepawel 15mg Injection,16700.0,16700.0,extreme_outlier
+224160,Tubitere Novo 120mg Injection,14550.0,14550.0,extreme_outlier
+224190,Tigespey 50 Injection,4300.0,4300.0,extreme_outlier
+224218,Tazenta 2mg Injection,13115.0,13115.0,extreme_outlier
+224533,Tigefen Injection,3459.0,3459.0,extreme_outlier
+224546,Temoloz 100mg Capsule,6500.0,6500.0,extreme_outlier
+224632,Topotel 4mg Injection,7172.0,7172.0,extreme_outlier
+224644,Temzol 20mg Capsule,15600.0,15600.0,extreme_outlier
+224712,Temolon 250mg Capsule,20625.0,20625.0,extreme_outlier
+224771,Taceedo 80 Injection,9540.0,9540.0,extreme_outlier
+224778,Temozol 250 Capsule,14520.0,14520.0,extreme_outlier
+225053,Temopro 250mg Capsule,19753.19,19753.19,extreme_outlier
+225123,Tybriva Capsule,10500.0,10500.0,extreme_outlier
+225171,Temzol 100mg Injection,10500.0,10500.0,extreme_outlier
+225212,Temopine 100mg Capsule,5168.0,5168.0,extreme_outlier
+225225,Temotec 100mg Capsule,9250.0,9250.0,extreme_outlier
+225336,Trivisco 60mg Injection,17500.0,17500.0,extreme_outlier
+225370,Temokem 100mg Injection,6600.0,6600.0,extreme_outlier
+225375,Tubitere 120mg Injection,10625.0,10625.0,extreme_outlier
+225378,Tyrokinin 150mg Tablet,5580.0,5580.0,extreme_outlier
+225554,Tadro 50mg Injection,9270.8,9270.8,extreme_outlier
+225665,Temcure 100mg Tablet,9000.0,9000.0,extreme_outlier
+225780,Taxogem 80mg Injection,11000.0,11000.0,extreme_outlier
+226011,Tubitere 80mg Injection,10542.0,10542.0,extreme_outlier
+226016,Temokem 250mg Injection,19375.0,19375.0,extreme_outlier
+226021,Tezomib 2mg Injection,9000.0,9000.0,extreme_outlier
+226106,Temoloz 250mg Capsule,11000.0,11000.0,extreme_outlier
+226243,Taxe-RTU Injection,5000.0,5000.0,extreme_outlier
+226302,Tigegra 50mg Injection,3600.0,3600.0,extreme_outlier
+226371,Tubitere Novo 80mg Injection,10640.21,10640.21,extreme_outlier
+226462,Temonat 250mg Capsule,23795.0,23795.0,extreme_outlier
+226700,Taxewell 120mg Injection,12400.0,12400.0,extreme_outlier
+226796,Temright 100mg Capsule,10500.0,10500.0,extreme_outlier
+226865,Taxuba 80 Injection,10569.8,10569.8,extreme_outlier
+226940,Tegoyes 5.8mg/15.8mg/20mg Capsule,3600.0,3600.0,extreme_outlier
+227103,Tiloshil 250mg Capsule,20000.0,20000.0,extreme_outlier
+227150,Tgmox Injection,3500.0,3500.0,extreme_outlier
+227152,Taspiance 135mcg Injection,6561.9,6561.9,extreme_outlier
+227157,Tachosil Medium 4.8cm X 4.8cm Patch,29000.0,29000.0,extreme_outlier
+227293,Temospan 250 Capsule,22000.0,22000.0,extreme_outlier
+227353,Titaferon 80mcg Injection,8095.23,8095.23,extreme_outlier
+227381,Tarlot 100 Tablet,5999.0,5999.0,extreme_outlier
+227411,Temozorix 100 Injection,9990.0,9990.0,extreme_outlier
+227596,Tigatuff Injection,3990.0,3990.0,extreme_outlier
+227660,Temeran 500mg Injection,11309.51,11309.51,extreme_outlier
+227746,Timeovir-EM Tablet,3700.0,3700.0,extreme_outlier
+227816,Teferon 120 Injection,6500.0,6500.0,extreme_outlier
+227857,Temozion 250mg Capsule,21000.0,21000.0,extreme_outlier
+227900,Teferon 80mcg Powder for Injection,4500.0,4500.0,extreme_outlier
+227904,Temcure 250mg Capsule,20000.0,20000.0,extreme_outlier
+227907,Taxuba 120mg Injection,14000.0,14000.0,extreme_outlier
+228087,Temospan 100 Capsule,3500.0,3500.0,extreme_outlier
+228143,Tipanat 8.19mg/20mg Tablet,10000.0,10000.0,extreme_outlier
+228403,Temotec 20mg Capsule,3850.0,3850.0,extreme_outlier
+228414,Tezomib 2mg Injection,9000.0,9000.0,extreme_outlier
+228525,Titaferon 100mcg Injection,10495.75,10495.75,extreme_outlier
+228638,Tyrokinin 100mg Tablet,18990.0,18990.0,extreme_outlier
+228645,Temoblast 250mg Capsule,18900.0,18900.0,extreme_outlier
+228787,Tegoyes 4.35mg/11.8mg/15mg Capsule,3600.0,3600.0,extreme_outlier
+228812,Taxedol 120mg Injection,19750.0,19750.0,extreme_outlier
+228896,Teferon 100mcg Powder for Injection,5500.0,5500.0,extreme_outlier
+229016,Temotec 250mg Capsule,19850.0,19850.0,extreme_outlier
+229139,Temomaps 250mg Capsule,20600.0,20600.0,extreme_outlier
+229169,Temotrust 250mg Capsule,21323.71,21323.71,extreme_outlier
+229310,Taxedol 20mg Injection,6500.0,6500.0,extreme_outlier
+229826,Titaferon 50mcg Injection,5523.81,5523.81,extreme_outlier
+230182,Trilavir L Tablet,3799.0,3799.0,extreme_outlier
+230185,Trilawil Capsule,19999.0,19999.0,extreme_outlier
+230186,Trilavir E Tablet,3999.0,3999.0,extreme_outlier
+230288,U Tryp 100000IU Injection,3877.0,3877.0,extreme_outlier
+230309,Urokinase 500000IU Injection,3640.0,3640.0,extreme_outlier
+230403,Ujvira 100mg Injection,32495.0,32495.0,extreme_outlier
+230536,Ulinafic Injection,3865.0,3865.0,extreme_outlier
+230653,U Frag 500000IU Injection,3799.0,3799.0,extreme_outlier
+231189,Unicarb 450 Injection,3795.0,3795.0,extreme_outlier
+231289,Ulinatech Injection,4300.0,4300.0,extreme_outlier
+231301,Unigrilin 75 Injection,8404.0,8404.0,extreme_outlier
+231699,Uronase 500000IU Injection,3650.0,3650.0,extreme_outlier
+232166,Uroken 500000IU Injection,3600.0,3600.0,extreme_outlier
+232214,Urokinase 750000IU Injection,4907.4,4907.4,extreme_outlier
+232547,Uroken 1000000IU Injection,4851.78,4851.78,extreme_outlier
+232633,Ulisun 100000IU Injection,3600.0,3600.0,extreme_outlier
+233206,Uvgem 1000mg Injection,5168.55,5168.55,extreme_outlier
+233301,Visanne Tablet,3765.0,3765.0,extreme_outlier
+233306,Victoza Solution for Injection,5324.0,5324.0,extreme_outlier
+233318,Vfend 200mg Tablet,14045.28,14045.28,extreme_outlier
+233352,Viropil Tablet,4121.0,4121.0,extreme_outlier
+233365,Viraday Tablet,3900.0,3900.0,extreme_outlier
+233383,Vorier 200mg Tablet,4725.0,4725.0,extreme_outlier
+233405,Voritek 200 Tablet,4225.68,4225.68,extreme_outlier
+233449,Votrient 400mg Tablet,17370.0,17370.0,extreme_outlier
+233460,Velpanat Tablet,17500.0,17500.0,extreme_outlier
+233533,Valcip Tablet,3586.0,3586.0,extreme_outlier
+233562,Velasof Tablet,18960.75,18960.75,extreme_outlier
+233611,Valcyte 450mg Tablet,40000.0,40000.0,extreme_outlier
+233618,Vivitra 440mg Injection,58633.92,58633.92,extreme_outlier
+233718,Velix 40mg Injection,34500.0,34500.0,extreme_outlier
+233792,Vosicaz Tablet,3938.5,3938.5,extreme_outlier
+233799,Vfend 200mg Injection,6823.3,6823.3,extreme_outlier
+233867,Virolfi 450mg Tablet,3915.0,3915.0,extreme_outlier
+233880,Versavo 400 Solution for Infusion,41994.0,41994.0,extreme_outlier
+233893,Velpaclear Tablet,19073.64,19073.64,extreme_outlier
+233898,Vorizol 200mg Tablet,3628.0,3628.0,extreme_outlier
+233974,Voraze 200mg Tablet,3432.85,3432.85,extreme_outlier
+233982,Voritek Injection,4548.68,4548.68,extreme_outlier
+233990,Votrient 200mg Tablet,8685.0,8685.0,extreme_outlier
+234231,Vonavir Tablet,3900.0,3900.0,extreme_outlier
+234235,Velakast Tablet,17500.0,17500.0,extreme_outlier
+234301,Vedasol 30mg Gel,7000.0,7000.0,extreme_outlier
+234323,Vectibix 100mg Solution for Infusion,39060.0,39060.0,extreme_outlier
+234341,Visudyne Injection,79670.0,79670.0,extreme_outlier
+234356,Vorihope 200mg Tablet,4400.0,4400.0,extreme_outlier
+234433,Vonaday 300mg/300mg/600mg Tablet,3471.35,3471.35,extreme_outlier
+234444,Vivitra 150mg Injection,22447.0,22447.0,extreme_outlier
+234506,Vortuxi Solution for Infusion,36000.0,36000.0,extreme_outlier
+234513,Vosicaz 200mg Injection,4093.0,4093.0,extreme_outlier
+234600,Verbumin Infusion,4725.0,4725.0,extreme_outlier
+234696,Voritrop 200mg Tablet,4960.0,4960.0,extreme_outlier
+234792,Versavo 100 Solution for Infusion,6993.0,6993.0,extreme_outlier
+234795,Vesanoid 10mg Capsule,9200.0,9200.0,extreme_outlier
+234955,Velcade 3.5mg Injection,54350.0,54350.0,extreme_outlier
+235000,Vorimed 200mg Tablet,3460.0,3460.0,extreme_outlier
+235048,Vfend 50mg Tablet,3578.01,3578.01,extreme_outlier
+235148,Valnova Tablet,3999.0,3999.0,extreme_outlier
+235149,Voriz 200mg Tablet,3420.0,3420.0,extreme_outlier
+235172,Velpacruz S 400mg/100mg Tablet,17500.0,17500.0,extreme_outlier
+235206,Vicazole 200mg Tablet,3425.0,3425.0,extreme_outlier
+235332,Vintor 20000IU Injection,5000.0,5000.0,extreme_outlier
+235369,VB Albumin Infusion,7300.0,7300.0,extreme_outlier
+235407,Vorib 200mg Tablet,3520.0,3520.0,extreme_outlier
+235419,Vorifun Injection,3900.0,3900.0,extreme_outlier
+235583,Vegfxta 400mg Injection,37500.0,37500.0,extreme_outlier
+235586,Velcade 1mg Injection,18060.0,18060.0,extreme_outlier
+235620,Vinelbine 50mg Injection,12806.65,12806.65,extreme_outlier
+235655,Velix 30mg Injection,28641.9,28641.9,extreme_outlier
+235747,Vorifit 200mg Tablet,3461.56,3461.56,extreme_outlier
+236242,Virol 300mg Tablet,7215.0,7215.0,extreme_outlier
+236379,Virem 600mg Tablet,10586.7,10586.7,extreme_outlier
+236600,Velix 50mg Injection,37619.1,37619.1,extreme_outlier
+236657,Vorifun Tablet,3995.0,3995.0,extreme_outlier
+236671,Vedasol SM Gel,4200.0,4200.0,extreme_outlier
+236687,Valren 450mg Tablet,4195.0,4195.0,extreme_outlier
+236830,Vascium 18mg Injection,28333.32,28333.32,extreme_outlier
+237017,Volantis 5mg Tablet,6438.5,6438.5,extreme_outlier
+237054,Visvin 50mg Injection,4752.0,4752.0,extreme_outlier
+237170,Victomer 1G Injection,3999.0,3999.0,extreme_outlier
+237191,Vinbicel 50 Injection,13850.0,13850.0,extreme_outlier
+237368,Virotrenz Tablet,3900.0,3900.0,extreme_outlier
+237536,Vorisan 200 Tablet,4500.0,4500.0,extreme_outlier
+237614,Veltip 2mg Injection,12218.21,12218.21,extreme_outlier
+237686,Visvin 30mg Injection,3784.0,3784.0,extreme_outlier
+237880,Verbulin 20% Injection,4134.0,4134.0,extreme_outlier
+237905,Vinrel 10mg Injection,3900.0,3900.0,extreme_outlier
+237917,Virpas Tablet,25000.0,25000.0,extreme_outlier
+237957,Vinrel 50mg Injection,16000.0,16000.0,extreme_outlier
+238001,Volantis 10mg Tablet,9837.5,9837.5,extreme_outlier
+238052,Vestrant 250mg Injection,17000.0,17000.0,extreme_outlier
+238100,Vegfxta Solution for Infusion,13026.09,13026.09,extreme_outlier
+238285,VyndaMx 61mg Soft Gelatin Capsule,120000.0,120000.0,extreme_outlier
+238375,Virso Tablet,19900.0,19900.0,extreme_outlier
+238376,Vorizef 200mg Tablet,3458.15,3458.15,extreme_outlier
+238535,Viraferonpeg 100mcg Injection,16470.0,16470.0,extreme_outlier
+238628,Virem 300mg Tablet,10549.83,10549.83,extreme_outlier
+238632,Viscolan One 8mg Injection,14800.0,14800.0,extreme_outlier
+238639,Vinmica 100mg Injection,12800.0,12800.0,extreme_outlier
+238878,Vigispey 5gm Infusion,14999.0,14999.0,extreme_outlier
+239064,Viraferonpeg 80mcg Injection,14365.0,14365.0,extreme_outlier
+239074,Vorihenz 200mg Injection,3760.0,3760.0,extreme_outlier
+239460,Voxpert 200mg Tablet,3600.0,3600.0,extreme_outlier
+239695,Voriva 200mg Tablet,3400.0,3400.0,extreme_outlier
+239847,Velspan 2mg Injection,13100.0,13100.0,extreme_outlier
+240218,Viraferonpeg 50mcg Injection,9268.0,9268.0,extreme_outlier
+240375,Viraferonpeg Redi   80mcg Injection,15848.0,15848.0,extreme_outlier
+241004,Viraferonpeg 120mcg Injection,17943.0,17943.0,extreme_outlier
+241155,Viraferonpeg 150mcg Injection,12806.0,12806.0,extreme_outlier
+241541,Wepox Injection,8380.0,8380.0,extreme_outlier
+241602,Wepox 20000IU Injection,4807.68,4807.68,extreme_outlier
+242034,Winrho Sdf 300mcg Injection,4990.0,4990.0,extreme_outlier
+242271,Winogem 1.4gm Injection,7691.35,7691.35,extreme_outlier
+242524,Wofungin 50mg Injection,10000.0,10000.0,extreme_outlier
+242647,Wistin 4.5MIU Injection,4184.0,4184.0,extreme_outlier
+242669,Wondan 4.5MIU Injection,4499.0,4499.0,extreme_outlier
+243228,Winogem 1gm Injection,5575.96,5575.96,extreme_outlier
+243574,Wofungin 70mg Injection,10000.0,10000.0,extreme_outlier
+243651,Wellpeg 2mg/ml Injection,8900.0,8900.0,extreme_outlier
+243792,Xeljanz 5mg Tablet,66344.0,66344.0,extreme_outlier
+243818,Xolair 150mg Injection,32590.0,32590.0,extreme_outlier
+243842,Xgeva Solution for Injection,28787.0,28787.0,extreme_outlier
+243860,Xbira 250mg Tablet,19500.0,19500.0,extreme_outlier
+243863,Xylutide Capsule,6440.0,6440.0,extreme_outlier
+243876,Xylistin 4.5MIU Injection,4357.5,4357.5,extreme_outlier
+243888,Xbira 500 Tablet,20000.0,20000.0,extreme_outlier
+243902,Xultophy Injection,4740.0,4740.0,extreme_outlier
+243926,Xarelto 20mg Tablet,7105.0,7105.0,extreme_outlier
+243972,Xtandi 40mg Soft Capsule,335635.0,335635.0,extreme_outlier
+244016,Xolabin 7.5 Injection,3989.0,3989.0,extreme_outlier
+244032,X-Plat 100 Injection,3550.0,3550.0,extreme_outlier
+244038,Xpreza Injection,4283.17,4283.17,extreme_outlier
+244043,X Mab 500mg Injection,33927.67,33927.67,extreme_outlier
+244155,X Vir 1mg Tablet,4240.37,4240.37,extreme_outlier
+244180,Xovoltib 40mg Tablet,14747.25,14747.25,extreme_outlier
+244214,Xarelto 15mg Tablet,8700.0,8700.0,extreme_outlier
+244319,X TRANT 140 MG CAPSULE,14650.0,14650.0,extreme_outlier
+244323,Xalipat 100 Injection,5161.2,5161.2,extreme_outlier
+244349,Xovoltib 30mg Tablet,14157.5,14157.5,extreme_outlier
+244352,Xylomonas 4.5 MIU Injection,3950.0,3950.0,extreme_outlier
+244460,Xtinib 250mg Tablet,10500.0,10500.0,extreme_outlier
+244656,X Mab 100mg Injection,5299.0,5299.0,extreme_outlier
+244700,Xylotin 100mg Injection,4898.0,4898.0,extreme_outlier
+244740,Xolimus 10 Tablet,14999.0,14999.0,extreme_outlier
+244761,Xalibo 50mg Injection,5187.0,5187.0,extreme_outlier
+244763,Xovoltib 20mg Tablet,13724.5,13724.5,extreme_outlier
+244840,Xefta 250mg Tablet,4023.0,4023.0,extreme_outlier
+244843,Xplatin 100mg Infusion,4657.14,4657.14,extreme_outlier
+244862,Xplat 100mg Injection,3550.0,3550.0,extreme_outlier
+245110,Xtraban 5mg Infusion,4310.77,4310.77,extreme_outlier
+245127,Xplametta 100mg Injection,6900.0,6900.0,extreme_outlier
+245158,Xnta 100mg Injection,7020.0,7020.0,extreme_outlier
+245175,Xtide 100mg Injection,4840.0,4840.0,extreme_outlier
+245209,Xovoltib 50mg Tablet,16517.0,16517.0,extreme_outlier
+245215,Xalotin 50mg Injection,4500.0,4500.0,extreme_outlier
+245259,Xtroz 1gm Injection,5900.12,5900.12,extreme_outlier
+245296,Xalotin 100mg Injection,7800.0,7800.0,extreme_outlier
+246562,Zotide Injection,9782.85,9782.85,extreme_outlier
+246593,Zavicefta Injection,5008.0,5008.0,extreme_outlier
+246601,Zoladex 3.6 Injection,9754.0,9754.0,extreme_outlier
+246642,Zelgor 250mg Tablet,13000.0,13000.0,extreme_outlier
+246681,Zolephos 5mg/100ml Infusion,3993.0,3993.0,extreme_outlier
+246720,Zoladex LA 10.8mg Injection,28890.0,28890.0,extreme_outlier
+246779,Zolasta 4mg Injection,3683.7,3683.7,extreme_outlier
+246795,Zostavax Vaccine,7650.0,7650.0,extreme_outlier
+246845,Zelgor 500mg Tablet,22500.0,22500.0,extreme_outlier
+246972,Zecyte 250mg Tablet,19500.0,19500.0,extreme_outlier
+247013,Zepdon 400mg Tablet,8772.75,8772.75,extreme_outlier
+247015,Zytiga 250mg Tablet,150000.0,150000.0,extreme_outlier
+247073,Zobone 4mg Injection,3398.66,3398.66,extreme_outlier
+247121,Zyceva 150mg Tablet,3660.0,3660.0,extreme_outlier
+247142,Zolfrac 5mg/100ml Injection,3815.0,3815.0,extreme_outlier
+247367,Zabpro 500mg Tablet,24000.0,24000.0,extreme_outlier
+247442,Zometa Solution for Infusion,4336.0,4336.0,extreme_outlier
+247541,Zenalb 20 Injection,3932.0,3932.0,extreme_outlier
+247590,Zytax 80mg Injection,9700.0,9700.0,extreme_outlier
+247703,Zybiraa 250mg Tablet,80952.4,80952.4,extreme_outlier
+247719,Zybev 100mg Injection,17470.43,17470.43,extreme_outlier
+247803,Zenalb 20% Injection,5900.0,5900.0,extreme_outlier
+248076,Zyclastin 4mg Injection,3740.6,3740.6,extreme_outlier
+248119,Zavedos 5mg Injection,7448.1,7448.1,extreme_outlier
+248149,Zybiraa 500 Tablet,29980.0,29980.0,extreme_outlier
+248441,Zynesp 100mcg Injection,6044.0,6044.0,extreme_outlier
+248521,Zynesp 200 Injection,10500.0,10500.0,extreme_outlier
+248567,Zolistra Injection Combipack,4300.0,4300.0,extreme_outlier
+248627,Zestmab 500mg Injection,39610.0,39610.0,extreme_outlier
+248723,Zytax 120mg Injection,12638.0,12638.0,extreme_outlier
+248765,ZY FSH R 150 IU INJECTION,3500.0,3500.0,extreme_outlier
+248909,Zilofung Injection,8999.0,8999.0,extreme_outlier
+248988,Zenotere 120mg Injection,11838.8,11838.8,extreme_outlier
+249132,Zan-Fos Injection,6749.0,6749.0,extreme_outlier
+249245,Zodnic Infusion,4575.75,4575.75,extreme_outlier
+249405,Zecyte 500mg Tablet,29500.0,29500.0,extreme_outlier
+249459,Zpac 260mg Injection,10515.2,10515.2,extreme_outlier
+249471,Zoled 4mg Injection,4000.0,4000.0,extreme_outlier
+249482,Zildox 100mg Injection,4388.0,4388.0,extreme_outlier
+249638,Zenapax 25mg Injection,23920.0,23920.0,extreme_outlier
+250007,Zolecare 4mg Injection,4500.0,4500.0,extreme_outlier
+250067,Zolerock 4mg Injection,4485.0,4485.0,extreme_outlier
+250150,Z-Texel Injection,12689.97,12689.97,extreme_outlier
+250162,Zombistin 4.5MIU Injection,3884.55,3884.55,extreme_outlier
+250355,Zyrona 5mg/100ml Infusion,6500.0,6500.0,extreme_outlier
+250441,Zealata 400mg Tablet,3454.5,3454.5,extreme_outlier
+250478,Zizant 3MIU Injection,3383.0,3383.0,extreme_outlier
+250652,Zytiprost 250mg Tablet,34285.71,34285.71,extreme_outlier
+250679,Zestmab 100mg Injection,5520.0,5520.0,extreme_outlier
+250934,Zypower Tablet,3560.0,3560.0,extreme_outlier
+250958,Zotiram 750mcg Injection,8329.0,8329.0,extreme_outlier
+250990,Zosovir 400mg Tablet,17340.0,17340.0,extreme_outlier
+251018,Zygem 1gm Injection,6700.0,6700.0,extreme_outlier
+251300,Zupaxel 300mg Injection,10279.8,10279.8,extreme_outlier
+251400,Zofomune 60mg Tablet,5687.2,5687.2,extreme_outlier
+251401,Zykinase 1.5 MIU Injection,3898.08,3898.08,extreme_outlier
+251531,Zefotib 250mg Tablet,3385.46,3385.46,extreme_outlier
+251847,Zorelbin 50mg Injection,11700.0,11700.0,extreme_outlier
+251856,Zicerot 1gm/1gm Injection,3418.0,3418.0,extreme_outlier
+251889,Zas-Tin 3MIU Injection,4349.0,4349.0,extreme_outlier
+252024,Zenotere 80mg Injection,5400.0,5400.0,extreme_outlier
+252182,Zas-Tin 4.5MIU Injection,6549.0,6549.0,extreme_outlier
+252191,Zupaxel 260mg Injection,7142.85,7142.85,extreme_outlier
+252280,Zymmune 100mg/ml Injection,6170.0,6170.0,extreme_outlier
+252317,Zupemed 500mg Injection,4246.0,4246.0,extreme_outlier
+252657,Zomibet 2mg Injection,12200.0,12200.0,extreme_outlier
+252846,Zavedos 25mg Capsule,6525.0,6525.0,extreme_outlier

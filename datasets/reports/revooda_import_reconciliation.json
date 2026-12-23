@@ -1,0 +1,75 @@
+{
+  "batch_size": 500,
+  "batches": {
+    "committed": 495,
+    "rolled_back": 0,
+    "total": 495
+  },
+  "data_source_id": 1,
+  "duplicate_prevention": {
+    "duplicate_medicines_skipped": 247043,
+    "duplicate_prices_skipped": 0,
+    "medicine_key": "medicines.source_product_id (unique index)",
+    "price_key": "price_history.source_price_id (unique index)"
+  },
+  "duration_seconds": 467.676,
+  "failed_records": [],
+  "generated_at": "2026-12-21T06:31:57.841853+00:00",
+  "imported": {
+    "ingredients": 317,
+    "medicines": 212,
+    "prices": 212
+  },
+  "ingestion_date": "2026-12-21",
+  "inputs": {
+    "ingredients": {
+      "path": "D:\\medicine-substitute-finder\\datasets\\processed\\revooda_ingredients_clean.csv",
+      "sha256": "673bd5148ba5227cdf5a12606c88a6b1a1ce76035afd519b172f6e00f18c634d"
+    },
+    "medicines": {
+      "path": "D:\\medicine-substitute-finder\\datasets\\processed\\revooda_medicines_clean.csv",
+      "sha256": "4a3fe2bb4f9ddb6c35c390ef8f3557e4f28c1a37f03487ca3dbda092dcb151c7"
+    }
+  },
+  "limit": null,
+  "mode": "full",
+  "policy": {
+    "excluded_records": {
+      "manual_review": 6718
+    },
+    "excluded_statuses": [
+      "manual_review",
+      "rejected"
+    ],
+    "included_statuses": [
+      "valid",
+      "valid_with_warnings"
+    ],
+    "manual_review_products_imported": 0,
+    "no_merging": "different strengths, dosage forms or release types are never merged; the existing medicine identity constraint is respected",
+    "source_gaps": {
+      "prescription_required": "not provided by the source; schema default false",
+      "price_effective_date": "not provided; ingestion date proxy, labelled",
+      "price_per_unit": "not derivable from validated pack information; NULL",
+      "release_type": "not provided by the source; stored as 'unspecified'"
+    }
+  },
+  "price_policy": {
+    "currency": "INR",
+    "effective_date": "ingestion date is used as a documented proxy because the source has no trustworthy price date; it is labelled by effective_date_basis",
+    "effective_date_basis": "ingestion_date",
+    "history": "price rows are only inserted, never updated or overwritten",
+    "mrp": "price_inr is stored as the published package price",
+    "price_per_unit": "always NULL: pack information does not validate a per-unit price"
+  },
+  "skipped": {
+    "duplicate_medicines": 247043,
+    "duplicate_prices": 0,
+    "validation": 0
+  },
+  "skipped_records": [],
+  "totals": {
+    "eligible_records": 247255,
+    "selected_records": 247255
+  }
+}

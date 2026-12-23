@@ -38,6 +38,7 @@ class PriceHistory(Base):
             "price_per_unit >= 0", name="ck_price_history_unit_price_non_negative"
         ),
         Index("ix_price_history_medicine_effective_date", "medicine_id", "effective_date"),
+        Index("uq_price_history_source_price_id", "source_price_id", unique=True),
     )
 
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -45,9 +46,17 @@ class PriceHistory(Base):
         ForeignKey("medicines.id", ondelete="CASCADE"), index=True
     )
     mrp: Mapped[Decimal] = mapped_column(Numeric(12, 2))
-    price_per_unit: Mapped[Decimal] = mapped_column(Numeric(12, 4))
+    # NULL when pack information is not validated enough to derive a unit price.
+    price_per_unit: Mapped[Decimal | None] = mapped_column(Numeric(12, 4))
     currency: Mapped[str] = mapped_column(String(3))
     effective_date: Mapped[date] = mapped_column(Date)
+    # "source" when the date comes from the source, "ingestion_date" when the
+    # source had no trustworthy date and the import date is used as a proxy.
+    effective_date_basis: Mapped[str] = mapped_column(
+        String(30), default="source", server_default="source"
+    )
+    # Stable key of the source price record; prevents duplicate prices on reruns.
+    source_price_id: Mapped[str | None] = mapped_column(String(255))
     data_source_id: Mapped[int] = mapped_column(ForeignKey("data_sources.id"))
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now()

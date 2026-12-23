@@ -1,0 +1,561 @@
+{
+  "tooling": "Playwright 1.x driving installed Microsoft Edge (channel msedge, headless)",
+  "baseUrl": "http://127.0.0.1:5173",
+  "generatedAt": "2026-12-21T09:39:41.555Z",
+  "checks": [
+    {
+      "name": "homepage loads and renders results",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "brand search returns Augmentin products",
+      "passed": true,
+      "detail": "10 results"
+    },
+    {
+      "name": "generic/ingredient search returns results",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manufacturer filter applies",
+      "passed": true,
+      "detail": "12 results"
+    },
+    {
+      "name": "dosage-form filter applies",
+      "passed": true,
+      "detail": "12 results"
+    },
+    {
+      "name": "pagination loads page 2",
+      "passed": true,
+      "detail": "http://127.0.0.1:5173/?manufacturer=Cipla+Ltd&dosage_form=syrup&page=2"
+    },
+    {
+      "name": "medicine details open",
+      "passed": true,
+      "detail": "http://127.0.0.1:5173/medicines/2"
+    },
+    {
+      "name": "both combination ingredients appear",
+      "passed": true,
+      "detail": "Amoxycillin, Clavulanic Acid"
+    },
+    {
+      "name": "package MRP and pack size are shown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "price date basis is shown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "empty substitute explanation is shown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "release-type warning is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "composition-matched results render",
+      "passed": true,
+      "detail": "10 rows"
+    },
+    {
+      "name": "every package price row includes its pack size",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "back to search preserves the query",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nonexistent medicine ID shows 404 state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid medicine ID is rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route shows not-found page",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow at 1440x900",
+      "passed": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "touch-friendly controls at 1440x900",
+      "passed": true,
+      "detail": "min height 41.0px"
+    },
+    {
+      "name": "no horizontal overflow at 1280x720",
+      "passed": true,
+      "detail": "1280/1280"
+    },
+    {
+      "name": "touch-friendly controls at 1280x720",
+      "passed": true,
+      "detail": "min height 41.0px"
+    },
+    {
+      "name": "no horizontal overflow at 768x1024",
+      "passed": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "touch-friendly controls at 768x1024",
+      "passed": true,
+      "detail": "min height 41.0px"
+    },
+    {
+      "name": "no horizontal overflow at 390x844",
+      "passed": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "touch-friendly controls at 390x844",
+      "passed": true,
+      "detail": "min height 41.0px"
+    },
+    {
+      "name": "mobile detail page does not overflow",
+      "passed": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "comparison table scrolls inside its container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "warning visible on mobile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow at 360x800",
+      "passed": true,
+      "detail": "360/360"
+    },
+    {
+      "name": "touch-friendly controls at 360x800",
+      "passed": true,
+      "detail": "min height 41.0px"
+    },
+    {
+      "name": "form controls are labelled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "buttons have accessible names",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exactly one h1 on the search page",
+      "passed": true,
+      "detail": "1"
+    },
+    {
+      "name": "page uses header/main/footer landmarks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard focus shows a visible outline",
+      "passed": true,
+      "detail": "{\"tag\":\"A\",\"outlineWidth\":\"2px\",\"outlineStyle\":\"solid\"}"
+    },
+    {
+      "name": "body text contrast >= 4.5",
+      "passed": true,
+      "detail": "8.33"
+    },
+    {
+      "name": "muted text contrast >= 4.5",
+      "passed": true,
+      "detail": "4.69"
+    },
+    {
+      "name": "comparison table has header cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "tabs expose aria-controls and aria-selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no duplicate API request within one second",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no browser console errors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught page errors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no failed network requests (aborted requests excluded)",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "expected": true
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?q=Augmentin+625+Duo+Tablet&page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
+      "reason": "net::ERR_ABORTED"
+    }
+  ],
+  "apiRequests": [
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845984249,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845984251,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845984251,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?q=Augmentin&page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845986336,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?q=Azithromycin&page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845987394,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?manufacturer=Cipla+Ltd&page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845987954,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?manufacturer=Cipla+Ltd&dosage_form=syrup&page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845988313,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?manufacturer=Cipla+Ltd&dosage_form=syrup&page=2&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845988839,
+      "navigation": 1
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845989252,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845989255,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845989255,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?q=Augmentin+625+Duo+Tablet&page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845989969,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2",
+      "time": 1797845990917,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
+      "time": 1797845990943,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/price-comparison?page=1&page_size=10&sort_by=package_price&sort_order=asc",
+      "time": 1797845992063,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845993071,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?q=Augmentin+625+Duo+Tablet&page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845993073,
+      "navigation": 2
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/999999",
+      "time": 1797845993233,
+      "navigation": 3
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845993233,
+      "navigation": 3
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845993441,
+      "navigation": 4
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845993618,
+      "navigation": 5
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845993838,
+      "navigation": 6
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845993838,
+      "navigation": 6
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845993838,
+      "navigation": 6
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845994760,
+      "navigation": 7
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845994762,
+      "navigation": 7
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845994762,
+      "navigation": 7
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845995497,
+      "navigation": 8
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845995497,
+      "navigation": 8
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845995497,
+      "navigation": 8
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845996228,
+      "navigation": 9
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845996228,
+      "navigation": 9
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845996228,
+      "navigation": 9
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2",
+      "time": 1797845997026,
+      "navigation": 10
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845997026,
+      "navigation": 10
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
+      "time": 1797845997074,
+      "navigation": 10
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/price-comparison?page=1&page_size=10&sort_by=package_price&sort_order=asc",
+      "time": 1797845997236,
+      "navigation": 10
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845998311,
+      "navigation": 11
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845998311,
+      "navigation": 11
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845998311,
+      "navigation": 11
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/filters",
+      "time": 1797845999073,
+      "navigation": 12
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
+      "time": 1797845999073,
+      "navigation": 12
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845999073,
+      "navigation": 12
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2",
+      "time": 1797845999795,
+      "navigation": 13
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/health",
+      "time": 1797845999797,
+      "navigation": 13
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
+      "time": 1797845999826,
+      "navigation": 13
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/medicines/2/price-comparison?page=1&page_size=10&sort_by=package_price&sort_order=asc",
+      "time": 1797845999951,
+      "navigation": 13
+    }
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "minControlHeight": 41,
+      "noOverflow": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "minControlHeight": 41,
+      "noOverflow": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "minControlHeight": 41,
+      "noOverflow": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "minControlHeight": 41,
+      "noOverflow": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "minControlHeight": 41,
+      "noOverflow": true
+    }
+  ],
+  "accessibility": {
+    "searchPage": {
+      "h1Count": 1,
+      "unlabeled": [],
+      "namelessButtons": 0,
+      "landmarks": 4
+    },
+    "contrast": {
+      "body": 8.332570403465969,
+      "muted": 4.691258901425496
+    }
+  },
+  "performance": {
+    "initialLoadMs": 2163,
+    "searchRenderMs": 453,
+    "detailRenderMs": 141,
+    "priceComparisonRenderMs": 883
+  }
+}

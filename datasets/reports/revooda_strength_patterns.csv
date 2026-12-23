@@ -1,0 +1,18 @@
+pattern,count,pct,supported,examples
+#mg,308759,84.3138,True,500mg
+(missing),36269,9.9041,False,
+#mg/#ml,16637,4.5431,True,30mg/5ml
+#gm,2042,0.5576,True,1gm
+#mg/ml,1228,0.3353,True,7.5mg/ml
+#%,934,0.2551,True,20%
+#ml,207,0.0565,True,5ml
+# mg,82,0.0224,True,325 mg
+#ml/#ml,28,0.0076,True,125ml/5ml
+# mg/#ml,6,0.0016,True,125 mg/5ml
+#g,3,0.0008,True,0.2g
+#k,2,0.0005,False,4k
+# gm,1,0.0003,True,3.325 gm
+#.mg/#ml,1,0.0003,False,30.mg/5ml
+.#mg,1,0.0003,False,.5mg
+#mg/#g,1,0.0003,True,1mg/1g
+#mlmg,1,0.0003,False,2.5mlmg

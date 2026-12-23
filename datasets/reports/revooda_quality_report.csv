@@ -1,0 +1,19 @@
+check,category,affected,denominator,severity,notes,pct
+duplicate_product_id,identity,0,253973,high,product_id is expected to be unique,0.0
+duplicate_brand_manufacturer_pack,identity,489,253973,medium,same brand + manufacturer + pack size/unit; may be legitimate variants,0.1925
+missing_brand_name,completeness,0,253973,high,,0.0
+missing_manufacturer,completeness,0,253973,high,,0.0
+missing_ingredient_array,completeness,0,253973,high,empty active_ingredients field,0.0
+unparseable_ingredient_array,composition,0,253973,high,literal_eval failed or value is not a list,0.0
+missing_ingredient_name,composition,0,366202,high,"counted over ingredient entries, not products",0.0
+missing_strength,composition,36269,366202,high,counted over ingredient entries; products affected: 28155,9.9041
+declared_vs_parsed_ingredient_count_mismatch,composition,0,253973,high,num_active_ingredients differs from len(active_ingredients),0.0
+duplicate_ingredient_within_product,composition,41,253973,medium,same ingredient name (case-insensitive) repeated in one product,0.0161
+missing_price,price,0,253973,high,,0.0
+zero_price,price,4,253973,medium,,0.0016
+negative_price,price,0,253973,high,,0.0
+missing_dosage_form,dosage_form,0,253973,high,,0.0
+invalid_pack_size,packaging,0,253973,medium,"missing, non-numeric or <= 0 pack_size",0.0
+invalid_discontinued_flag,flags,0,253973,high,expected only True/False,0.0
+missing_primary_strength,completeness,25198,253973,low,primary_strength is a convenience field; ingredients may still carry strength,9.9215
+missing_pack_size,completeness,22330,253973,low,,8.7923

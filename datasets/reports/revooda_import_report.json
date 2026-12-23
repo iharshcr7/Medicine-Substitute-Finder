@@ -1,0 +1,925 @@
+{
+  "batch_size": 500,
+  "batches": {
+    "committed": 495,
+    "rolled_back": 0,
+    "total": 495
+  },
+  "data_source_id": 1,
+  "duplicate_prevention": {
+    "duplicate_medicines_skipped": 50,
+    "duplicate_prices_skipped": 0,
+    "medicine_key": "medicines.source_product_id (unique index)",
+    "price_key": "price_history.source_price_id (unique index)"
+  },
+  "duration_seconds": 3011.784,
+  "failed_records": [],
+  "generated_at": "2026-12-20T15:54:54.739467+00:00",
+  "imported": {
+    "ingredients": 355428,
+    "medicines": 246993,
+    "prices": 246993
+  },
+  "ingestion_date": "2026-12-20",
+  "inputs": {
+    "ingredients": {
+      "path": "D:\\medicine-substitute-finder\\datasets\\processed\\revooda_ingredients_clean.csv",
+      "sha256": "673bd5148ba5227cdf5a12606c88a6b1a1ce76035afd519b172f6e00f18c634d"
+    },
+    "medicines": {
+      "path": "D:\\medicine-substitute-finder\\datasets\\processed\\revooda_medicines_clean.csv",
+      "sha256": "4a3fe2bb4f9ddb6c35c390ef8f3557e4f28c1a37f03487ca3dbda092dcb151c7"
+    }
+  },
+  "limit": null,
+  "mode": "full",
+  "policy": {
+    "excluded_records": {
+      "manual_review": 6718
+    },
+    "excluded_statuses": [
+      "manual_review",
+      "rejected"
+    ],
+    "included_statuses": [
+      "valid",
+      "valid_with_warnings"
+    ],
+    "manual_review_products_imported": 0,
+    "no_merging": "different strengths, dosage forms or release types are never merged; the existing medicine identity constraint is respected",
+    "source_gaps": {
+      "prescription_required": "not provided by the source; schema default false",
+      "price_effective_date": "not provided; ingestion date proxy, labelled",
+      "price_per_unit": "not derivable from validated pack information; NULL",
+      "release_type": "not provided by the source; stored as 'unspecified'"
+    }
+  },
+  "price_policy": {
+    "currency": "INR",
+    "effective_date": "ingestion date is used as a documented proxy because the source has no trustworthy price date; it is labelled by effective_date_basis",
+    "effective_date_basis": "ingestion_date",
+    "history": "price rows are only inserted, never updated or overwritten",
+    "mrp": "price_inr is stored as the published package price",
+    "price_per_unit": "always NULL: pack information does not validate a per-unit price"
+  },
+  "skipped": {
+    "duplicate_medicines": 50,
+    "duplicate_prices": 0,
+    "identity_conflicts": 212,
+    "validation": 0
+  },
+  "skipped_records": [
+    {
+      "product_id": "1563",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "2651",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "4627",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "6841",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "8728",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "9927",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "11699",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "12788",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "13865",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "14123",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "16081",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "19629",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "19892",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "20724",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "22122",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "22740",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "22742",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "24308",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "25030",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "26163",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "27038",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "27806",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "28390",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "30901",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "33649",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "33890",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "34881",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "35214",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "35251",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "35552",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "36355",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "37219",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "39573",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "40967",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "41861",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "43070",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "44110",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "45008",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "45367",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "46542",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "48493",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "49809",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "50585",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "51212",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "51573",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "52571",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "53282",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "53728",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "55403",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "55721",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "56234",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "56483",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "56771",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "57062",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "58085",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "59374",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "59687",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "60141",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "61813",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "62763",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "63173",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "66766",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "70514",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "70676",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "71906",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "71913",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "73713",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "74473",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "75066",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "75528",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "76147",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "76791",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "81913",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "82322",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "82476",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "82690",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "82692",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "84318",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "84596",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "86073",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "88935",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "89050",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "92537",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "94101",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "95110",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "97726",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "98203",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "98446",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "100524",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "100626",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "103805",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "103899",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "105794",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "107736",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "108095",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "108125",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "108351",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "108551",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "110920",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "111383",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "111600",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "114245",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "114252",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "115461",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "117183",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "118487",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "118589",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "118836",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "120495",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "121934",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "127629",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "127805",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "130634",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "130954",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "132132",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "133794",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "134430",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "134617",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "135697",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "135777",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "138957",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "140799",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "146104",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "146294",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "147331",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "147550",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "148394",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "148875",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "148948",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "150774",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "150861",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "151067",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "151526",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "155935",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "156438",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "160378",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "160742",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "164801",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "166401",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "170875",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "171344",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "171399",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "172364",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "172931",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "173832",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "179356",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "184850",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "185265",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "186895",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "189296",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "190568",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "193312",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "195549",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "196833",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "198581",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "200129",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "200275",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "200677",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "201269",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "202133",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "208524",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "208826",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "211853",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "212582",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "212883",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "213176",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "214382",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "214425",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "215999",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "216836",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "217090",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "217099",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "219374",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "219456",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "219622",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "221098",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "221104",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "221704",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "221924",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "222480",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "222687",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "223824",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "226289",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "227069",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "227317",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "228474",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "230563",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "231987",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "232532",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "232565",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "235310",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "236133",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "236224",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "236767",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "237083",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "237109",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "237720",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "240302",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "241474",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "241753",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "243342",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "243611",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "244657",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "244980",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "245393",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "245757",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "249746",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "251731",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "253084",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "253258",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "253591",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    },
+    {
+      "product_id": "253943",
+      "reason": "identity_conflict: brand+manufacturer+pack_size already exists"
+    }
+  ],
+  "totals": {
+    "eligible_records": 247255,
+    "selected_records": 247255
+  }
+}

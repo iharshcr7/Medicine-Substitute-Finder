@@ -1,0 +1,43 @@
+{
+  "classification": {
+    "exact_duplicate_representations": 9,
+    "legitimate_variants": 127,
+    "manual_review_required": 68
+  },
+  "classification_rules": {
+    "exact_duplicate_representations": "all products share one signature and identical package price and discontinued status",
+    "legitimate_variants": "every product in the group has a distinct (dosage form, ingredient composition, strengths) signature",
+    "manual_review_required": "a shared signature has conflicting price or discontinued status, a group mixes duplicates with distinct variants, or the composition is missing"
+  },
+  "conflict_groups": 204,
+  "eligible_records": 247255,
+  "group_size_distribution": {
+    "2": 197,
+    "3": 6,
+    "4": 1
+  },
+  "legacy_identity": [
+    "brand_name",
+    "manufacturer_id",
+    "pack_size"
+  ],
+  "policy": "No record is merged, modified or removed; classification only.",
+  "records_blocked_if_constraint_kept": 212,
+  "records_by_classification": {
+    "exact_duplicate_representations": 18,
+    "legitimate_variants": 259,
+    "manual_review_required": 139
+  },
+  "records_in_conflict_groups": 416,
+  "release_information": "explicit markers (SR, XR, ER, ...) found in brand or packaging text; never inferred",
+  "source": {
+    "ingredients": {
+      "path": "datasets/processed/revooda_ingredients_clean.csv",
+      "sha256": "673bd5148ba5227cdf5a12606c88a6b1a1ce76035afd519b172f6e00f18c634d"
+    },
+    "medicines": {
+      "path": "datasets/processed/revooda_medicines_clean.csv",
+      "sha256": "4a3fe2bb4f9ddb6c35c390ef8f3557e4f28c1a37f03487ca3dbda092dcb151c7"
+    }
+  }
+}

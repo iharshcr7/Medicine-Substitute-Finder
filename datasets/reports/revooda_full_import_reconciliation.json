@@ -1,0 +1,157 @@
+{
+  "controlled_records": {
+    "ingredients": 70,
+    "medicines": 50,
+    "prices": 50,
+    "source_ids_present": 50
+  },
+  "database_counts_after": {
+    "dosage_forms": 15,
+    "ingredients": 355815,
+    "manufacturers": 7609,
+    "medicines": 247255,
+    "price_history": 247255
+  },
+  "exclusions": {
+    "manual_review_in_database": 0,
+    "rejected_in_database": 0,
+    "unknown_in_database": 0
+  },
+  "generated_at": "2026-12-21T06:42:02.111108+00:00",
+  "idempotency_check_report": {
+    "actual_counts": {
+      "dosage_forms": 15,
+      "ingredients": 355815,
+      "manufacturers": 7609,
+      "medicines": 247255,
+      "price_history": 247255
+    },
+    "batch_size": 500,
+    "batches": {
+      "committed": 495,
+      "rolled_back": 0,
+      "total": 495
+    },
+    "duration_seconds": 536.88,
+    "expected_counts": {
+      "ingredients": 355815,
+      "medicines": 247255,
+      "price_history": 247255
+    },
+    "failed_records": 0,
+    "imported": {
+      "ingredients": 0,
+      "medicines": 0,
+      "prices": 0
+    },
+    "limit": null,
+    "mode": "full",
+    "path": "datasets/reports/revooda_import_idempotency_check.json",
+    "skipped": {
+      "duplicate_medicines": 247255,
+      "duplicate_prices": 0,
+      "validation": 0
+    },
+    "verified": true
+  },
+  "ingredient_relationships": {
+    "mismatched_count": 0,
+    "mismatched_products": [],
+    "products_checked": 247255,
+    "products_matching": 247255,
+    "unexpected_count": 0,
+    "unexpected_ingredient_sets": []
+  },
+  "new_import_report": {
+    "batch_size": 500,
+    "batches": {
+      "committed": 495,
+      "rolled_back": 0,
+      "total": 495
+    },
+    "duration_seconds": 467.676,
+    "failed_records": 0,
+    "imported": {
+      "ingredients": 317,
+      "medicines": 212,
+      "prices": 212
+    },
+    "limit": null,
+    "mode": "full",
+    "path": "datasets/reports/revooda_import_reconciliation.json",
+    "skipped": {
+      "duplicate_medicines": 247043,
+      "duplicate_prices": 0,
+      "validation": 0
+    }
+  },
+  "previous_import_report": {
+    "batch_size": 500,
+    "batches": {
+      "committed": 495,
+      "rolled_back": 0,
+      "total": 495
+    },
+    "duration_seconds": 3011.784,
+    "failed_records": 0,
+    "imported": {
+      "ingredients": 355428,
+      "medicines": 246993,
+      "prices": 246993
+    },
+    "limit": null,
+    "mode": "full",
+    "path": "datasets/reports/revooda_import_report.json",
+    "preserved": true,
+    "skipped": {
+      "duplicate_medicines": 50,
+      "duplicate_prices": 0,
+      "identity_conflicts": 212,
+      "validation": 0
+    }
+  },
+  "price_records": {
+    "issues": {
+      "products_with_multiple_prices": 0,
+      "products_without_price": 0
+    },
+    "products_checked": 247255
+  },
+  "source_files": {
+    "ingredients": {
+      "path": "datasets/processed/revooda_ingredients_clean.csv",
+      "sha256": "673bd5148ba5227cdf5a12606c88a6b1a1ce76035afd519b172f6e00f18c634d"
+    },
+    "medicines": {
+      "path": "datasets/processed/revooda_medicines_clean.csv",
+      "sha256": "4a3fe2bb4f9ddb6c35c390ef8f3557e4f28c1a37f03487ca3dbda092dcb151c7"
+    }
+  },
+  "source_ids": {
+    "duplicate_source_ids": [],
+    "existing": 247255,
+    "missing": 0,
+    "missing_sample": [],
+    "null_source_ids": 0,
+    "total_eligible": 247255,
+    "unexpected": 0,
+    "unexpected_by_status": {},
+    "unexpected_sample": []
+  },
+  "stage": "post_import",
+  "summary": {
+    "10_rejected_exclusion_count": 0,
+    "11_idempotency_verified": true,
+    "12_source_id_completeness": true,
+    "13_remaining_inconsistencies": [],
+    "1_eligible_source_records": 247255,
+    "2_existing_records_before_import": 247043,
+    "3_newly_imported_records": 212,
+    "4_existing_records_skipped": 247043,
+    "5_failed_records": 0,
+    "6_final_medicine_count": 247255,
+    "7_final_ingredient_count": 355815,
+    "8_final_price_history_count": 247255,
+    "9_manual_review_exclusion_count": 6718
+  }
+}

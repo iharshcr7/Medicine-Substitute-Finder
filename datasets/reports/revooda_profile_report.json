@@ -1,0 +1,130 @@
+{
+  "columns": {
+    "active_ingredients": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 11802
+    },
+    "brand_name": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 249398
+    },
+    "dosage_form": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 15
+    },
+    "is_discontinued": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 2
+    },
+    "manufacturer": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 7648
+    },
+    "manufacturer_raw": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 7648
+    },
+    "num_active_ingredients": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 5
+    },
+    "pack_size": {
+      "missing": 22330,
+      "missing_pct": 8.7923,
+      "unique": 92
+    },
+    "pack_unit": {
+      "missing": 22330,
+      "missing_pct": 8.7923,
+      "unique": 7
+    },
+    "packaging_raw": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 1929
+    },
+    "price_inr": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 20664
+    },
+    "primary_ingredient": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 1586
+    },
+    "primary_strength": {
+      "missing": 25198,
+      "missing_pct": 9.9215,
+      "unique": 674
+    },
+    "product_id": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 253973
+    },
+    "therapeutic_class": {
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 11
+    }
+  },
+  "composition": {
+    "combination": 112213,
+    "declared_count_mismatch": 0,
+    "entries_missing_name": 0,
+    "entries_missing_strength": 36269,
+    "parsed_ok": 253973,
+    "products_with_missing_strength": 28155,
+    "single_ingredient": 141760,
+    "unparseable": 0
+  },
+  "dataset": {
+    "columns": 15,
+    "path": "datasets/raw/indian_pharmaceutical_products_clean.csv",
+    "rows": 253973,
+    "sha256": "c99c4a174164ed9b85187b6cccbe4254c2c08b3e44a32a684daf529de363f3ce"
+  },
+  "dosage_form": {
+    "distinct": 15,
+    "missing": 0
+  },
+  "price": {
+    "extreme_outliers": 2222,
+    "invalid_or_missing": 0,
+    "max": 436000.0,
+    "mean": 270.5351,
+    "median": 79.0,
+    "min": 1.05,
+    "note": "price_inr is the package price as published, not a per-unit price",
+    "outlier_method": "3x IQR on log1p(price); flagged only, never removed",
+    "q1": 48.0,
+    "q3": 140.0,
+    "zero_or_negative": 4
+  },
+  "sample": {
+    "actual": 100,
+    "by_stratum": {
+      "combination": 20,
+      "extended_release": 20,
+      "filled_from_remaining": 0,
+      "injection": 20,
+      "liquid": 20,
+      "single_ingredient": 20
+    },
+    "requested": 100
+  },
+  "seed": 42,
+  "strength": {
+    "distinct_patterns": 17,
+    "entries": 366202,
+    "unsupported_patterns": 5
+  }
+}

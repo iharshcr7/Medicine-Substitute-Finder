@@ -1,0 +1,58 @@
+{
+  "consistent": true,
+  "database_counts_before": {
+    "dosage_forms": 15,
+    "ingredients": 355498,
+    "manufacturers": 7609,
+    "medicines": 247043,
+    "price_history": 247043
+  },
+  "generated_at": "2026-12-21T06:23:41.190077+00:00",
+  "source": {
+    "eligible_records": 247255,
+    "excluded_records": {
+      "manual_review": 6718
+    },
+    "ingredients": {
+      "path": "datasets/processed/revooda_ingredients_clean.csv",
+      "sha256": "673bd5148ba5227cdf5a12606c88a6b1a1ce76035afd519b172f6e00f18c634d"
+    },
+    "medicines": {
+      "path": "datasets/processed/revooda_medicines_clean.csv",
+      "sha256": "4a3fe2bb4f9ddb6c35c390ef8f3557e4f28c1a37f03487ca3dbda092dcb151c7"
+    }
+  },
+  "source_ids": {
+    "duplicate_source_ids": [],
+    "existing": 247043,
+    "missing": 212,
+    "missing_sample": [
+      "1563",
+      "2651",
+      "4627",
+      "6841",
+      "8728",
+      "9927",
+      "11699",
+      "12788",
+      "13865",
+      "14123",
+      "16081",
+      "19629",
+      "19892",
+      "20724",
+      "22122",
+      "22740",
+      "22742",
+      "24308",
+      "25030",
+      "26163"
+    ],
+    "null_source_ids": 0,
+    "total_eligible": 247255,
+    "unexpected": 0,
+    "unexpected_by_status": {},
+    "unexpected_sample": []
+  },
+  "stage": "pre_import"
+}

@@ -1,0 +1,16 @@
+dosage_form,count,pct,top_pack_units,example_brand
+tablet,152586,60.0796,strip | units | (missing),Augmentin 625 Duo Tablet
+injection,32044,12.6171,(missing) | ml | bottle,Arachitol 6L Injection
+capsule,22265,8.7667,strip | units | (missing),Altraday Capsule SR
+syrup,16747,6.594,bottle | (missing) | ml,Ascoril LS Syrup
+suspension,9179,3.6142,bottle | ml | gm,Augmentin Duo Oral Suspension
+drops,5282,2.0797,bottle | ml | (missing),Ascoril LS Drops
+cream,5071,1.9967,tube | bottle | gm,Anovate Cream
+other,4503,1.773,bottle | (missing) | ml,Asthakind Expectorant Sugar Free
+solution,1808,0.7119,bottle | ml | (missing),Alkasol Oral Solution
+gel,1687,0.6642,tube | gm | bottle,Adaferin Gel
+ointment,1669,0.6572,tube | gm | (missing),Acivir Eye Ointment
+powder,377,0.1484,gm | (missing),AF -C Dusting Powder
+spray,366,0.1441,ml | gm | (missing),Azeflo Nasal Spray
+inhaler,267,0.1051,(missing) | gm | bottle,Asthalin 100mcg Inhaler
+respules,122,0.048,ml | (missing) | bottle,Asthalin Respules

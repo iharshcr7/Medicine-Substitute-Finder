@@ -1,0 +1,60 @@
+{
+  "dataset": {
+    "path": "datasets/raw/indian_pharmaceutical_products_clean.csv",
+    "sha256": "c99c4a174164ed9b85187b6cccbe4254c2c08b3e44a32a684daf529de363f3ce"
+  },
+  "denominator_unit_counts": {
+    "g": 1,
+    "ml": 18272
+  },
+  "extraction_source_counts": {
+    "full_description": 28718,
+    "none": 7551,
+    "strength_field": 329933
+  },
+  "manual_review_required": 940,
+  "notes": [
+    "Deterministic parsing only; no LLM or inferred values.",
+    "Percentage strengths without a stated basis stay ambiguous and unconverted.",
+    "Automated normalization is not clinical validation."
+  ],
+  "remaining_missing_strengths": 7550,
+  "status_counts": {
+    "ambiguous": 935,
+    "missing": 7550,
+    "normalized": 328994,
+    "recovered": 28718,
+    "unsupported": 5
+  },
+  "strength_unit_counts": {
+    "%": 934,
+    "% v/v": 24,
+    "% w/v": 8576,
+    "% w/w": 11933,
+    "g": 2289,
+    "iu": 1578,
+    "mcg": 6301,
+    "mg": 326749,
+    "ml": 235,
+    "unit": 27
+  },
+  "strengths_recovered_from_description": 28718,
+  "totals": {
+    "ingredient_entries": 366202,
+    "products": 253973,
+    "products_with_unresolved": 28908
+  },
+  "unsupported_formats": {
+    ".5mg": 1,
+    "2.5mlmg": 1,
+    "30.mg/5ml": 1,
+    "3k": 1,
+    "4k": 1
+  },
+  "validation": {
+    "declared_count_mismatches": 0,
+    "products_checked": 253973,
+    "products_with_all_strengths_present": 225065,
+    "products_with_duplicate_ingredient_names": 41
+  }
+}

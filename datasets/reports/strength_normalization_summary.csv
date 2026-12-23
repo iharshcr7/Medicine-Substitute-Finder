@@ -1,0 +1,29 @@
+category,value,count,basis,pct
+normalization_status,normalized,328994,entries,89.8395
+normalization_status,recovered,28718,entries,7.8421
+normalization_status,missing,7550,entries,2.0617
+normalization_status,ambiguous,935,entries,0.2553
+normalization_status,unsupported,5,entries,0.0014
+extraction_source,strength_field,329933,entries,90.0959
+extraction_source,full_description,28718,entries,7.8421
+extraction_source,none,7551,entries,2.062
+strength_unit,mg,326749,entries,89.2264
+strength_unit,% w/w,11933,entries,3.2586
+strength_unit,% w/v,8576,entries,2.3419
+strength_unit,mcg,6301,entries,1.7206
+strength_unit,g,2289,entries,0.6251
+strength_unit,iu,1578,entries,0.4309
+strength_unit,%,934,entries,0.2551
+strength_unit,ml,235,entries,0.0642
+strength_unit,unit,27,entries,0.0074
+strength_unit,% v/v,24,entries,0.0066
+denominator_unit,ml,18272,entries,4.9896
+denominator_unit,g,1,entries,0.0003
+unsupported_format,30.mg/5ml,1,entries,0.0003
+unsupported_format,.5mg,1,entries,0.0003
+unsupported_format,2.5mlmg,1,entries,0.0003
+unsupported_format,4k,1,entries,0.0003
+unsupported_format,3k,1,entries,0.0003
+validation_count_mismatch,products,0,products,0.0
+validation_duplicate_ingredients,products,41,products,0.0161
+validation_unresolved_strengths,products,28908,products,11.3823

@@ -26,5 +26,7 @@ class Ingredient(Base):
     name: Mapped[str] = mapped_column(String(255))
     strength_value: Mapped[Decimal] = mapped_column(Numeric(12, 4))
     strength_unit: Mapped[str] = mapped_column(String(20))
+    denominator_value: Mapped[Decimal | None] = mapped_column(Numeric(12, 4))
+    denominator_unit: Mapped[str | None] = mapped_column(String(30))
 
     medicine: Mapped[Medicine] = relationship(back_populates="ingredients")

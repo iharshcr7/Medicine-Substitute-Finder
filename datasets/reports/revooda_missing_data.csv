@@ -1,0 +1,16 @@
+column,missing_count,missing_pct
+product_id,0,0.0
+brand_name,0,0.0
+manufacturer,0,0.0
+price_inr,0,0.0
+is_discontinued,0,0.0
+dosage_form,0,0.0
+pack_size,22330,8.7923
+pack_unit,22330,8.7923
+num_active_ingredients,0,0.0
+primary_ingredient,0,0.0
+primary_strength,25198,9.9215
+active_ingredients,0,0.0
+therapeutic_class,0,0.0
+packaging_raw,0,0.0
+manufacturer_raw,0,0.0

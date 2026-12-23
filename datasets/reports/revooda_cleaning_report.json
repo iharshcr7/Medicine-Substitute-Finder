@@ -1,0 +1,149 @@
+{
+  "classifications": {
+    "manual_review": {
+      "count": 6718,
+      "pct": 2.6452
+    },
+    "rejected": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "valid": {
+      "count": 224060,
+      "pct": 88.222
+    },
+    "valid_with_warnings": {
+      "count": 23195,
+      "pct": 9.1329
+    }
+  },
+  "dataset": {
+    "columns": 15,
+    "path": "datasets/raw/indian_pharmaceutical_products_clean.csv",
+    "rows": 253973,
+    "sha256": "c99c4a174164ed9b85187b6cccbe4254c2c08b3e44a32a684daf529de363f3ce"
+  },
+  "duplicates": {
+    "brand_manufacturer_different_dosage_form_groups": 4,
+    "brand_manufacturer_different_pack_groups": 2517,
+    "brand_manufacturer_different_strength_groups": 226,
+    "duplicate_product_id_groups": 0,
+    "duplicate_product_id_records": 0,
+    "exact_duplicate_record_groups": 0,
+    "exact_duplicate_record_rows": 0,
+    "policy": "No record is merged or removed; groups are reported only."
+  },
+  "ingredient_validation": {
+    "concentration_entries_with_denominator": 18273,
+    "declared_count_mismatch_products": 0,
+    "denominator_unit_counts": {
+      "g": 1,
+      "ml": 18272
+    },
+    "duplicate_name_entries": 82,
+    "entries": 366202,
+    "ingredient_status_counts": {
+      "manual_review": 8572,
+      "valid": 357630
+    },
+    "needs_review_strengths": 8490,
+    "normalization_status": {
+      "ambiguous": 935,
+      "missing": 7550,
+      "normalized": 328994,
+      "recovered": 28718,
+      "unsupported": 5
+    },
+    "percentage_with_basis": 20533,
+    "percentage_without_basis": 934,
+    "products_with_ingredients": 253973,
+    "recovered_from_description": 28718,
+    "resolved_strengths": 357712
+  },
+  "medicine_validation": {
+    "declared_count_mismatches": 0,
+    "dosage_form_labels": {
+      "capsule": 22265,
+      "cream": 5071,
+      "drops": 5282,
+      "gel": 1687,
+      "inhaler": 267,
+      "injection": 32044,
+      "ointment": 1669,
+      "other": 4503,
+      "powder": 377,
+      "respules": 122,
+      "solution": 1808,
+      "spray": 366,
+      "suspension": 9179,
+      "syrup": 16747,
+      "tablet": 152586
+    },
+    "duplicate_ingredient_name_products": 41,
+    "duplicate_product_id_records": 0,
+    "invalid_discontinued_flags": 0,
+    "invalid_product_ids": 0,
+    "missing_brand_names": 0,
+    "missing_dosage_forms": 0,
+    "missing_manufacturers": 0,
+    "pack_issues": {
+      "pack_missing": 22330
+    },
+    "products": 253973,
+    "unmapped_dosage_forms": 0
+  },
+  "notes": [
+    "Deterministic and rerunnable: same input produces byte-identical outputs.",
+    "No source record is deleted or merged; every output carries product_id.",
+    "revooda_medicines_clean.csv holds every source record with its validation_status; revooda_manual_review.csv and revooda_rejected.csv are the filtered category views.",
+    "Strength normalization is reused from scripts/strength_normalizer.py.",
+    "Automated validation only; it is not clinical validation.",
+    "No database connection is made by this pipeline."
+  ],
+  "outputs": {
+    "revooda_cleaning_summary.csv": {
+      "rows": 53,
+      "sha256": "8ce5377bf2b2381d1ef3d9525bc3d41645e0e63aeb6ec5b11186194dc015563b"
+    },
+    "revooda_duplicate_analysis.csv": {
+      "rows": 2747,
+      "sha256": "75791bb89d5073c21e193f05ec4b772660e27fccdca7d2100029e4f0f0eb8e88"
+    },
+    "revooda_ingredients_clean.csv": {
+      "rows": 366202,
+      "sha256": "673bd5148ba5227cdf5a12606c88a6b1a1ce76035afd519b172f6e00f18c634d"
+    },
+    "revooda_manual_review.csv": {
+      "rows": 6718,
+      "sha256": "38e545238ef095df5723705d83b82acdb1b421bebc7240213a94a38fac5de087"
+    },
+    "revooda_medicines_clean.csv": {
+      "rows": 253973,
+      "sha256": "4a3fe2bb4f9ddb6c35c390ef8f3557e4f28c1a37f03487ca3dbda092dcb151c7"
+    },
+    "revooda_rejected.csv": {
+      "rows": 0,
+      "sha256": "f31dbfc6949c8cb36056c81bccd4f67f1401fdb2517b11d6aa261c329dc29d40"
+    }
+  },
+  "price_validation": {
+    "extreme_outliers": 2222,
+    "max": 436000.0,
+    "mean": 270.5351,
+    "median": 79.0,
+    "min": 1.05,
+    "negative": 0,
+    "non_numeric": 0,
+    "note": "price_inr is the published package price, not a per-unit price",
+    "outlier_method": "3x IQR on log1p(price); flagged only, never removed",
+    "zero": 4
+  },
+  "rules": {
+    "manual_review": "Duplicate product_id, missing manufacturer/dosage form, declared count problems, duplicate ingredient names, or any ingredient with missing/ambiguous/unsupported strength.",
+    "precedence": "rejected > manual_review > valid_with_warnings > valid",
+    "price_note": "price_inr is the published package price, never a per-unit price.",
+    "rejected": "Invalid product_id, missing brand name, unusable ingredient array, or non-numeric/negative price.",
+    "valid": "No rejection, review or warning reason applies.",
+    "valid_with_warnings": "Only warning reasons apply: zero price, extreme price outlier, pack issues, unmapped dosage form, invalid discontinued flag."
+  }
+}

@@ -7,8 +7,8 @@ from sqlalchemy import (
     Boolean,
     DateTime,
     ForeignKey,
+    Index,
     String,
-    UniqueConstraint,
     func,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
@@ -24,16 +24,14 @@ if TYPE_CHECKING:
 
 class Medicine(Base):
     __tablename__ = "medicines"
+    # Brand + manufacturer + pack is not unique: source variants share it.
     __table_args__ = (
-        UniqueConstraint(
-            "brand_name",
-            "manufacturer_id",
-            "pack_size",
-            name="uq_medicines_brand_manufacturer_pack",
-        ),
+        Index("uq_medicines_source_product_id", "source_product_id", unique=True),
     )
 
     id: Mapped[int] = mapped_column(primary_key=True)
+    # Source-scoped product ID for idempotent imports and traceability.
+    source_product_id: Mapped[str | None] = mapped_column(String(100))
     brand_name: Mapped[str] = mapped_column(String(255), index=True)
     generic_name: Mapped[str] = mapped_column(String(255), index=True)
     manufacturer_id: Mapped[int] = mapped_column(ForeignKey("manufacturers.id"))
