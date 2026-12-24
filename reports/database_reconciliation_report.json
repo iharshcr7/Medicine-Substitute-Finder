@@ -1,0 +1,178 @@
+{
+  "report_version": "1.0.0",
+  "generated_at": "2026-12-23T22:30:00Z",
+  "project": "medicine-substitute-finder",
+  "development_database": {
+    "name": "medicine_finder",
+    "postgres_major": 19,
+    "recorded_revision": "5d9f826a86d3",
+    "repository_head": "f31c8a6d2e40",
+    "modified": false
+  },
+  "root_cause": "The development database was migrated by a local, uncommitted Alembic revision (5d9f826a86d3) that represented an intermediate Step 4D schema variant. The revision file was never committed and cannot be recovered from this repository.",
+  "migration_history_search": {
+    "git_history": "not found",
+    "branches": "not found (main and remotes only)",
+    "tags": "no tags exist",
+    "stashes": "none",
+    "untracked_migration_files": "none",
+    "deleted_migration_files": "none in git history",
+    "unreachable_git_objects": "25 unreachable objects (6 blobs) scanned; revision not found",
+    "documentation": "only second-hand references in Step 4F-4H reports; no migration content"
+  },
+  "catalogue_integrity": {
+    "medicines": 247255,
+    "ingredients": 355815,
+    "price_history": 247255,
+    "manufacturers": 7609,
+    "dosage_forms": 15,
+    "matches_verified_baseline": true,
+    "catalogue_modified": false
+  },
+  "schema_differences": [
+    {
+      "object": "rag_chunk_embeddings",
+      "classification": "missing table",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_embedding_jobs",
+      "classification": "missing table",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_pages",
+      "classification": "missing columns",
+      "detail": "normalization_metadata, ocr_status, ocr_engine, ocr_engine_version, ocr_confidence, ocr_language, ocr_processed_at, ocr_metadata, ocr_version, ocr_review_status, ocr_reviewed_by, ocr_reviewed_at, ocr_review_notes, corrected_text",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_pages.normalization_version",
+      "classification": "column type mismatch",
+      "detail": "database varchar(30), models varchar(50)",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_pages OCR index",
+      "classification": "missing index",
+      "detail": "ix_rag_document_pages_document_ocr_status",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_chunks.character_count",
+      "classification": "unexpected column / missing column",
+      "detail": "database character_count (NOT NULL, server default) vs models char_count (nullable, no default)",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_chunks.section_hierarchy",
+      "classification": "column type mismatch",
+      "detail": "database varchar(500), models jsonb",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_chunks.page_references",
+      "classification": "missing column",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_chunks.superseded_at",
+      "classification": "missing column",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "rag_document_chunks active index",
+      "classification": "missing index",
+      "detail": "uq_rag_document_chunks_active_index",
+      "affects_rag": true,
+      "affects_catalogue": false
+    },
+    {
+      "object": "alembic_version",
+      "classification": "migration history mismatch",
+      "detail": "records the unknown revision 5d9f826a86d3",
+      "affects_rag": true,
+      "affects_catalogue": false
+    }
+  ],
+  "backups": [
+    {
+      "location": "C:\\Users\\harsh\\medicine-finder-backups\\medicine_finder_20261223T221442Z.dump",
+      "format": "pg_dump custom",
+      "size_bytes": 11506198,
+      "verified_with_pg_restore_list": true,
+      "toc_entries": 117,
+      "outside_repository": true
+    },
+    {
+      "location": "D:\\medicine-substitute-finder\\data\\backups\\medicine_finder_20261223T215752Z.dump",
+      "format": "pg_dump custom",
+      "size_bytes": 11506198,
+      "verified_with_pg_restore_list": true,
+      "outside_repository": false
+    }
+  ],
+  "scratch_validation": {
+    "database": "msf_reconcile",
+    "restored_from_verified_backup": true,
+    "pre_reconciliation_revision": "5d9f826a86d3",
+    "pre_reconciliation_counts": {
+      "medicines": 247255,
+      "ingredients": 355815,
+      "price_history": 247255,
+      "manufacturers": 7609,
+      "dosage_forms": 15,
+      "rag_documents": 3,
+      "rag_document_pages": 49,
+      "rag_document_chunks": 0,
+      "users": 1,
+      "admin_audit_events": 10
+    },
+    "reconciliation_sql": "documentation/rag/scripts/reconcile_4h1.sql",
+    "post_reconciliation_alembic_current": "f31c8a6d2e40 (head)",
+    "post_reconciliation_alembic_check": "No new upgrade operations detected",
+    "catalogue_counts_match_after": true,
+    "orphan_counts": {
+      "pages_to_documents": 0,
+      "chunks_to_documents": 0,
+      "chunks_to_pages": 0,
+      "reviews_to_documents": 0,
+      "links_to_documents": 0,
+      "links_to_medicines": 0,
+      "ingredients_to_medicines": 0,
+      "price_history_to_medicines": 0
+    },
+    "rag_readiness_executed_against_scratch": true,
+    "rag_readiness_results": [
+      {"file": "10Nilotinib-India P.pdf", "state": "governance_pending", "retrieval_ready": false},
+      {"file": "synthetic_label.pdf", "state": "governance_pending", "retrieval_ready": false},
+      {"file": "augmentin-375.pdf", "state": "governance_pending", "retrieval_ready": false}
+    ],
+    "scratch_database_dropped": true
+  },
+  "proposed_operations": [
+    "Apply documentation/rag/scripts/reconcile_4h1.sql to medicine_finder (additive only).",
+    "Run alembic check against medicine_finder and confirm no new upgrade operations.",
+    "After verification only: UPDATE alembic_version SET version_num='f31c8a6d2e40' WHERE version_num='5d9f826a86d3'.",
+    "Re-run the backend regression and RAG integration suites."
+  ],
+  "risks": [
+    "The unknown revision's original intent cannot be verified; the reconciliation is based on the observed schema.",
+    "The section_hierarchy varchar-to-jsonb conversion assumes valid JSON values; the chunk table currently has 0 rows.",
+    "Updating alembic_version is a metadata change and must follow schema verification, not precede it.",
+    "Existing RAG documents remain ineligible by governance; reconciliation does not change their status."
+  ],
+  "rollback": "Restore the verified dump into a replacement database and repoint the connection; the dump was verified with pg_restore --list.",
+  "approval_required": true,
+  "approval_received": false,
+  "development_database_modified": false
+}

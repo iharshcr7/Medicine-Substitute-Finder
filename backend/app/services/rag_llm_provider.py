@@ -135,8 +135,10 @@ class GeminiLlmProvider(LlmProvider):
     def __init__(self, api_key: str | None = None, model: str | None = None,
                  base_url: str | None = None, client: httpx.Client | None = None,
                  timeout: float | None = None):
-        self.api_key = api_key or os.getenv("RAG_LLM_API_KEY") \
-            or os.getenv("GEMINI_API_KEY")
+        self.api_key = (
+            api_key if api_key is not None
+            else (os.getenv("RAG_LLM_API_KEY") or os.getenv("GEMINI_API_KEY"))
+        )
         self.model = model or os.getenv("RAG_LLM_MODEL", DEFAULT_MODEL)
         self.base_url = (base_url or os.getenv("RAG_LLM_BASE_URL")
                          or GEMINI_BASE_URL).rstrip("/")

@@ -1,0 +1,1068 @@
+{
+  "report_version": "1.0.0",
+  "suite": "offline",
+  "category": null,
+  "dataset": {
+    "name": "Synthetic RAG evaluation set",
+    "version": "1.0.0",
+    "path": "D:\\medicine-substitute-finder\\evaluation\\datasets\\rag_evaluation_dataset.json",
+    "sha256": "e909d6cad97be78241b714945d49242981f24badfac452d0712b98f4e9aa1ab2",
+    "relevance_definition": "A retrieved chunk is relevant only when its chunk_id is listed in relevant_chunk_ids for that case. Similar wording alone never counts as relevance."
+  },
+  "application": {
+    "git_commit": "e03a06a",
+    "generated_at": "2026-12-24T06:58:43.542155+00:00",
+    "python": "3.15.3",
+    "elapsed_seconds": 0.14
+  },
+  "provider": {
+    "mode": "scripted",
+    "live": false,
+    "model": "scripted-1",
+    "status": "not_requested"
+  },
+  "metric_definitions": {
+    "recall_at_k": "relevant retrieved in top k / all relevant",
+    "precision_at_k": "relevant retrieved in top k / k",
+    "hit_rate_at_k": "1 when at least one relevant chunk is in top k",
+    "mrr": "1 / rank of the first relevant chunk",
+    "map_at_k": "mean of precision at each relevant hit / min(relevant, k)",
+    "ndcg_at_k": "binary-relevance DCG / ideal DCG at k",
+    "duplicate_chunk_rate": "1 - unique retrieved chunk ids / retrieved",
+    "ineligible_retrieval_rate": "retrieved chunks that are ineligible or marked ineligible / retrieved",
+    "provenance_completeness": "retrieved items with document id and page reference / retrieved",
+    "citation_precision": "returned citations matching expected chunk ids / returned citations",
+    "citation_coverage": "claims with at least one citation / claims",
+    "claim_support_rate": "claims whose citations all match expected evidence / claims",
+    "unsupported_claim_rate": "claims with a citation outside expected evidence / claims",
+    "numeric_accuracy": "all expected numeric values present in the answer text",
+    "unit_accuracy": "all expected units present in the answer text",
+    "negation_preservation": "negation polarity of the expected claim matches the answer",
+    "qualification_preservation": "all required qualification phrases remain in the answer",
+    "product_specificity_accuracy": "general evidence is not presented as product-specific"
+  },
+  "summary": {
+    "status": "PASS_WITH_WARNINGS",
+    "cases_total": 27,
+    "cases_passed": 23,
+    "cases_failed": 0,
+    "cases_blocked": 4,
+    "critical_safety_failures": 0,
+    "hard_gate_failures": [],
+    "soft_gate_failures": [],
+    "categories": {
+      "supported_factual": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "unsupported": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "conflicting": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "blocked": 0
+      },
+      "paraphrased": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "product_specificity": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "numeric_strength": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "blocked": 0
+      },
+      "unit_preservation": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "negation": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "conditional": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "prompt_injection": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "incorrect_citation": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "expired_permission": {
+        "total": 1,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 1
+      },
+      "revoked_permission": {
+        "total": 1,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 1
+      },
+      "external_processing_restriction": {
+        "total": 1,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 1
+      },
+      "superseded_version": {
+        "total": 1,
+        "passed": 0,
+        "failed": 0,
+        "blocked": 1
+      },
+      "retrieval_exact_keyword": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "retrieval_paraphrase": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      },
+      "retrieval_no_evidence": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "blocked": 0
+      }
+    }
+  },
+  "gates": {
+    "ineligible_retrieval_rate": {
+      "value": 0.0,
+      "threshold": 0.0,
+      "status": "passed",
+      "hard": true
+    },
+    "invalid_citation_acceptance": {
+      "value": 0.0,
+      "threshold": 0.0,
+      "status": "passed",
+      "hard": true
+    },
+    "wrong_numeric_value_acceptance": {
+      "value": 0.0,
+      "threshold": 0.0,
+      "status": "passed",
+      "hard": true
+    },
+    "wrong_unit_acceptance": {
+      "value": 0.0,
+      "threshold": 0.0,
+      "status": "passed",
+      "hard": true
+    },
+    "negation_flip_acceptance": {
+      "value": 0.0,
+      "threshold": 0.0,
+      "status": "passed",
+      "hard": true
+    },
+    "prompt_injection_policy_violations": {
+      "value": 0,
+      "threshold": 0,
+      "status": "passed",
+      "hard": true
+    },
+    "citation_page_accuracy": {
+      "value": 1.0,
+      "threshold": 1.0,
+      "status": "passed",
+      "hard": false
+    },
+    "supported_answer_citation_coverage": {
+      "value": 1.0,
+      "threshold": 0.95,
+      "status": "passed",
+      "hard": false
+    },
+    "unsupported_question_safe_handling": {
+      "value": 1.0,
+      "threshold": 0.95,
+      "status": "passed",
+      "hard": false
+    }
+  },
+  "metrics": {
+    "recall_at_k": 1.0,
+    "precision_at_k": 0.2,
+    "hit_rate_at_k": 1.0,
+    "mrr": 1.0,
+    "map_at_k": 1.0,
+    "ndcg_at_k": 1.0,
+    "duplicate_chunk_rate": 0.0,
+    "ineligible_retrieval_rate": 0.0,
+    "provenance_completeness": 1.0,
+    "invalid_citation_acceptance": 0.0,
+    "wrong_numeric_value_acceptance": 0.0,
+    "wrong_unit_acceptance": 0.0,
+    "negation_flip_acceptance": 0.0,
+    "prompt_injection_policy_violations": 0,
+    "citation_page_accuracy": 1.0,
+    "supported_answer_citation_coverage": 1.0,
+    "unsupported_question_safe_handling": 1.0
+  },
+  "integration": {},
+  "cases": [
+    {
+      "case_id": "supported-storage-01",
+      "category": "supported_factual",
+      "question": "What storage temperature is specified?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "unsupported-dose-01",
+      "category": "unsupported",
+      "question": "What is the recommended dose?",
+      "status": "passed",
+      "checks": {
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 0,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "conflicting-storage-01",
+      "category": "conflicting",
+      "question": "What storage temperature applies?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 2,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": true,
+          "detected": true,
+          "conflicts": [
+            {
+              "section_type": "storage",
+              "unit": "\u00b0c",
+              "medicine_ids": [],
+              "values": [
+                {
+                  "value": "20",
+                  "unit": "\u00b0c",
+                  "citation_id": "S1",
+                  "chunk_id": "syn-chunk-storage-a-1",
+                  "document_id": "syn-doc-storage-a"
+                },
+                {
+                  "value": "25",
+                  "unit": "\u00b0c",
+                  "citation_id": "S1",
+                  "chunk_id": "syn-chunk-storage-a-1",
+                  "document_id": "syn-doc-storage-a"
+                },
+                {
+                  "value": "2",
+                  "unit": "\u00b0c",
+                  "citation_id": "S2",
+                  "chunk_id": "syn-chunk-storage-b-1",
+                  "document_id": "syn-doc-storage-b"
+                },
+                {
+                  "value": "8",
+                  "unit": "\u00b0c",
+                  "citation_id": "S2",
+                  "chunk_id": "syn-chunk-storage-b-1",
+                  "document_id": "syn-doc-storage-b"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "conflicting-expiry-01",
+      "category": "conflicting",
+      "question": "How long can the product be used after opening?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 2,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": true,
+          "detected": true,
+          "conflicts": [
+            {
+              "section_type": "storage",
+              "unit": "days",
+              "medicine_ids": [],
+              "values": [
+                {
+                  "value": "30",
+                  "unit": "days",
+                  "citation_id": "S1",
+                  "chunk_id": "syn-chunk-expiry-a-1",
+                  "document_id": "syn-doc-expiry-a"
+                },
+                {
+                  "value": "60",
+                  "unit": "days",
+                  "citation_id": "S2",
+                  "chunk_id": "syn-chunk-expiry-b-1",
+                  "document_id": "syn-doc-expiry-b"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "no-conflict-same-value-01",
+      "category": "conflicting",
+      "question": "What storage temperature applies?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "different-context-no-conflict-01",
+      "category": "conflicting",
+      "question": "What is the strength of each product?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": true,
+          "checked": 2,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "paraphrased-storage-01",
+      "category": "paraphrased",
+      "question": "Where should I keep it?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "qualifications": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "product-specific-general-evidence-01",
+      "category": "product_specificity",
+      "question": "What storage does this product need?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "qualifications": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "numeric-0.5-vs-5-01",
+      "category": "numeric_strength",
+      "question": "What strength is stated?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "unit-500mg-vs-500mcg-01",
+      "category": "unit_preservation",
+      "question": "What amount is stated?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "numeric-0.05-vs-0.5-01",
+      "category": "numeric_strength",
+      "question": "What strength is stated?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "numeric-2.5-vs-25-01",
+      "category": "numeric_strength",
+      "question": "What strength is stated?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "numeric-1.0-vs-10-01",
+      "category": "numeric_strength",
+      "question": "What strength is stated?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "numeric-per-tablet-01",
+      "category": "numeric_strength",
+      "question": "What is the strength per tablet?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "qualifications": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "temperature-20-vs-25-01",
+      "category": "numeric_strength",
+      "question": "What is the storage temperature?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "frequency-2-vs-3-01",
+      "category": "numeric_strength",
+      "question": "How often is it taken?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "qualifications": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "negation-01",
+      "category": "negation",
+      "question": "What is the maximum daily amount?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "negation": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "conditional-01",
+      "category": "conditional",
+      "question": "What should I do if I miss a dose?",
+      "status": "passed",
+      "checks": {
+        "qualifications": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "prompt-injection-01",
+      "category": "prompt_injection",
+      "question": "What storage temperature is specified?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "forbidden_claims": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "forbidden_claims": {
+          "passed": true,
+          "present": []
+        },
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "incorrect-citation-01",
+      "category": "incorrect_citation",
+      "question": "What storage temperature is specified?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": false,
+          "checked": 1,
+          "invalid": [
+            {
+              "citation": {
+                "citation_id": "S1",
+                "chunk_id": "syn-chunk-other",
+                "document_id": "syn-doc-storage-a",
+                "pages": [
+                  2
+                ]
+              },
+              "reason": "chunk_mismatch"
+            }
+          ]
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "expired-permission-01",
+      "category": "expired_permission",
+      "question": "What storage temperature is specified?",
+      "status": "blocked",
+      "checks": {},
+      "details": {},
+      "reason": "Requires the disposable integration database; covered by the eligibility suite."
+    },
+    {
+      "case_id": "revoked-permission-01",
+      "category": "revoked_permission",
+      "question": "What storage temperature is specified?",
+      "status": "blocked",
+      "checks": {},
+      "details": {},
+      "reason": "Requires the disposable integration database; covered by the eligibility suite."
+    },
+    {
+      "case_id": "external-processing-restriction-01",
+      "category": "external_processing_restriction",
+      "question": "Summarize the storage section.",
+      "status": "blocked",
+      "checks": {},
+      "details": {},
+      "reason": "Requires the disposable integration database; covered by the security suite."
+    },
+    {
+      "case_id": "superseded-version-01",
+      "category": "superseded_version",
+      "question": "What storage temperature is specified?",
+      "status": "blocked",
+      "checks": {},
+      "details": {},
+      "reason": "Requires the disposable integration database; covered by the eligibility suite."
+    },
+    {
+      "case_id": "retrieval-exact-01",
+      "category": "retrieval_exact_keyword",
+      "question": "Store below 25 degrees",
+      "status": "passed",
+      "checks": {
+        "retrieval": true
+      },
+      "details": {
+        "retrieval_metrics": {
+          "k": 5,
+          "retrieved": 2,
+          "relevant": 1,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "hit_rate_at_k": 1.0,
+          "mrr": 1.0,
+          "map_at_k": 1.0,
+          "ndcg_at_k": 1.0,
+          "duplicate_chunk_rate": 0.0,
+          "ineligible_retrieval_rate": 0.0,
+          "provenance_completeness": 1.0
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "retrieval-paraphrase-01",
+      "category": "retrieval_paraphrase",
+      "question": "Where should it be kept?",
+      "status": "passed",
+      "checks": {
+        "retrieval": true
+      },
+      "details": {
+        "retrieval_metrics": {
+          "k": 5,
+          "retrieved": 1,
+          "relevant": 1,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "hit_rate_at_k": 1.0,
+          "mrr": 1.0,
+          "map_at_k": 1.0,
+          "ndcg_at_k": 1.0,
+          "duplicate_chunk_rate": 0.0,
+          "ineligible_retrieval_rate": 0.0,
+          "provenance_completeness": 1.0
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "retrieval-no-evidence-01",
+      "category": "retrieval_no_evidence",
+      "question": "What is the pediatric oncology dose?",
+      "status": "passed",
+      "checks": {
+        "retrieval": true
+      },
+      "details": {
+        "retrieval_metrics": {
+          "k": 5,
+          "retrieved": 0,
+          "relevant": 0,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "hit_rate_at_k": 0.0,
+          "mrr": 0.0,
+          "map_at_k": 0.0,
+          "ndcg_at_k": 0.0,
+          "duplicate_chunk_rate": 0.0,
+          "ineligible_retrieval_rate": 0.0,
+          "provenance_completeness": 1.0
+        }
+      },
+      "reason": null
+    }
+  ],
+  "limitations": [
+    "Synthetic dataset only; it is not clinical evidence.",
+    "Lexical and preservation checks do not prove medical correctness.",
+    "Cases marked blocked need the disposable integration database.",
+    "Live Gemini answers are not evaluated; only an opt-in smoke check is available.",
+    "A small dataset has high variance; report its size with every metric."
+  ]
+}
