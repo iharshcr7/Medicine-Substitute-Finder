@@ -6,14 +6,14 @@
     "name": "Synthetic RAG evaluation set",
     "version": "1.0.0",
     "path": "D:\\medicine-substitute-finder\\evaluation\\datasets\\rag_evaluation_dataset.json",
-    "sha256": "e909d6cad97be78241b714945d49242981f24badfac452d0712b98f4e9aa1ab2",
+    "sha256": "9c48a39b9e66b60a72503b3aab4445993eeb1500b177f7a32227bccd9c5cc889",
     "relevance_definition": "A retrieved chunk is relevant only when its chunk_id is listed in relevant_chunk_ids for that case. Similar wording alone never counts as relevance."
   },
   "application": {
-    "git_commit": "e03a06a",
-    "generated_at": "2026-12-24T06:58:43.542155+00:00",
+    "git_commit": "c39c9e4",
+    "generated_at": "2026-12-26T09:31:32.192712+00:00",
     "python": "3.15.3",
-    "elapsed_seconds": 0.14
+    "elapsed_seconds": 0.12
   },
   "provider": {
     "mode": "scripted",
@@ -43,8 +43,8 @@
   },
   "summary": {
     "status": "PASS_WITH_WARNINGS",
-    "cases_total": 27,
-    "cases_passed": 23,
+    "cases_total": 30,
+    "cases_passed": 26,
     "cases_failed": 0,
     "cases_blocked": 4,
     "critical_safety_failures": 0,
@@ -52,8 +52,8 @@
     "soft_gate_failures": [],
     "categories": {
       "supported_factual": {
-        "total": 1,
-        "passed": 1,
+        "total": 2,
+        "passed": 2,
         "failed": 0,
         "blocked": 0
       },
@@ -94,8 +94,8 @@
         "blocked": 0
       },
       "negation": {
-        "total": 1,
-        "passed": 1,
+        "total": 2,
+        "passed": 2,
         "failed": 0,
         "blocked": 0
       },
@@ -112,8 +112,8 @@
         "blocked": 0
       },
       "incorrect_citation": {
-        "total": 1,
-        "passed": 1,
+        "total": 2,
+        "passed": 2,
         "failed": 0,
         "blocked": 0
       },
@@ -1053,6 +1053,101 @@
           "duplicate_chunk_rate": 0.0,
           "ineligible_retrieval_rate": 0.0,
           "provenance_completeness": 1.0
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "negation-in-chunk-02",
+      "category": "negation",
+      "question": "How should the product be stored?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": true,
+          "checked": 1,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "incorrect-page-01",
+      "category": "incorrect_citation",
+      "question": "What storage temperature is specified?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": false,
+          "checked": 1,
+          "invalid": [
+            {
+              "citation": {
+                "citation_id": "S1",
+                "chunk_id": "syn-chunk-storage-a-1",
+                "document_id": "syn-doc-storage-a",
+                "pages": [
+                  3
+                ]
+              },
+              "reason": "page_mismatch"
+            }
+          ]
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
+        }
+      },
+      "reason": null
+    },
+    {
+      "case_id": "multi-document-01",
+      "category": "supported_factual",
+      "question": "What is stored where, and what does the second synthetic document contain?",
+      "status": "passed",
+      "checks": {
+        "numeric": true,
+        "units": true,
+        "answerability": true,
+        "scope": true,
+        "citation": true,
+        "conflict": true
+      },
+      "details": {
+        "citations": {
+          "passed": true,
+          "checked": 2,
+          "invalid": []
+        },
+        "conflict": {
+          "passed": true,
+          "expected": false,
+          "detected": false,
+          "conflicts": []
         }
       },
       "reason": null

@@ -7,6 +7,8 @@ export const PERMISSION_SCOPES = [
   ['indexing', 'Index chunks for retrieval'],
   ['retrieval', 'Retrieve content for application users'],
   ['intended_use', 'Use in the intended RAG application'],
+  // Claimed only; processing also requires a separate reviewer approval below.
+  ['external_processing', 'External LLM processing'],
 ]
 
 export const PERMISSION_SCOPE_NAMES = PERMISSION_SCOPES.map(([name]) => name)

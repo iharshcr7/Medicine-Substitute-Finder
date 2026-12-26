@@ -106,6 +106,43 @@ class ClaimSupportReviewTest(unittest.TestCase):
             claim_support_reasons("Do not store below 25 degrees.", [self.EVIDENCE]),
         )
 
+    def test_positive_claim_not_rejected_by_unrelated_chunk_negation(self):
+        # Step 4H.3D regression: a chunk containing a negation in an unrelated
+        # sentence (warnings) must not reject a supported positive claim.
+        chunk = (
+            "Store below 25 degrees in a dry place. "
+            "This product must not be used by anyone with a known allergy."
+        )
+        self.assertEqual(
+            claim_support_reasons("Store below 25 degrees in a dry place.", [chunk]),
+            [],
+        )
+
+    def test_negated_claim_matching_negated_sentence_passes(self):
+        chunk = (
+            "Store below 25 degrees in a dry place. "
+            "This product must not be used by anyone with a known allergy."
+        )
+        self.assertEqual(
+            claim_support_reasons(
+                "This product must not be used by anyone with a known allergy.",
+                [chunk]),
+            [],
+        )
+
+    def test_negation_flip_caught_despite_unrelated_chunk_negation(self):
+        # The flip is judged against the best-matching sentence: claiming the
+        # opposite of the storage sentence is still rejected even though the
+        # chunk contains a negation elsewhere.
+        chunk = (
+            "Store below 25 degrees in a dry place. "
+            "This product must not be used by anyone with a known allergy."
+        )
+        self.assertIn(
+            "negation_mismatch",
+            claim_support_reasons("Do not store below 25 degrees.", [chunk]),
+        )
+
     def test_changed_unit_is_caught_without_conversion(self):
         self.assertIn(
             "unsupported_numeric_value",
@@ -597,12 +634,24 @@ if BACKEND_AVAILABLE:
 
         def test_external_processing_allowed_with_explicit_permission(self):
             document = self.ready_document(STORAGE_TEXT)
-            with self.Session() as session:
-                stored = session.get(RagDocument, UUID(document["id"]))
-                evidence = dict(stored.licence_evidence or {})
-                evidence["external_processing_permitted"] = True
-                stored.licence_evidence = evidence
-                session.commit()
+            # Full reviewed flow: claim in fresh licence evidence, re-approve
+            # the licence, then a separate external-processing approval.
+            scopes = {name: True for name in (
+                "storage", "extraction", "normalization", "chunking",
+                "indexing", "retrieval", "intended_use", "external_processing",
+            )}
+            self.assertEqual(self.submit_licence_evidence(
+                document["id"], permission_scopes=scopes).status_code, 200)
+            self.assertEqual(self.post(
+                f"/api/v1/rag/documents/{document['id']}/licensing-review",
+                {"reason": "Licence re-reviewed",
+                 "licence_status": "approved",
+                 "evidence_reference": "Evidence reviewed"},
+            ).status_code, 200)
+            self.assertEqual(self.post(
+                f"/api/v1/rag/documents/{document['id']}/external-processing-review",
+                {"decision": "approved", "reason": "External processing approved"},
+            ).status_code, 200)
             provider = ScriptedLlmProvider(
                 [generated([{"text": "Store below 25 degrees in a dry place.",
                              "citation_ids": ["S1"]}])],

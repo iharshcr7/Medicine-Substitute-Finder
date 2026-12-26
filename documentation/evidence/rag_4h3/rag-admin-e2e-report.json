@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:58:03.197Z",
+  "generatedAt": "2026-12-26T09:31:21.066Z",
   "baseUrl": "http://127.0.0.1:5180",
   "apiUrl": "http://127.0.0.1:8010",
   "checks": [
@@ -29,8 +29,13 @@
       "detail": ""
     },
     {
+      "name": "duplicate upload returns the existing document",
+      "passed": true,
+      "detail": "duplicate=true"
+    },
+    {
       "name": "documents list renders",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {
@@ -44,9 +49,9 @@
       "detail": ""
     },
     {
-      "name": "viewing a document does not approve it",
-      "passed": false,
-      "detail": "approved"
+      "name": "viewing a document does not change its approval state",
+      "passed": true,
+      "detail": "pending_review -> pending_review"
     },
     {
       "name": "question input is labelled",
@@ -55,8 +60,8 @@
     },
     {
       "name": "evidence answer page reports a real result state",
-      "passed": false,
-      "detail": "admin"
+      "passed": true,
+      "detail": "Generation unavailable"
     },
     {
       "name": "evaluation runs from the dashboard",
@@ -174,8 +179,9 @@
   ],
   "pageErrors": [],
   "failedRequests": [
-    "GET http://127.0.0.1:8010/api/v1/rag/documents/daf241c4-78e9-471a-8311-eb06e97b6a37/ocr/status - net::ERR_ABORTED",
-    "POST http://127.0.0.1:8010/api/v1/rag/answer - net::ERR_ABORTED",
+    "GET http://127.0.0.1:8010/api/v1/rag/documents/f3ff608e-0b6e-4860-9d3c-5061cf327f6c/ocr/status - net::ERR_ABORTED",
+    "GET http://127.0.0.1:8010/api/v1/rag/documents/stats - net::ERR_ABORTED",
+    "GET http://127.0.0.1:8010/api/v1/rag/admin/licences/expired - net::ERR_ABORTED",
     "GET http://127.0.0.1:8010/api/v1/rag/documents/stats - net::ERR_ABORTED"
   ],
   "viewports": [
@@ -312,11 +318,11 @@
     "D:\\medicine-substitute-finder\\documentation\\evidence\\rag_4h3\\screenshots\\evidence-360x800.png"
   ],
   "summary": {
-    "checks": 33,
-    "passed": 30,
-    "failed": 3,
+    "checks": 34,
+    "passed": 34,
+    "failed": 0,
     "consoleErrors": 1,
     "pageErrors": 0,
-    "failedRequests": 3
+    "failedRequests": 4
   }
 }

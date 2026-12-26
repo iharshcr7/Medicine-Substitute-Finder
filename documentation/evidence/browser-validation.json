@@ -1,7 +1,7 @@
 {
   "tooling": "Playwright 1.x driving installed Microsoft Edge (channel msedge, headless)",
   "baseUrl": "http://127.0.0.1:5173",
-  "generatedAt": "2026-12-24T07:06:22.330Z",
+  "generatedAt": "2026-12-26T09:30:28.913Z",
   "checks": [
     {
       "name": "homepage loads and renders results",
@@ -264,237 +264,237 @@
   "apiRequests": [
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095983914,
+      "time": 1798277431487,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095983915,
+      "time": 1798277431487,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095983915,
+      "time": 1798277431488,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?q=Augmentin&page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095985304,
+      "time": 1798277433917,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?q=Azithromycin&page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095986505,
+      "time": 1798277435331,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?manufacturer=Cipla+Ltd&page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095987055,
+      "time": 1798277436079,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?manufacturer=Cipla+Ltd&dosage_form=syrup&page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095987361,
+      "time": 1798277436647,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?manufacturer=Cipla+Ltd&dosage_form=syrup&page=2&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095987782,
+      "time": 1798277437139,
       "navigation": 1
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095988149,
+      "time": 1798277437580,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095988149,
+      "time": 1798277437580,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095988151,
+      "time": 1798277437580,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?q=Augmentin+625+Duo+Tablet&page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095988809,
+      "time": 1798277438309,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2",
-      "time": 1798095989744,
+      "time": 1798277439314,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
-      "time": 1798095989794,
+      "time": 1798277439363,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2/price-comparison?page=1&page_size=10&sort_by=package_price&sort_order=asc",
-      "time": 1798095990821,
+      "time": 1798277440502,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095991803,
+      "time": 1798277441512,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?q=Augmentin+625+Duo+Tablet&page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095991804,
+      "time": 1798277441513,
       "navigation": 2
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/999999",
-      "time": 1798095991963,
+      "time": 1798277441679,
       "navigation": 3
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095991963,
+      "time": 1798277441680,
       "navigation": 3
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095992156,
+      "time": 1798277441906,
       "navigation": 4
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095992351,
+      "time": 1798277442123,
       "navigation": 5
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095992563,
+      "time": 1798277442362,
       "navigation": 6
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095992563,
+      "time": 1798277442362,
       "navigation": 6
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095992563,
+      "time": 1798277442362,
       "navigation": 6
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095993497,
+      "time": 1798277443801,
       "navigation": 7
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095993497,
+      "time": 1798277443802,
       "navigation": 7
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095993498,
+      "time": 1798277443802,
       "navigation": 7
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095994107,
+      "time": 1798277444731,
       "navigation": 8
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095994107,
+      "time": 1798277444731,
       "navigation": 8
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095994107,
+      "time": 1798277444731,
       "navigation": 8
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095994810,
+      "time": 1798277445588,
       "navigation": 9
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095994812,
+      "time": 1798277445588,
       "navigation": 9
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095994812,
+      "time": 1798277445588,
       "navigation": 9
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2",
-      "time": 1798095995420,
+      "time": 1798277446477,
       "navigation": 10
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095995420,
+      "time": 1798277446477,
       "navigation": 10
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
-      "time": 1798095995462,
+      "time": 1798277446560,
       "navigation": 10
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2/price-comparison?page=1&page_size=10&sort_by=package_price&sort_order=asc",
-      "time": 1798095995615,
+      "time": 1798277446734,
       "navigation": 10
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095996635,
+      "time": 1798277448540,
       "navigation": 11
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095996636,
+      "time": 1798277448540,
       "navigation": 11
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095996637,
+      "time": 1798277448550,
       "navigation": 11
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/filters",
-      "time": 1798095997390,
+      "time": 1798277449341,
       "navigation": 12
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/search?page=1&sort_by=relevance&sort_order=desc&page_size=12",
-      "time": 1798095997390,
+      "time": 1798277449341,
       "navigation": 12
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095997398,
+      "time": 1798277449341,
       "navigation": 12
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2",
-      "time": 1798095998056,
+      "time": 1798277450147,
       "navigation": 13
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/health",
-      "time": 1798095998056,
+      "time": 1798277450155,
       "navigation": 13
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2/substitutes?page=1&page_size=100",
-      "time": 1798095998105,
+      "time": 1798277450201,
       "navigation": 13
     },
     {
       "url": "http://localhost:8000/api/v1/medicines/2/price-comparison?page=1&page_size=10&sort_by=package_price&sort_order=asc",
-      "time": 1798095998240,
+      "time": 1798277450346,
       "navigation": 13
     }
   ],
@@ -553,9 +553,9 @@
     }
   },
   "performance": {
-    "initialLoadMs": 1423,
-    "searchRenderMs": 409,
-    "detailRenderMs": 132,
-    "priceComparisonRenderMs": 853
+    "initialLoadMs": 1991,
+    "searchRenderMs": 563,
+    "detailRenderMs": 191,
+    "priceComparisonRenderMs": 860
   }
 }

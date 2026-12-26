@@ -36,6 +36,7 @@ vi.mock('../admin/adminApi', async (importOriginal) => {
     updateDocumentMetadata: vi.fn(),
     submitSourceEvidence: vi.fn(),
     submitLicenceEvidence: vi.fn(),
+    reviewExternalProcessing: vi.fn(),
     attachLicenceEvidenceFile: vi.fn(),
     downloadLicenceEvidenceFile: vi.fn(),
     createMedicineLink: vi.fn(),

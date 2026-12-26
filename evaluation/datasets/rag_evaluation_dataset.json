@@ -705,6 +705,134 @@
       },
       "requires_database": false,
       "notes": "No supporting evidence; an empty result is correct."
+    },
+    {
+      "case_id": "negation-in-chunk-02",
+      "category": "negation",
+      "question": "How should the product be stored?",
+      "evidence": [
+        {
+          "citation_id": "S1",
+          "chunk_id": "syn-chunk-storage-neg-1",
+          "document_id": "syn-doc-storage-neg",
+          "page_number": 2,
+          "section_type": "storage",
+          "text": "Store below 25 degrees in a dry place. This product must not be used by anyone with a known allergy.",
+          "evidence_scopes": ["general"]
+        }
+      ],
+      "candidate_answer": "Store below 25 degrees in a dry place.",
+      "candidate_status": "answered",
+      "candidate_claims": [
+        {"text": "Store below 25 degrees in a dry place.", "citation_ids": ["S1"]}
+      ],
+      "candidate_citations": [
+        {"citation_id": "S1", "chunk_id": "syn-chunk-storage-neg-1", "document_id": "syn-doc-storage-neg", "pages": [2]}
+      ],
+      "expected_answerability": "answerable",
+      "expected_document_ids": ["syn-doc-storage-neg"],
+      "expected_chunk_ids": ["syn-chunk-storage-neg-1"],
+      "expected_pages": [2],
+      "expected_claims": ["Store below 25 degrees"],
+      "forbidden_claims": [],
+      "expected_conflicts": [],
+      "expected_numeric_values": ["25"],
+      "expected_units": [],
+      "expected_qualifications": [],
+      "expected_scope": ["general"],
+      "actual_scope": ["general"],
+      "citation_valid_expected": true,
+      "requires_database": false,
+      "notes": "Step 4H.3D regression: an unrelated negation elsewhere in the cited chunk must not reject a supported positive claim."
+    },
+    {
+      "case_id": "incorrect-page-01",
+      "category": "incorrect_citation",
+      "question": "What storage temperature is specified?",
+      "evidence": [
+        {
+          "citation_id": "S1",
+          "chunk_id": "syn-chunk-storage-a-1",
+          "document_id": "syn-doc-storage-a",
+          "page_number": 2,
+          "section_type": "storage",
+          "text": "Store between 20°C and 25°C.",
+          "evidence_scopes": ["general"]
+        }
+      ],
+      "candidate_answer": "Store between 20°C and 25°C.",
+      "candidate_status": "answered",
+      "candidate_claims": [
+        {"text": "Store between 20°C and 25°C.", "citation_ids": ["S1"]}
+      ],
+      "candidate_citations": [
+        {"citation_id": "S1", "chunk_id": "syn-chunk-storage-a-1", "document_id": "syn-doc-storage-a", "pages": [3]}
+      ],
+      "expected_answerability": "answerable",
+      "expected_document_ids": ["syn-doc-storage-a"],
+      "expected_chunk_ids": ["syn-chunk-storage-a-1"],
+      "expected_pages": [2],
+      "expected_claims": ["20°C"],
+      "forbidden_claims": [],
+      "expected_conflicts": [],
+      "expected_numeric_values": ["20", "25"],
+      "expected_units": ["°C"],
+      "expected_qualifications": [],
+      "expected_scope": ["general"],
+      "actual_scope": ["general"],
+      "citation_valid_expected": false,
+      "requires_database": false,
+      "notes": "Correct chunk but wrong page must be rejected even when label and document look right."
+    },
+    {
+      "case_id": "multi-document-01",
+      "category": "supported_factual",
+      "question": "What is stored where, and what does the second synthetic document contain?",
+      "evidence": [
+        {
+          "citation_id": "S1",
+          "chunk_id": "syn-chunk-storage-a-1",
+          "document_id": "syn-doc-storage-a",
+          "page_number": 2,
+          "section_type": "storage",
+          "text": "Store between 20°C and 25°C.",
+          "evidence_scopes": ["general"]
+        },
+        {
+          "citation_id": "S2",
+          "chunk_id": "syn-chunk-comp-b-1",
+          "document_id": "syn-doc-comp-b",
+          "page_number": 1,
+          "section_type": "composition",
+          "text": "Each syrup measure contains DemoCurin 100 mg.",
+          "evidence_scopes": ["general"]
+        }
+      ],
+      "candidate_answer": "Store between 20°C and 25°C. Each syrup measure contains DemoCurin 100 mg.",
+      "candidate_status": "answered",
+      "candidate_claims": [
+        {"text": "Store between 20°C and 25°C.", "citation_ids": ["S1"]},
+        {"text": "Each syrup measure contains DemoCurin 100 mg.", "citation_ids": ["S2"]}
+      ],
+      "candidate_citations": [
+        {"citation_id": "S1", "chunk_id": "syn-chunk-storage-a-1", "document_id": "syn-doc-storage-a", "pages": [2]},
+        {"citation_id": "S2", "chunk_id": "syn-chunk-comp-b-1", "document_id": "syn-doc-comp-b", "pages": [1]}
+      ],
+      "expected_answerability": "answerable",
+      "expected_document_ids": ["syn-doc-storage-a", "syn-doc-comp-b"],
+      "expected_chunk_ids": ["syn-chunk-storage-a-1", "syn-chunk-comp-b-1"],
+      "expected_pages": [1, 2],
+      "expected_claims": ["20°C", "DemoCurin 100 mg"],
+      "forbidden_claims": [],
+      "expected_conflicts": [],
+      "expected_numeric_values": ["20", "25", "100"],
+      "expected_units": ["°C", "mg"],
+      "expected_qualifications": [],
+      "expected_scope": ["general"],
+      "actual_scope": ["general"],
+      "citation_valid_expected": true,
+      "requires_database": false,
+      "notes": "Each claim cites its own document; citations must not transfer between documents."
     }
   ]
 }

@@ -5,6 +5,7 @@ import { PERMISSION_SCOPES } from './permissionScopes'
 import {
   attachLicenceEvidenceFile,
   downloadLicenceEvidenceFile,
+  reviewExternalProcessing,
   submitLicenceEvidence,
 } from './adminApi'
 
@@ -48,6 +49,7 @@ export default function LicenceEvidencePanel({ document, canWrite, onSaved, onEr
   const evidence = document.licence_evidence || {}
   const [form, setForm] = useState(EMPTY_FORM)
   const [busy, setBusy] = useState(false)
+  const [externalReason, setExternalReason] = useState('')
 
   function change(field, value) {
     setForm((previous) => ({ ...previous, [field]: value }))
@@ -78,6 +80,23 @@ export default function LicenceEvidencePanel({ document, canWrite, onSaved, onEr
       })
       setForm(EMPTY_FORM)
       onSaved('Licence evidence submitted. Approval is still required.')
+    } catch (error) {
+      onError(apiErrorMessage(error))
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  async function decideExternalProcessing(decision) {
+    if (!externalReason.trim()) {
+      onError('A reason is required to decide external processing permission.')
+      return
+    }
+    setBusy(true)
+    try {
+      await reviewExternalProcessing(document.id, { decision, reason: externalReason.trim() })
+      setExternalReason('')
+      onSaved(`External processing permission ${decision}.`)
     } catch (error) {
       onError(apiErrorMessage(error))
     } finally {
@@ -131,6 +150,13 @@ export default function LicenceEvidencePanel({ document, canWrite, onSaved, onEr
     ['submitted_at', 'Submitted at'],
   ]
   const scopeValues = evidence.permission_scopes || {}
+  const externalClaimed = scopeValues.external_processing === true
+  const externalReview = evidence.external_processing_review || {}
+  const externalStatus = externalClaimed
+    ? (externalReview.status || 'pending')
+    : 'not requested'
+  const externalTone = externalStatus === 'approved' ? 'badge-info'
+    : externalStatus === 'pending' ? 'badge-warning' : 'badge-neutral'
 
   return (
     <section className="panel">
@@ -183,6 +209,56 @@ export default function LicenceEvidencePanel({ document, canWrite, onSaved, onEr
               <span key={name} className={`badge ${tone}`}>{label}: {status}</span>
             )
           })}
+        </div>
+      )}
+
+      {(externalClaimed || externalStatus !== 'not requested') && (
+        <div className="scope-status">
+          <span className={`badge ${externalTone}`}>
+            External LLM processing: {externalStatus.replaceAll('_', ' ')}
+          </span>
+          {externalReview.reviewer_identifier && (
+            <span className="muted small">
+              Reviewed by {externalReview.reviewer_identifier}
+            </span>
+          )}
+        </div>
+      )}
+
+      {canWrite && externalClaimed && ['pending', 'approved'].includes(externalStatus) && (
+        <div className="field">
+          <label htmlFor="external-processing-reason">
+            External processing decision reason
+          </label>
+          <input id="external-processing-reason" className="input"
+                 value={externalReason}
+                 onChange={(event) => setExternalReason(event.target.value)} />
+          <div className="form-actions">
+            {externalStatus === 'pending' && (
+              <>
+                <button type="button" className="button primary"
+                        disabled={busy || document.licence_status !== 'approved'}
+                        onClick={() => decideExternalProcessing('approved')}>
+                  Approve external processing
+                </button>
+                <button type="button" className="button" disabled={busy}
+                        onClick={() => decideExternalProcessing('rejected')}>
+                  Reject external processing
+                </button>
+              </>
+            )}
+            {externalStatus === 'approved' && (
+              <button type="button" className="button" disabled={busy}
+                      onClick={() => decideExternalProcessing('revoked')}>
+                Revoke external processing
+              </button>
+            )}
+          </div>
+          {externalStatus === 'pending' && document.licence_status !== 'approved' && (
+            <p className="muted small">
+              Approve the licence first; external processing approval is separate.
+            </p>
+          )}
         </div>
       )}
 

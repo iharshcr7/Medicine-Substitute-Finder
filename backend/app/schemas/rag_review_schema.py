@@ -80,6 +80,10 @@ class PermissionScope(BaseModel):
     indexing: bool | None = None
     retrieval: bool | None = None
     intended_use: bool | None = None
+    # Claimed external (LLM) processing permission. A claim alone never
+    # authorizes processing; it additionally requires an explicit reviewer
+    # decision via ExternalProcessingReviewRequest.
+    external_processing: bool | None = None
 
 
 class LicenceEvidenceRequest(ReviewActionRequest):
@@ -96,6 +100,10 @@ class LicenceEvidenceRequest(ReviewActionRequest):
     commercial_restrictions: str | None = None
     expiration_date: date | None = None
     reviewer_notes: str | None = None
+
+
+class ExternalProcessingReviewRequest(ReviewActionRequest):
+    decision: Literal["approved", "rejected", "revoked"]
 
 
 class ReviewOut(BaseModel):

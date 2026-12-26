@@ -12,6 +12,7 @@ import importlib.util
 import math
 import os
 import re
+import threading
 from collections import Counter
 
 import numpy as np
@@ -108,25 +109,31 @@ class SentenceTransformerEmbeddingProvider:
         self.dimension = dimension or configured_dimension()
         self.device = device or os.getenv("EMBEDDING_DEVICE", DEFAULT_DEVICE)
         self._model = None
+        self._load_lock = threading.Lock()
 
     def is_available(self) -> bool:
         return importlib.util.find_spec("sentence_transformers") is not None
 
     def _load(self):
+        # Double-checked locking: concurrent first requests must not load the
+        # model twice. The lock is uncontended after the first successful load.
         if self._model is None:
-            if not self.is_available():
-                raise EmbeddingUnavailableError(
-                    "sentence-transformers is not installed; install it or set "
-                    "EMBEDDING_PROVIDER=hashing"
-                )
-            try:
-                from sentence_transformers import SentenceTransformer
-                self._model = SentenceTransformer(self.model_name, device=self.device)
-            except Exception as exc:
-                raise EmbeddingUnavailableError(
-                    f"Embedding model {self.model_name!r} could not be loaded: "
-                    f"{type(exc).__name__}"
-                ) from exc
+            with self._load_lock:
+                if self._model is None:
+                    if not self.is_available():
+                        raise EmbeddingUnavailableError(
+                            "sentence-transformers is not installed; install it or set "
+                            "EMBEDDING_PROVIDER=hashing"
+                        )
+                    try:
+                        from sentence_transformers import SentenceTransformer
+                        self._model = SentenceTransformer(
+                            self.model_name, device=self.device)
+                    except Exception as exc:
+                        raise EmbeddingUnavailableError(
+                            f"Embedding model {self.model_name!r} could not be loaded: "
+                            f"{type(exc).__name__}"
+                        ) from exc
         return self._model
 
     def encode(self, texts: list[str],
@@ -185,6 +192,28 @@ def get_embedding_provider(name: str | None = None):
                 "hashing, sentence_transformers"
             )
     return _provider_cache[key]
+
+
+def warm_up_embedding_provider() -> dict:
+    """Load the configured model once so first requests are warm.
+
+    No-op (hashed providers need no load; disabled embeddings stay disabled).
+    Failures raise EmbeddingUnavailableError for the caller to log — startup
+    must not silently claim readiness it does not have.
+    """
+    if not embedding_enabled():
+        return {"warmed": False, "reason": "disabled"}
+    provider = get_embedding_provider()
+    if isinstance(provider, HashingEmbeddingProvider):
+        return {"warmed": False, "reason": "hashing provider needs no load"}
+    provider.encode(["embedding warmup"])
+    return {
+        "warmed": True,
+        "provider": provider.provider_name,
+        "model_name": provider.model_name,
+        "dimension": provider.dimension,
+        "device": getattr(provider, "device", None),
+    }
 
 
 def reset_provider_cache() -> None:

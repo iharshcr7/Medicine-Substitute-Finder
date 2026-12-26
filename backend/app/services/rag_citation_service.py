@@ -143,6 +143,24 @@ def _number_pairs(text: str) -> set[tuple[str, str]]:
     return pairs
 
 
+def _best_matching_sentence(claim_tokens: set[str],
+                            evidence_texts: list[str]) -> str | None:
+    """Sentence with maximal token overlap with the claim (first wins ties)."""
+    if not claim_tokens:
+        return None
+    best: str | None = None
+    best_overlap = -1.0
+    for text in evidence_texts:
+        for sentence in re.split(r"(?<=[.!?])\s+|\n+", str(text or "")):
+            sentence = sentence.strip()
+            if not sentence:
+                continue
+            overlap = len(claim_tokens & _tokens(sentence)) / len(claim_tokens)
+            if overlap > best_overlap:
+                best, best_overlap = sentence, overlap
+    return best
+
+
 def claim_support_reasons(
     claim: str, evidence_texts: list[str], threshold: float | None = None,
 ) -> list[str]:
@@ -174,8 +192,13 @@ def claim_support_reasons(
     )
     if overlap < threshold:
         reasons.append("low_lexical_support")
-    # Negation flips meaning even when almost every word matches.
-    if bool(_NEGATION_RE.search(claim)) != bool(_NEGATION_RE.search(best_text)):
+    # Negation flips meaning even when almost every word matches. Compare
+    # against the best-matching evidence SENTENCE, not the whole chunk: a
+    # chunk may contain unrelated negations (warnings) elsewhere that must
+    # not reject an otherwise supported positive claim (Step 4H.3D defect).
+    best_sentence = _best_matching_sentence(claim_tokens, evidence_texts)
+    negation_basis = best_sentence if best_sentence is not None else best_text
+    if bool(_NEGATION_RE.search(claim)) != bool(_NEGATION_RE.search(negation_basis)):
         reasons.append("negation_mismatch")
     for value, unit in _number_pairs(claim):
         if unit:

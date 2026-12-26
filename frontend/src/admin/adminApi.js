@@ -67,6 +67,12 @@ export async function submitLicenceEvidence(documentId, payload) {
   return (await apiClient.post(`/api/v1/rag/documents/${documentId}/licence-evidence`, payload)).data
 }
 
+export async function reviewExternalProcessing(documentId, payload) {
+  return (await apiClient.post(
+    `/api/v1/rag/documents/${documentId}/external-processing-review`, payload,
+  )).data
+}
+
 export async function attachLicenceEvidenceFile(documentId, file, reason) {
   const form = new FormData()
   form.append('file', file)

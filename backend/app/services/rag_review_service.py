@@ -283,6 +283,60 @@ def review_licensing(session: Session, document_id: UUID, *,
     return _finish(session, document)
 
 
+EXTERNAL_PROCESSING_DECISIONS = ("approved", "rejected", "revoked")
+
+
+def review_external_processing(session: Session, document_id: UUID, *,
+                               decision: str, actor: Actor, reason: str) -> RagDocument:
+    """Record a separate reviewer decision on external (LLM) processing.
+
+    Approval here never substitutes for licence approval: the external claim
+    must have been submitted in licence evidence, and approving requires an
+    approved licence. Rejection/revocation take effect immediately.
+    """
+    document = _document(session, document_id)
+    _require_text(actor.identifier, "authenticated reviewer")
+    reason_text = _require_text(reason, "reason")
+    if decision not in EXTERNAL_PROCESSING_DECISIONS:
+        raise ReviewError(
+            f"decision must be one of {', '.join(EXTERNAL_PROCESSING_DECISIONS)}"
+        )
+    evidence = dict(document.licence_evidence or {})
+    scopes = evidence.get("permission_scopes") or {}
+    if scopes.get("external_processing") is not True:
+        raise ReviewError(
+            "external processing permission has not been claimed in licence evidence"
+        )
+    if decision == "approved" and document.licence_status != "approved":
+        raise ReviewError(
+            "external processing can only be approved for an approved licence"
+        )
+    previous_review = evidence.get("external_processing_review") or {}
+    previous_status = previous_review.get("status", "not_requested")
+    evidence["external_processing_review"] = {
+        "status": decision,
+        "reviewer_identifier": actor.identifier,
+        "actor_user_id": actor.user_id,
+        "actor_role": actor.role,
+        "reviewed_at": datetime.now(timezone.utc).isoformat(),
+        "reason": reason_text,
+        "submitted_by": previous_review.get("submitted_by"),
+        "submitted_at": previous_review.get("submitted_at"),
+    }
+    document.licence_evidence = evidence
+    record_audit(
+        session, document, actor=actor,
+        review_action=f"external_processing_{decision}",
+        previous_status=previous_status, new_status=decision,
+        review_reason=reason_text,
+        metadata={
+            "external_processing_review": decision,
+            "licence_status": document.licence_status,
+        },
+    )
+    return _finish(session, document)
+
+
 def verify_source(session: Session, document_id: UUID, *,
                   source_authentic: bool, source_category: str,
                   country: str, jurisdiction: str, classification: str,
@@ -445,6 +499,10 @@ def submit_licence_evidence(
         if value is not None and not isinstance(value, bool):
             raise ReviewError(f"permission scope {scope} must be true, false or null")
         scopes[scope] = value
+    external_claim = (permission_scopes or {}).get("external_processing")
+    if external_claim is not None and not isinstance(external_claim, bool):
+        raise ReviewError("permission scope external_processing must be true, false or null")
+    scopes["external_processing"] = external_claim
 
     previous_status = document.licence_status
     previous_evidence = document.licence_evidence or {}
@@ -469,6 +527,14 @@ def submit_licence_evidence(
         "evidence_file": previous_evidence.get("evidence_file"),
         "submitted_by": reviewer,
         "submitted_at": datetime.now(timezone.utc).isoformat(),
+        # A positive external-processing claim stays pending until a reviewer
+        # approves it separately; submission alone never authorizes sending
+        # content to an external provider. New evidence resets this state.
+        "external_processing_review": {
+            "status": "pending" if external_claim is True else "not_requested",
+            "submitted_by": reviewer,
+            "submitted_at": datetime.now(timezone.utc).isoformat(),
+        },
     }
     document.licence_expires_at = expiration_date
     # New evidence requires a fresh approval decision.

@@ -13,7 +13,7 @@ import hashlib
 import re
 import time
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from uuid import UUID, uuid4
 
 from sqlalchemy.orm import Session
@@ -128,11 +128,28 @@ def _now() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
+def _evidence_date(value) -> date | None:
+    if isinstance(value, date):
+        return value
+    if isinstance(value, str) and value:
+        try:
+            return date.fromisoformat(value[:10])
+        except ValueError:
+            return None
+    return None
+
+
 def external_processing_allowed(
     session: Session, document_ids: list[str],
 ) -> tuple[bool, list[str]]:
-    """External LLM use requires an explicit licence marker, not just approval."""
+    """External LLM use requires separately reviewed permission, checked now.
+
+    Fail closed: an absent/false claim, a claim that is unreviewed, rejected,
+    revoked or expired, an unapproved licence, or incompatible jurisdiction
+    all deny processing, regardless of any other permission scope.
+    """
     reasons: list[str] = []
+    today = date.today()
     for document_id in document_ids:
         document = session.get(RagDocument, UUID(document_id))
         if document is None:
@@ -140,13 +157,34 @@ def external_processing_allowed(
             continue
         evidence = document.licence_evidence or {}
         scopes = evidence.get("permission_scopes") or {}
-        permitted = (
-            scopes.get("external_processing") is True
-            or evidence.get("external_processing_permitted") is True
-        )
-        if not permitted:
+        review = evidence.get("external_processing_review") or {}
+        if scopes.get("external_processing") is not True:
             reasons.append(
                 f"{document_id}: external LLM processing is not explicitly permitted"
+            )
+            continue
+        if review.get("status") != "approved":
+            reasons.append(
+                f"{document_id}: external LLM processing permission is not approved"
+            )
+            continue
+        if document.licence_status != "approved":
+            reasons.append(f"{document_id}: licence is not approved")
+            continue
+        expires = _evidence_date(document.licence_expires_at) or _evidence_date(
+            evidence.get("expiration_date")
+        )
+        if expires is not None and expires < today:
+            reasons.append(f"{document_id}: external processing permission expired")
+            continue
+        evidence_jurisdiction = str(evidence.get("jurisdiction") or "").lower()
+        document_jurisdiction = str(document.jurisdiction or "").lower()
+        if evidence_jurisdiction and document_jurisdiction and not (
+            evidence_jurisdiction in document_jurisdiction
+            or document_jurisdiction in evidence_jurisdiction
+        ):
+            reasons.append(
+                f"{document_id}: licence jurisdiction incompatible with document"
             )
     return not reasons, reasons
 

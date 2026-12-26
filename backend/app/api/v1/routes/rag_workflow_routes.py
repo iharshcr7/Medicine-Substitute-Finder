@@ -34,6 +34,7 @@ from app.schemas.rag_review_schema import (
     ChunkValidationRequest,
     ChunkVersionListResponse,
     EligibilityResponse,
+    ExternalProcessingReviewRequest,
     LicensingReviewRequest,
     LicenceEvidenceRequest,
     DocumentReadinessOut,
@@ -209,6 +210,19 @@ def licensing_review(document_id: UUID, payload: LicensingReviewRequest,
         actor=actor_for(user),
         reason=payload.reason,
         source_url=payload.source_url,
+    ))
+    return _state(db, document_id)
+
+
+@router.post("/{document_id}/external-processing-review", response_model=ReviewStateResponse)
+def external_processing_review(document_id: UUID, payload: ExternalProcessingReviewRequest,
+                               db: Session = Depends(get_db),
+                               user: User = Depends(write_access)) -> ReviewStateResponse:
+    _run(lambda: rag_review_service.review_external_processing(
+        db, document_id,
+        decision=payload.decision,
+        actor=actor_for(user),
+        reason=payload.reason,
     ))
     return _state(db, document_id)
 

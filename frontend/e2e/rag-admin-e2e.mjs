@@ -149,6 +149,33 @@ async function main() {
       check('synthetic document uploads through the API', response.ok())
       if (response.ok()) {
         documentId = (await response.json()).document.id
+        // Duplicate behavior: re-uploading identical bytes must be detected
+        // by hash and return the same document, never a second copy.
+        const dupResponse = await adminContext.request.post(
+          `${apiUrl}/api/v1/rag/documents`,
+          {
+            headers: { Authorization: `Bearer ${token}` },
+            multipart: {
+              file: {
+                name: 'e2e-synthetic.pdf',
+                mimeType: 'application/pdf',
+                buffer: readFileSync(pdfPath),
+              },
+              source_name: 'Synthetic E2E Source',
+              source_url: 'https://example.test/synthetic',
+              country: 'India',
+              jurisdiction: 'India-CDSCO',
+              document_type: 'prescribing_information',
+            },
+          },
+        )
+        const dupBody = dupResponse.ok() ? await dupResponse.json() : {}
+        check(
+          'duplicate upload returns the existing document',
+          dupResponse.ok() && dupBody.duplicate === true
+            && dupBody.document?.id === documentId,
+          `duplicate=${dupBody.duplicate}`,
+        )
       }
     }
 
@@ -162,6 +189,13 @@ async function main() {
     )
 
     if (documentId) {
+      // Capture the server-returned state before viewing; assert against the
+      // actual state rather than assuming pending_review.
+      const beforeResponse = await adminContext.request.get(
+        `${apiUrl}/api/v1/rag/documents/${documentId}`,
+        { headers: { Authorization: `Bearer ${token}` } },
+      )
+      const beforeBody = beforeResponse.ok() ? await beforeResponse.json() : {}
       await page.goto(`${baseUrl}/admin/documents/${documentId}`)
       await page.getByText('Workflow status').waitFor()
       check('document detail shows workflow panels', true)
@@ -182,9 +216,10 @@ async function main() {
       )
       const body = await detail.json()
       check(
-        'viewing a document does not approve it',
-        body.verification_status === 'pending_review',
-        body.verification_status,
+        'viewing a document does not change its approval state',
+        Boolean(beforeBody.verification_status)
+          && body.verification_status === beforeBody.verification_status,
+        `${beforeBody.verification_status} -> ${body.verification_status}`,
       )
       await screenshot(page, 'document-detail.png')
     }
